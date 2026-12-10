@@ -15,3 +15,7 @@ __pycache__/
 # Generated audio (built fresh each run, not checked in)
 *.mp3
 *.ogg
+
+# Generator lock (Mac)
+.generator.lock
+*.tmp

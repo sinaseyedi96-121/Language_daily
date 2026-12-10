@@ -1,17 +1,31 @@
-name: Daily Language Vocab
+name: Daily Italian Lesson
+
+# Publishing only. Lessons are written on the Mac by Claude Code (see
+# generate_lessons.py) and pushed to lessons/pending/. This job never calls
+# any AI or the Anthropic API.
 
 on:
   schedule:
-    # GitHub cron is ALWAYS in UTC. 06:00 UTC = 08:00 in Germany during summer (CEST).
-    # In winter (CET, from late October) change this to '0 7 * * *' to keep 08:00 local.
-    - cron: '0 6 * * *'
-  workflow_dispatch:   # "Run workflow" button — also ingests words you've DM'd, on demand
+    # GitHub cron is UTC. publish.py posts at 08:00 Italian time whatever the
+    # season: 06:00 UTC covers summer (CEST), 07:00 UTC covers winter (CET).
+    # The later runs pick up words you DM'd and catch a late Mac push.
+    - cron: '0 6,7,12,17 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Post the next lesson now, even if one already went out today'
+        type: boolean
+        default: false
 
 permissions:
-  contents: write      # needed so the job can commit progress.json back to the repo
+  contents: write      # commits lessons/ and state/ back to the repo
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
 
 jobs:
-  send-lesson:
+  publish:
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
@@ -28,20 +42,22 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Send daily language lesson
+      - name: Publish today's lesson
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          # Optional: override the single Telegram user allowed to add words.
-          # Defaults to the value baked into language_daily_bot.py if unset.
           TELEGRAM_ALLOWED_USER_ID: ${{ secrets.TELEGRAM_ALLOWED_USER_ID }}
-        run: python language_daily_bot.py --once
+        run: python publish.py ${{ inputs.force && '--force' || '' }}
 
-      - name: Save updated progress.json
+      - name: Save state back to the repo
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add progress.json
-          git commit -m "Update learning progress [skip ci]" || echo "No changes to commit"
-          git push
+          git add -A lessons state
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Publish lesson / update inbox [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase -q && git push -q && exit 0
+            sleep 10
+          done
+          exit 1

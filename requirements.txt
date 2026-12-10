@@ -1,4 +1,2 @@
 requests
-python-dotenv
-schedule
-edge-tts
+edge-tts>=7.4.2
