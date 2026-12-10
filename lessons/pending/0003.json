@@ -1,0 +1,183 @@
+{
+  "lesson": 3,
+  "theme": {
+    "it": "Le faccende di casa",
+    "en": "household chores"
+  },
+  "generated_at": "2026-12-10T20:54:56+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "bucato",
+      "article": "il",
+      "plural": "i bucati",
+      "level": "A2",
+      "english": "laundry, washing",
+      "farsi": "لباس‌های شستنی، رخت‌شویی",
+      "usage": "\"Fare il bucato\" means to do the laundry; \"stendere il bucato\" means to hang it out to dry.",
+      "synonyms": [
+        "la biancheria"
+      ],
+      "family": [],
+      "examples": [
+        {
+          "it": "Oggi devo fare il bucato, non ho più calzini puliti.",
+          "en": "I have to do the laundry today, I've got no clean socks left.",
+          "fa": "امروز باید لباس بشورم، دیگه جوراب تمیز ندارم."
+        },
+        {
+          "it": "Se esci sul balcone, mi ritiri il bucato prima che piova?",
+          "en": "If you go out on the balcony, can you bring in the washing before it rains?",
+          "fa": "اگه می‌ری توی بالکن، قبل از اینکه بارون بیاد لباس‌ها رو از روی بند جمع می‌کنی؟"
+        }
+      ]
+    },
+    {
+      "word": "stendere",
+      "article": null,
+      "plural": null,
+      "level": "B1",
+      "english": "to hang out (washing); to spread out",
+      "farsi": "پهن کردن (لباس)",
+      "usage": "Typically \"stendere i panni\" or \"stendere il bucato\". The past participle is irregular: \"steso\".",
+      "synonyms": [
+        "appendere"
+      ],
+      "family": [
+        {
+          "word": "lo stendino",
+          "english": "clothes drying rack"
+        },
+        {
+          "word": "steso",
+          "english": "hung out, spread out"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Ho steso i panni stamattina, ma sono ancora bagnati.",
+          "en": "I hung the clothes out this morning, but they're still wet.",
+          "fa": "امروز صبح لباس‌ها رو پهن کردم، ولی هنوز خیسن."
+        },
+        {
+          "it": "Quando finisce la lavatrice, puoi stendere tu?",
+          "en": "When the washing machine finishes, can you hang the clothes out?",
+          "fa": "وقتی کار ماشین لباسشویی تموم شد، تو لباس‌ها رو پهن می‌کنی؟"
+        }
+      ]
+    },
+    {
+      "word": "spazzatura",
+      "article": "la",
+      "plural": "le spazzature",
+      "level": "A2",
+      "english": "rubbish, trash",
+      "farsi": "آشغال، زباله",
+      "usage": "\"Portare fuori la spazzatura\" means to take out the rubbish. It is normally used in the singular.",
+      "synonyms": [
+        "l'immondizia",
+        "i rifiuti"
+      ],
+      "family": [
+        {
+          "word": "spazzare",
+          "english": "to sweep"
+        },
+        {
+          "word": "la spazzola",
+          "english": "brush"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Stasera tocca a te portare fuori la spazzatura.",
+          "en": "It's your turn to take out the rubbish tonight.",
+          "fa": "امشب نوبت توئه که آشغال‌ها رو ببری بیرون."
+        },
+        {
+          "it": "La spazzatura è piena, dove sono i sacchetti nuovi?",
+          "en": "The bin is full, where are the new bags?",
+          "fa": "سطل آشغال پر شده، کیسه‌های نو کجان؟"
+        }
+      ]
+    },
+    {
+      "word": "spolverare",
+      "article": null,
+      "plural": null,
+      "level": "B1",
+      "english": "to dust",
+      "farsi": "گردگیری کردن",
+      "usage": "Used for removing dust from furniture and shelves. \"Dare una spolverata\" means to give something a quick dust.",
+      "synonyms": [
+        "togliere la polvere"
+      ],
+      "family": [
+        {
+          "word": "la polvere",
+          "english": "dust"
+        },
+        {
+          "word": "la spolverata",
+          "english": "a quick dusting"
+        },
+        {
+          "word": "impolverato",
+          "english": "dusty"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Prima che arrivino gli ospiti, vorrei spolverare il salotto.",
+          "en": "Before the guests arrive, I'd like to dust the living room.",
+          "fa": "قبل از اینکه مهمون‌ها برسن، می‌خوام پذیرایی رو گردگیری کنم."
+        },
+        {
+          "it": "Non spolvero quella libreria da settimane, si vede!",
+          "en": "I haven't dusted that bookcase in weeks, and it shows!",
+          "fa": "چند هفته‌ست اون کتابخونه رو گردگیری نکرده‌م، معلومه!"
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "carrello",
+      "article": "il",
+      "english": "shopping trolley, cart",
+      "farsi": "چرخ خرید",
+      "example": {
+        "it": "Per prendere il carrello ti serve una moneta da un euro.",
+        "en": "You need a one-euro coin to get a trolley.",
+        "fa": "برای برداشتن چرخ خرید یه سکه‌ی یک‌یورویی لازم داری."
+      }
+    },
+    {
+      "word": "scadenza",
+      "article": "la",
+      "english": "deadline, expiry date",
+      "farsi": "مهلت، تاریخ انقضا",
+      "example": {
+        "it": "Controlla la scadenza del latte prima di berlo.",
+        "en": "Check the milk's expiry date before you drink it.",
+        "fa": "قبل از خوردن شیر، تاریخ انقضاش رو نگاه کن."
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "Definite articles: il, lo, la, l', i, gli, le",
+    "explanation": "For masculine nouns, use il (plural i) before most consonants, and lo (plural gli) before z, s + consonant, gn, ps, x and y, as in lo zaino or lo straccio. For feminine nouns, use la before any consonant and le for all feminine plurals. Before a vowel, singular nouns of both genders take l', while the plural is gli for masculine and le for feminine. The article depends on the word that comes right after it, so we say il pavimento but l'altro pavimento.",
+    "examples": [
+      {
+        "it": "Dov'è lo straccio per lavare il pavimento?",
+        "en": "Where's the cloth for washing the floor?",
+        "fa": "دستمالِ شستن زمین کجاست؟"
+      },
+      {
+        "it": "L'aspirapolvere è nell'armadio, insieme agli stracci e alle spugne.",
+        "en": "The vacuum cleaner is in the cupboard, with the cloths and the sponges.",
+        "fa": "جاروبرقی توی کمده، پیش دستمال‌ها و اسفنج‌ها."
+      }
+    ]
+  }
+}

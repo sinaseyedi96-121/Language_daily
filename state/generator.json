@@ -1,0 +1,95 @@
+{
+  "next_lesson": 4,
+  "grammar_index": 3,
+  "inbox_consumed": 0,
+  "vocab": {
+    "carrello": {
+      "word": "carrello",
+      "article": "il",
+      "first_lesson": 1,
+      "review_count": 1,
+      "next_review": 10,
+      "last_review": 3,
+      "times_reviewed": 1
+    },
+    "scadenza": {
+      "word": "scadenza",
+      "article": "la",
+      "first_lesson": 1,
+      "review_count": 1,
+      "next_review": 10,
+      "last_review": 3,
+      "times_reviewed": 1
+    },
+    "scontrino": {
+      "word": "scontrino",
+      "article": "lo",
+      "first_lesson": 1,
+      "review_count": 0,
+      "next_review": 3
+    },
+    "esaurito": {
+      "word": "esaurito",
+      "article": null,
+      "first_lesson": 1,
+      "review_count": 0,
+      "next_review": 3
+    },
+    "ricetta": {
+      "word": "ricetta",
+      "article": "la",
+      "first_lesson": 2,
+      "review_count": 0,
+      "next_review": 4
+    },
+    "peggiorare": {
+      "word": "peggiorare",
+      "article": null,
+      "first_lesson": 2,
+      "review_count": 0,
+      "next_review": 4
+    },
+    "tosse": {
+      "word": "tosse",
+      "article": "la",
+      "first_lesson": 2,
+      "review_count": 0,
+      "next_review": 4
+    },
+    "gonfio": {
+      "word": "gonfio",
+      "article": null,
+      "first_lesson": 2,
+      "review_count": 0,
+      "next_review": 4
+    },
+    "bucato": {
+      "word": "bucato",
+      "article": "il",
+      "first_lesson": 3,
+      "review_count": 0,
+      "next_review": 5
+    },
+    "stendere": {
+      "word": "stendere",
+      "article": null,
+      "first_lesson": 3,
+      "review_count": 0,
+      "next_review": 5
+    },
+    "spazzatura": {
+      "word": "spazzatura",
+      "article": "la",
+      "first_lesson": 3,
+      "review_count": 0,
+      "next_review": 5
+    },
+    "spolverare": {
+      "word": "spolverare",
+      "article": null,
+      "first_lesson": 3,
+      "review_count": 0,
+      "next_review": 5
+    }
+  }
+}

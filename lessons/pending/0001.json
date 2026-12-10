@@ -1,0 +1,148 @@
+{
+  "lesson": 1,
+  "theme": {
+    "it": "Al supermercato",
+    "en": "at the supermarket"
+  },
+  "generated_at": "2026-12-10T20:54:26+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "carrello",
+      "article": "il",
+      "plural": "i carrelli",
+      "level": "A2",
+      "english": "shopping cart, trolley",
+      "farsi": "چرخ خرید",
+      "usage": "At many Italian supermarkets you need a €1 or €2 coin (or a token) to unlock a trolley. The small basket is \"il cestino\".",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "il carro",
+          "english": "cart, wagon"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Hai una moneta per il carrello?",
+          "en": "Do you have a coin for the trolley?",
+          "fa": "برای چرخ خرید سکه داری؟"
+        },
+        {
+          "it": "Prendiamo il carrello, che oggi dobbiamo comprare un sacco di cose.",
+          "en": "Let's take a trolley, because we have loads of things to buy today.",
+          "fa": "بیا چرخ برداریم، چون امروز باید کلی چیز بخریم."
+        }
+      ]
+    },
+    {
+      "word": "scadenza",
+      "article": "la",
+      "plural": "le scadenze",
+      "level": "B1",
+      "english": "expiry date; deadline",
+      "farsi": "تاریخ انقضا؛ مهلت",
+      "usage": "On food you'll see \"da consumarsi entro\" (use by). Say \"la data di scadenza\". It also means a deadline for bills and documents.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "scadere",
+          "english": "to expire"
+        },
+        {
+          "word": "scaduto",
+          "english": "expired, out of date"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Controlla sempre la scadenza prima di prendere il latte.",
+          "en": "Always check the expiry date before you take the milk.",
+          "fa": "قبل از برداشتن شیر همیشه تاریخ انقضایش را نگاه کن."
+        },
+        {
+          "it": "Questo yogurt è vicino alla scadenza, per questo costa meno.",
+          "en": "This yogurt is close to its expiry date, that's why it's cheaper.",
+          "fa": "تاریخ انقضای این ماست نزدیک است، برای همین ارزان‌تر است."
+        }
+      ]
+    },
+    {
+      "word": "scontrino",
+      "article": "lo",
+      "plural": "gli scontrini",
+      "level": "A2",
+      "english": "receipt (till slip)",
+      "farsi": "رسید خرید",
+      "usage": "Use \"lo scontrino\" for the slip from a till in shops and bars. Keep it if you might want to exchange something.",
+      "synonyms": [
+        "la ricevuta"
+      ],
+      "family": [],
+      "examples": [
+        {
+          "it": "Vuole lo scontrino?",
+          "en": "Would you like the receipt?",
+          "fa": "رسید می‌خواهید؟"
+        },
+        {
+          "it": "Aspetta, controllo lo scontrino: mi sa che mi hanno fatto pagare due volte il pane.",
+          "en": "Wait, let me check the receipt: I think they charged me twice for the bread.",
+          "fa": "صبر کن رسید را نگاه کنم؛ فکر کنم پول نان را دو بار از من گرفته‌اند."
+        }
+      ]
+    },
+    {
+      "word": "esaurito",
+      "article": null,
+      "plural": null,
+      "level": "B1",
+      "english": "sold out, out of stock",
+      "farsi": "تمام‌شده، ناموجود",
+      "usage": "An adjective, so it agrees: il latte è esaurito, le uova sono esaurite. Informally, about a person, it means worn out.",
+      "synonyms": [
+        "terminato",
+        "finito"
+      ],
+      "family": [
+        {
+          "word": "esaurire",
+          "english": "to use up, to run out of"
+        },
+        {
+          "word": "l'esaurimento",
+          "english": "running out; exhaustion"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Mi dispiace, l'offerta è già esaurita.",
+          "en": "I'm sorry, the special offer has already sold out.",
+          "fa": "متأسفم، جنس‌های تخفیفی دیگر تمام شده."
+        },
+        {
+          "it": "Se il pane integrale è esaurito, prendi quello normale.",
+          "en": "If the wholemeal bread is sold out, get the regular one.",
+          "fa": "اگر نان سبوس‌دار تمام شده بود، همان نان معمولی را بگیر."
+        }
+      ]
+    }
+  ],
+  "review_words": [],
+  "grammar_tip": {
+    "topic": "Passato prossimo vs. imperfetto: finished events vs. background and habits",
+    "explanation": "Use the passato prossimo for a completed action at a specific moment: \"ieri ho fatto la spesa\". Use the imperfetto for background, descriptions and habits: \"da piccolo andavo al mercato ogni sabato\". In one sentence, the imperfetto often sets the scene (what was going on) and the passato prossimo tells what happened.",
+    "examples": [
+      {
+        "it": "Mentre facevo la spesa, ho incontrato la mia vicina.",
+        "en": "While I was doing the shopping, I ran into my neighbour.",
+        "fa": "داشتم خرید می‌کردم که همسایه‌ام را دیدم."
+      },
+      {
+        "it": "Prima andavo sempre al mercato, ma ieri sono andato al supermercato.",
+        "en": "I always used to go to the market, but yesterday I went to the supermarket.",
+        "fa": "قبلاً همیشه به بازار می‌رفتم، ولی دیروز به سوپرمارکت رفتم."
+      }
+    ]
+  }
+}

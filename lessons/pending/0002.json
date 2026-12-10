@@ -1,0 +1,162 @@
+{
+  "lesson": 2,
+  "theme": {
+    "it": "Dal medico e in farmacia",
+    "en": "at the doctor and the pharmacy"
+  },
+  "generated_at": "2026-12-10T20:54:41+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "ricetta",
+      "article": "la",
+      "plural": "le ricette",
+      "level": "A2",
+      "english": "prescription; recipe",
+      "farsi": "نسخه (پزشک)؛ دستور پخت",
+      "usage": "At the pharmacy: \"Serve la ricetta?\" (Do I need a prescription?). It also means a cooking recipe. Don't confuse it with \"la ricevuta\" (receipt).",
+      "synonyms": [
+        "la prescrizione"
+      ],
+      "family": [
+        {
+          "word": "il ricettario",
+          "english": "recipe book; prescription pad"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Scusi, per questo antibiotico serve la ricetta?",
+          "en": "Excuse me, do I need a prescription for this antibiotic?",
+          "fa": "ببخشید، برای این آنتی‌بیوتیک نسخه لازم است؟"
+        },
+        {
+          "it": "Il dottore mi ha mandato la ricetta sul telefono.",
+          "en": "The doctor sent the prescription to my phone.",
+          "fa": "دکتر نسخه را برایم به گوشی‌ام فرستاد."
+        }
+      ]
+    },
+    {
+      "word": "peggiorare",
+      "article": null,
+      "plural": null,
+      "level": "B1",
+      "english": "to get worse; to make worse",
+      "farsi": "بدتر شدن؛ بدتر کردن",
+      "usage": "When it means \"to get worse\", it usually takes essere for people and symptoms are often said with it too: \"è peggiorato\". With a direct object it takes avere: \"il freddo ha peggiorato la tosse\".",
+      "synonyms": [
+        "aggravarsi"
+      ],
+      "family": [
+        {
+          "word": "peggio",
+          "english": "worse (adverb)"
+        },
+        {
+          "word": "peggiore",
+          "english": "worse, worst (adjective)"
+        },
+        {
+          "word": "il peggioramento",
+          "english": "worsening"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Se la febbre non passa o peggiora, mi richiami.",
+          "en": "If the fever doesn't go away or gets worse, call me back.",
+          "fa": "اگر تب قطع نشد یا بدتر شد، دوباره به من زنگ بزنید."
+        },
+        {
+          "it": "Ieri stavo meglio, ma stanotte sono peggiorato.",
+          "en": "Yesterday I was feeling better, but last night I got worse.",
+          "fa": "دیروز حالم بهتر بود، ولی دیشب بدتر شدم."
+        }
+      ]
+    },
+    {
+      "word": "tosse",
+      "article": "la",
+      "plural": "le tossi",
+      "level": "A2",
+      "english": "cough",
+      "farsi": "سرفه",
+      "usage": "Say \"ho la tosse\" (I have a cough). At the pharmacy ask for \"uno sciroppo per la tosse\". The plural is rarely used.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "tossire",
+          "english": "to cough"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Ho la tosse da una settimana e di notte non riesco a dormire.",
+          "en": "I've had a cough for a week and I can't sleep at night.",
+          "fa": "یک هفته است سرفه می‌کنم و شب‌ها نمی‌توانم بخوابم."
+        },
+        {
+          "it": "Mi può consigliare uno sciroppo per la tosse secca?",
+          "en": "Can you recommend a syrup for a dry cough?",
+          "fa": "می‌توانید یک شربت برای سرفهٔ خشک به من پیشنهاد کنید؟"
+        }
+      ]
+    },
+    {
+      "word": "gonfio",
+      "article": null,
+      "plural": null,
+      "level": "B1",
+      "english": "swollen; bloated",
+      "farsi": "ورم‌کرده، متورم؛ نفخ‌کرده",
+      "usage": "It agrees with the noun: il piede gonfio, la caviglia gonfia, le gambe gonfie. \"Mi sento gonfio\" means \"I feel bloated\".",
+      "synonyms": [
+        "gonfiato"
+      ],
+      "family": [
+        {
+          "word": "gonfiare",
+          "english": "to inflate, to swell"
+        },
+        {
+          "word": "il gonfiore",
+          "english": "swelling"
+        },
+        {
+          "word": "sgonfiarsi",
+          "english": "to go down (of swelling), to deflate"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Guardi, ho la caviglia tutta gonfia e mi fa male quando cammino.",
+          "en": "Look, my ankle is all swollen and it hurts when I walk.",
+          "fa": "ببینید، مچ پایم کاملاً ورم کرده و موقع راه رفتن درد می‌گیرد."
+        },
+        {
+          "it": "Dopo pranzo mi sento sempre un po' gonfio.",
+          "en": "I always feel a bit bloated after lunch.",
+          "fa": "بعد از ناهار همیشه کمی احساس نفخ می‌کنم."
+        }
+      ]
+    }
+  ],
+  "review_words": [],
+  "grammar_tip": {
+    "topic": "Passato prossimo with essere or avere, and past-participle agreement",
+    "explanation": "Most verbs, including all those with a direct object, take avere, and the participle usually stays unchanged (Maria ha preso la medicina). Many verbs of movement or change (andare, venire, stare, nascere) and all reflexive verbs take essere, and then the participle agrees with the subject in gender and number: -o, -a, -i, -e. With avere, the participle must agree when the direct object pronoun lo, la, li or le comes before the verb (La ricetta? L'ho presa).",
+    "examples": [
+      {
+        "it": "Maria è andata dal medico e si è misurata la febbre.",
+        "en": "Maria went to the doctor and took her temperature.",
+        "fa": "ماریا پیش دکتر رفت و تبش را اندازه گرفت."
+      },
+      {
+        "it": "Le pastiglie? Le ho già comprate in farmacia.",
+        "en": "The tablets? I've already bought them at the pharmacy.",
+        "fa": "قرص‌ها؟ قبلاً از داروخانه خریدمشان."
+      }
+    ]
+  }
+}
