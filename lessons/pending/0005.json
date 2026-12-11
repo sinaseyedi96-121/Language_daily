@@ -1,0 +1,172 @@
+{
+  "lesson": 5,
+  "theme": {
+    "it": "Bollette e banca",
+    "en": "bills and the bank"
+  },
+  "generated_at": "2026-12-11T08:32:26+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "bolletta",
+      "article": "la",
+      "plural": "le bollette",
+      "level": "A2",
+      "english": "utility bill",
+      "farsi": "قبض",
+      "usage": "Used for utilities: la bolletta della luce, del gas, dell'acqua. In a restaurant the bill is 'il conto', not 'la bolletta'.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "il bollettino",
+          "english": "payment slip; bulletin"
+        }
+      ],
+      "examples": [
+        {
+          "it": "È arrivata la bolletta della luce ed è più alta del solito.",
+          "en": "The electricity bill has arrived and it's higher than usual.",
+          "fa": "قبض برق آمده و از همیشه بیشتر است."
+        },
+        {
+          "it": "Se non paghi la bolletta in tempo, ti fanno pagare la mora.",
+          "en": "If you don't pay the bill on time, they charge you a late fee.",
+          "fa": "اگر قبض را به‌موقع پرداخت نکنی، از تو جریمهٔ دیرکرد می‌گیرند."
+        }
+      ]
+    },
+    {
+      "word": "bonifico",
+      "article": "il",
+      "plural": "i bonifici",
+      "level": "B1",
+      "english": "bank transfer",
+      "farsi": "حوالهٔ بانکی",
+      "usage": "The usual expression is 'fare un bonifico'. The stress is on the first 'i': bo-NÌ-fi-co.",
+      "synonyms": [],
+      "family": [],
+      "examples": [
+        {
+          "it": "Ti faccio un bonifico stasera, mi mandi l'IBAN?",
+          "en": "I'll send you a bank transfer tonight, can you send me your IBAN?",
+          "fa": "امشب برایت واریز می‌کنم، شمارهٔ شبایت را برایم می‌فرستی؟"
+        },
+        {
+          "it": "Ho fatto il bonifico lunedì, ma i soldi non sono ancora arrivati.",
+          "en": "I made the transfer on Monday, but the money hasn't arrived yet.",
+          "fa": "دوشنبه پول را حواله کردم، ولی هنوز نرسیده."
+        }
+      ]
+    },
+    {
+      "word": "conto",
+      "article": "il",
+      "plural": "i conti",
+      "level": "A2",
+      "english": "account; bill (in a restaurant)",
+      "farsi": "حساب",
+      "usage": "'Aprire un conto' means to open an account; 'il conto corrente' is a current account. In a restaurant: 'Il conto, per favore.'",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "contare",
+          "english": "to count"
+        },
+        {
+          "word": "i contanti",
+          "english": "cash"
+        },
+        {
+          "word": "il contatore",
+          "english": "meter (gas, electricity)"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Vorrei aprire un conto, che documenti servono?",
+          "en": "I'd like to open an account, what documents do I need?",
+          "fa": "می‌خواهم حساب باز کنم، چه مدارکی لازم است؟"
+        },
+        {
+          "it": "Controlla il conto, perché secondo me ci hanno tolto i soldi due volte.",
+          "en": "Check the account, because I think they took the money from us twice.",
+          "fa": "حساب را چک کن، چون فکر کنم دو بار از ما پول کم کرده‌اند."
+        }
+      ]
+    },
+    {
+      "word": "addebitare",
+      "article": null,
+      "plural": null,
+      "level": "B1",
+      "english": "to debit, to charge (to an account or card)",
+      "farsi": "از حساب برداشت کردن",
+      "usage": "Typically 'addebitare sul conto' or 'sulla carta'. A direct debit for bills is 'l'addebito diretto' or 'la domiciliazione'.",
+      "synonyms": [
+        "scalare"
+      ],
+      "family": [
+        {
+          "word": "l'addebito",
+          "english": "debit, charge"
+        },
+        {
+          "word": "il debito",
+          "english": "debt"
+        }
+      ],
+      "examples": [
+        {
+          "it": "La bolletta del gas me la addebitano direttamente sul conto.",
+          "en": "They debit the gas bill directly from my account.",
+          "fa": "پول قبض گاز را مستقیم از حسابم برمی‌دارند."
+        },
+        {
+          "it": "Mi hanno addebitato venti euro in più e non so perché.",
+          "en": "They charged me twenty euros extra and I don't know why.",
+          "fa": "بیست یورو اضافه از حسابم برداشته‌اند و نمی‌دانم چرا."
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "spazzatura",
+      "article": "la",
+      "english": "rubbish, trash",
+      "farsi": "زباله، آشغال",
+      "example": {
+        "it": "Puoi portare giù la spazzatura quando esci?",
+        "en": "Can you take the rubbish down when you go out?",
+        "fa": "وقتی بیرون می‌روی، می‌توانی آشغال‌ها را ببری پایین؟"
+      }
+    },
+    {
+      "word": "scontrino",
+      "article": "lo",
+      "english": "receipt",
+      "farsi": "رسید خرید",
+      "example": {
+        "it": "Conserva lo scontrino, così puoi cambiare la maglia.",
+        "en": "Keep the receipt, so you can exchange the top.",
+        "fa": "رسید را نگه دار تا بتوانی بلوز را عوض کنی."
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "Direct object pronouns: lo, la, li, le (and agreement in the passato prossimo)",
+    "explanation": "Lo (him/it, masculine), la (her/it, feminine), li (them, masculine or mixed) and le (them, feminine) replace a direct object and usually go before the conjugated verb: La bolletta? La pago domani. In the passato prossimo with avere, the past participle must agree with these pronouns: l'ho pagata, li ho pagati, le ho pagate. Lo and la usually shorten to l' before ho, hai, ha, but li and le never do.",
+    "examples": [
+      {
+        "it": "Hai pagato le bollette? Sì, le ho pagate ieri.",
+        "en": "Have you paid the bills? Yes, I paid them yesterday.",
+        "fa": "قبض‌ها را پرداخت کردی؟ بله، دیروز پرداختشان کردم."
+      },
+      {
+        "it": "Il bonifico? L'ho fatto stamattina.",
+        "en": "The bank transfer? I did it this morning.",
+        "fa": "حواله؟ امروز صبح انجامش دادم."
+      }
+    ]
+  }
+}

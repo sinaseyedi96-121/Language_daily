@@ -1,0 +1,180 @@
+{
+  "lesson": 4,
+  "theme": {
+    "it": "Cercare casa in affitto",
+    "en": "renting a flat"
+  },
+  "generated_at": "2026-12-11T08:32:05+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "affitto",
+      "article": "l'",
+      "plural": "gli affitti",
+      "level": "A2",
+      "english": "rent",
+      "farsi": "اجاره",
+      "usage": "\"In affitto\" means for rent or renting: prendere in affitto (to rent), dare in affitto (to rent out).",
+      "synonyms": [
+        "il canone"
+      ],
+      "family": [
+        {
+          "word": "affittare",
+          "english": "to rent, to rent out"
+        },
+        {
+          "word": "l'affittuario",
+          "english": "tenant"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Quanto paghi di affitto al mese?",
+          "en": "How much rent do you pay a month?",
+          "fa": "ماهی چقدر اجاره می‌دهی؟"
+        },
+        {
+          "it": "Sto cercando una casa in affitto vicino al lavoro.",
+          "en": "I'm looking for a place to rent near work.",
+          "fa": "دنبال یک خانهٔ اجاره‌ای نزدیک محل کارم می‌گردم."
+        }
+      ]
+    },
+    {
+      "word": "caparra",
+      "article": "la",
+      "plural": "le caparre",
+      "level": "B1",
+      "english": "deposit",
+      "farsi": "ودیعه (پول پیش)",
+      "usage": "Everyday word for money paid in advance. For rentals you will also see \"deposito cauzionale\" or \"cauzione\" in contracts.",
+      "synonyms": [
+        "la cauzione",
+        "il deposito"
+      ],
+      "family": [],
+      "examples": [
+        {
+          "it": "Il proprietario vuole tre mesi di caparra.",
+          "en": "The landlord wants a three-month deposit.",
+          "fa": "صاحبخانه سه ماه اجاره را به‌عنوان پول پیش می‌خواهد."
+        },
+        {
+          "it": "Se lasci la casa in buono stato, ti ridanno la caparra.",
+          "en": "If you leave the flat in good condition, they give you the deposit back.",
+          "fa": "اگر خانه را سالم تحویل بدهی، پول پیشت را پس می‌دهند."
+        }
+      ]
+    },
+    {
+      "word": "arredato",
+      "article": null,
+      "plural": null,
+      "level": "A2",
+      "english": "furnished",
+      "farsi": "مبله",
+      "usage": "Common in rental ads. It agrees with the noun: un appartamento arredato, una casa arredata. The opposite is \"non arredato\" or \"vuoto\".",
+      "synonyms": [
+        "ammobiliato"
+      ],
+      "family": [
+        {
+          "word": "arredare",
+          "english": "to furnish"
+        },
+        {
+          "word": "l'arredamento",
+          "english": "furnishings, furniture"
+        }
+      ],
+      "examples": [
+        {
+          "it": "L'appartamento è arredato o è vuoto?",
+          "en": "Is the flat furnished or empty?",
+          "fa": "آپارتمان مبله است یا خالی؟"
+        },
+        {
+          "it": "Preferisco una stanza già arredata, così non devo comprare niente.",
+          "en": "I'd rather have a room that's already furnished, so I don't have to buy anything.",
+          "fa": "ترجیح می‌دهم اتاقی بگیرم که از قبل مبله باشد تا مجبور نشوم چیزی بخرم."
+        }
+      ]
+    },
+    {
+      "word": "traslocare",
+      "article": null,
+      "plural": null,
+      "level": "B1",
+      "english": "to move house",
+      "farsi": "اسباب‌کشی کردن",
+      "usage": "Takes \"avere\" in the past: ho traslocato. In everyday speech people also say \"fare il trasloco\" or \"cambiare casa\".",
+      "synonyms": [
+        "cambiare casa",
+        "trasferirsi"
+      ],
+      "family": [
+        {
+          "word": "il trasloco",
+          "english": "house move"
+        },
+        {
+          "word": "il traslocatore",
+          "english": "mover, removal man"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Il mese prossimo traslochiamo in un appartamento più grande.",
+          "en": "Next month we're moving to a bigger flat.",
+          "fa": "ماه بعد به یک آپارتمان بزرگ‌تر اسباب‌کشی می‌کنیم."
+        },
+        {
+          "it": "Ho traslocato sabato e ho ancora tutti gli scatoloni in giro.",
+          "en": "I moved on Saturday and I've still got boxes everywhere.",
+          "fa": "شنبه اسباب‌کشی کردم و هنوز همهٔ کارتن‌ها این‌ور و آن‌ور ولو هستند."
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "gonfio",
+      "article": null,
+      "english": "swollen",
+      "farsi": "ورم‌کرده، باد کرده",
+      "example": {
+        "it": "Ho il piede gonfio perché ho camminato tutto il giorno per vedere case.",
+        "en": "My foot is swollen because I walked all day viewing flats.",
+        "fa": "پایم ورم کرده چون تمام روز برای دیدن خانه راه رفتم."
+      }
+    },
+    {
+      "word": "esaurito",
+      "article": null,
+      "english": "sold out; (of a person) worn out",
+      "farsi": "تمام‌شده؛ (در مورد آدم) از پا درآمده",
+      "example": {
+        "it": "Gli scatoloni al supermercato sono esauriti, dobbiamo cercarli altrove.",
+        "en": "The boxes at the supermarket are sold out, we have to look for them elsewhere.",
+        "fa": "کارتن‌های سوپرمارکت تمام شده، باید جای دیگری دنبالشان بگردیم."
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "Articulated prepositions: del, al, dal, nel, sul",
+    "explanation": "When di, a, da, in or su comes before a definite article, the two merge into one word: di + il = del, a + il = al, da + il = dal, in + il = nel, su + il = sul. The ending follows the article, for example nello, nella, nell', nei, negli, nelle. Note that di becomes de- and in becomes ne- before the article (della, nella).",
+    "examples": [
+      {
+        "it": "Le chiavi del portone sono sul tavolo.",
+        "en": "The keys to the front door are on the table.",
+        "fa": "کلیدهای در ورودی روی میز است."
+      },
+      {
+        "it": "Nell'annuncio c'è scritto che le spese sono escluse dall'affitto.",
+        "en": "The ad says that the charges aren't included in the rent.",
+        "fa": "در آگهی نوشته که هزینه‌ها جزو اجاره نیست."
+      }
+    ]
+  }
+}
