@@ -1,0 +1,159 @@
+{
+  "lesson": 6,
+  "theme": {
+    "it": "Uffici e burocrazia",
+    "en": "public offices and paperwork"
+  },
+  "generated_at": "2026-12-12T20:30:25+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "modulo",
+      "article": "il",
+      "plural": "i moduli",
+      "level": "A2",
+      "english": "form (to fill in)",
+      "farsi": "فرم",
+      "usage": "Typical collocations: compilare un modulo, scaricare il modulo, consegnare il modulo. Not for web forms in general, but it works for paper and online forms.",
+      "synonyms": [],
+      "family": [],
+      "examples": [
+        {
+          "it": "Può compilare questo modulo in stampatello?",
+          "en": "Can you fill in this form in block letters?",
+          "fa": "می‌توانید این فرم را با حروف چاپی پر کنید؟"
+        },
+        {
+          "it": "Ho scaricato il modulo dal sito del Comune.",
+          "en": "I downloaded the form from the town hall website.",
+          "fa": "فرم را از سایت شهرداری دانلود کردم."
+        }
+      ]
+    },
+    {
+      "word": "rinnovare",
+      "article": null,
+      "plural": null,
+      "level": "B1",
+      "english": "to renew",
+      "farsi": "تمدید کردن",
+      "usage": "Used for documents and contracts: rinnovare il permesso di soggiorno, la carta d'identità, l'abbonamento. The noun is il rinnovo.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "nuovo",
+          "english": "new"
+        },
+        {
+          "word": "il rinnovo",
+          "english": "renewal"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Devo rinnovare il permesso di soggiorno entro marzo.",
+          "en": "I have to renew my residence permit by March.",
+          "fa": "باید تا مارس اقامتم را تمدید کنم."
+        },
+        {
+          "it": "Hai già rinnovato la carta d'identità?",
+          "en": "Have you already renewed your ID card?",
+          "fa": "کارت شناسایی‌ات را تمدید کرده‌ای؟"
+        }
+      ]
+    },
+    {
+      "word": "fila",
+      "article": "la",
+      "plural": "le file",
+      "level": "A2",
+      "english": "queue, line",
+      "farsi": "صف",
+      "usage": "Say fare la fila (to queue) or essere in fila. In everyday speech la coda is also common, especially for traffic.",
+      "synonyms": [
+        "la coda"
+      ],
+      "family": [],
+      "examples": [
+        {
+          "it": "All'ufficio postale c'era una fila lunghissima.",
+          "en": "There was a very long queue at the post office.",
+          "fa": "در اداره پست صف خیلی طولانی بود."
+        },
+        {
+          "it": "Scusi, è in fila anche lei?",
+          "en": "Excuse me, are you in the queue too?",
+          "fa": "ببخشید، شما هم در صف هستید؟"
+        }
+      ]
+    },
+    {
+      "word": "ricevuta",
+      "article": "la",
+      "plural": "le ricevute",
+      "level": "B1",
+      "english": "receipt (proof of payment)",
+      "farsi": "رسید",
+      "usage": "Used for proof of payment or delivery, such as a payment at the post office or a registered letter. Lo scontrino is the till receipt from a shop. Keep la ricevuta as proof.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "ricevere",
+          "english": "to receive"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Conservi la ricevuta del pagamento, potrebbe servire.",
+          "en": "Keep the payment receipt, you might need it.",
+          "fa": "رسید پرداخت را نگه دارید، شاید لازم شود."
+        },
+        {
+          "it": "Mi può fare la ricevuta, per favore?",
+          "en": "Can you give me a receipt, please?",
+          "fa": "لطفاً می‌توانید برایم رسید بنویسید؟"
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "caparra",
+      "article": "la",
+      "english": "deposit (paid in advance)",
+      "farsi": "پیش‌پرداخت، ودیعه",
+      "example": {
+        "it": "Ho versato la caparra per l'appartamento ieri.",
+        "en": "I paid the deposit for the flat yesterday.",
+        "fa": "دیروز پیش‌پرداخت آپارتمان را واریز کردم."
+      }
+    },
+    {
+      "word": "spolverare",
+      "article": null,
+      "english": "to dust",
+      "farsi": "گردگیری کردن",
+      "example": {
+        "it": "Il sabato mattina spolvero tutti i mobili del salotto.",
+        "en": "On Saturday mornings I dust all the furniture in the living room.",
+        "fa": "صبح‌های شنبه همه مبلمان اتاق نشیمن را گردگیری می‌کنم."
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "Indirect object pronouns: mi, ti, gli, le, ci, vi, gli",
+    "explanation": "Indirect object pronouns answer 'to whom?' and replace a + person: mi (to me), ti (to you), gli (to him), le (to her), ci (to us), vi (to you all), gli (to them). In spoken Italian gli is used for 'to them' instead of the formal loro. The formal 'to you' is Le (Le dispiace?). The pronoun goes before the conjugated verb: Ti scrivo domani. With an infinitive it attaches to the end: Voglio parlargli.",
+    "examples": [
+      {
+        "it": "Gli ho consegnato il modulo ieri.",
+        "en": "I gave him the form yesterday.",
+        "fa": "دیروز فرم را به او تحویل دادم."
+      },
+      {
+        "it": "Le telefono domani per l'appuntamento.",
+        "en": "I'll call her tomorrow about the appointment.",
+        "fa": "فردا برای قرار به او زنگ می‌زنم."
+      }
+    ]
+  }
+}
