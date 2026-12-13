@@ -1,0 +1,176 @@
+{
+  "lesson": 7,
+  "theme": {
+    "it": "Treni e autobus",
+    "en": "trains and buses"
+  },
+  "generated_at": "2026-12-13T08:31:50+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "binario",
+      "article": "il",
+      "plural": "i binari",
+      "level": "A2",
+      "english": "platform (train track)",
+      "farsi": "سکو / ریل قطار",
+      "usage": "In stations, 'binario' is the platform number: 'Il treno parte dal binario 5.' It also means the track itself. Say 'sul binario' or 'al binario'.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "doppio binario",
+          "english": "double track"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Scusi, da quale binario parte il treno per Bologna?",
+          "en": "Excuse me, which platform does the train to Bologna leave from?",
+          "fa": "ببخشید، قطار بولونیا از کدام سکو حرکت می‌کند؟"
+        },
+        {
+          "it": "Il binario è cambiato: adesso è il numero 8.",
+          "en": "The platform has changed: it's now number 8.",
+          "fa": "سکو عوض شده است؛ حالا شماره ۸ است."
+        }
+      ]
+    },
+    {
+      "word": "coincidenza",
+      "article": "la",
+      "plural": "le coincidenze",
+      "level": "B1",
+      "english": "connection (transfer between trains or buses)",
+      "farsi": "اتصال (تعویض قطار یا اتوبوس)، ارتباط بین دو سفر",
+      "usage": "Typical phrases: 'perdere la coincidenza' (miss the connection) and 'avere una coincidenza a Milano'. It can also mean 'coincidence'.",
+      "synonyms": [
+        "il cambio"
+      ],
+      "family": [
+        {
+          "word": "coincidere",
+          "english": "to coincide"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Il treno era in ritardo e ho perso la coincidenza.",
+          "en": "The train was late and I missed my connection.",
+          "fa": "قطار تأخیر داشت و من به قطار بعدی نرسیدم."
+        },
+        {
+          "it": "A Firenze hai una coincidenza di dieci minuti soltanto.",
+          "en": "In Florence you only have a ten-minute connection.",
+          "fa": "در فلورانس فقط ده دقیقه برای تعویض قطار وقت داری."
+        }
+      ]
+    },
+    {
+      "word": "fermata",
+      "article": "la",
+      "plural": "le fermate",
+      "level": "A2",
+      "english": "stop (bus, tram or metro)",
+      "farsi": "ایستگاه (اتوبوس، تراموا، مترو)",
+      "usage": "Use 'fermata' for bus, tram and metro stops. Use 'stazione' for trains. Common phrases: 'la prossima fermata' and 'scendere alla fermata'.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "fermare",
+          "english": "to stop"
+        },
+        {
+          "word": "fermarsi",
+          "english": "to stop (oneself)"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Scendo alla prossima fermata, mi può far passare?",
+          "en": "I'm getting off at the next stop, can you let me through?",
+          "fa": "من ایستگاه بعدی پیاده می‌شوم، می‌شود رد شوم؟"
+        },
+        {
+          "it": "La fermata dell'autobus è proprio davanti a casa mia.",
+          "en": "The bus stop is right in front of my house.",
+          "fa": "ایستگاه اتوبوس درست مقابل خانه من است."
+        }
+      ]
+    },
+    {
+      "word": "timbrare",
+      "article": null,
+      "plural": null,
+      "level": "B1",
+      "english": "to validate (a ticket) / to stamp",
+      "farsi": "باطل کردن بلیت (با دستگاه)، مهر زدن",
+      "usage": "On buses and regional trains you must 'timbrare il biglietto' before travelling, or you risk a fine (la multa). It is also used for clocking in at work: 'timbrare il cartellino'. A more formal word is 'convalidare'.",
+      "synonyms": [
+        "convalidare",
+        "obliterare"
+      ],
+      "family": [
+        {
+          "word": "il timbro",
+          "english": "stamp"
+        },
+        {
+          "word": "la timbratrice",
+          "english": "validating machine"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Non dimenticare di timbrare il biglietto prima di salire sul treno.",
+          "en": "Don't forget to validate your ticket before getting on the train.",
+          "fa": "فراموش نکن قبل از سوار شدن به قطار بلیتت را باطل کنی."
+        },
+        {
+          "it": "Il controllore mi ha fatto la multa perché non avevo timbrato.",
+          "en": "The inspector fined me because I hadn't validated my ticket.",
+          "fa": "بازرس مرا جریمه کرد چون بلیتم را باطل نکرده بودم."
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "bolletta",
+      "article": "la",
+      "english": "bill (utilities)",
+      "farsi": "قبض",
+      "example": {
+        "it": "La bolletta della luce è arrivata ieri.",
+        "en": "The electricity bill arrived yesterday.",
+        "fa": "قبض برق دیروز آمد."
+      }
+    },
+    {
+      "word": "peggiorare",
+      "article": null,
+      "english": "to get worse, to worsen",
+      "farsi": "بدتر شدن",
+      "example": {
+        "it": "Il tempo sta peggiorando, forse nevicherà stasera.",
+        "en": "The weather is getting worse, it may snow tonight.",
+        "fa": "هوا دارد بدتر می‌شود، شاید امشب برف ببارد."
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "Combined pronouns: me lo, te la, glielo, ce ne",
+    "explanation": "When an indirect pronoun (mi, ti, ci, vi) meets a direct pronoun (lo, la, li, le) or 'ne', the first one changes: mi becomes me, ti becomes te, ci becomes ce, vi becomes ve. For example, 'mi lo' becomes 'me lo', and 'ci ne' becomes 'ce ne'. The pronouns gli and le (to him/to her) become 'glie-' and join the next pronoun in one word: glielo, gliela, glieli, gliene. With an infinitive, the pronouns attach to the end: 'puoi darmelo' or 'devo dirglielo'.",
+    "examples": [
+      {
+        "it": "Hai il biglietto? Te lo do subito.",
+        "en": "Do you have the ticket? I'll give it to you right away.",
+        "fa": "بلیت داری؟ همین الان آن را به تو می‌دهم."
+      },
+      {
+        "it": "Quante fermate mancano? Ce ne sono ancora tre.",
+        "en": "How many stops are left? There are still three.",
+        "fa": "چند ایستگاه مانده؟ هنوز سه تا مانده."
+      }
+    ]
+  }
+}

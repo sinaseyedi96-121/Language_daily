@@ -1,6 +1,6 @@
 {
-  "next_lesson": 7,
-  "grammar_index": 6,
+  "next_lesson": 8,
+  "grammar_index": 7,
   "inbox_consumed": 0,
   "vocab": {
     "carrello": {
@@ -50,8 +50,10 @@
       "word": "peggiorare",
       "article": null,
       "first_lesson": 2,
-      "review_count": 0,
-      "next_review": 4
+      "review_count": 1,
+      "next_review": 14,
+      "last_review": 7,
+      "times_reviewed": 1
     },
     "tosse": {
       "word": "tosse",
@@ -135,8 +137,10 @@
       "word": "bolletta",
       "article": "la",
       "first_lesson": 5,
-      "review_count": 0,
-      "next_review": 7
+      "review_count": 1,
+      "next_review": 14,
+      "last_review": 7,
+      "times_reviewed": 1
     },
     "bonifico": {
       "word": "bonifico",
@@ -186,6 +190,34 @@
       "first_lesson": 6,
       "review_count": 0,
       "next_review": 8
+    },
+    "binario": {
+      "word": "binario",
+      "article": "il",
+      "first_lesson": 7,
+      "review_count": 0,
+      "next_review": 9
+    },
+    "coincidenza": {
+      "word": "coincidenza",
+      "article": "la",
+      "first_lesson": 7,
+      "review_count": 0,
+      "next_review": 9
+    },
+    "fermata": {
+      "word": "fermata",
+      "article": "la",
+      "first_lesson": 7,
+      "review_count": 0,
+      "next_review": 9
+    },
+    "timbrare": {
+      "word": "timbrare",
+      "article": null,
+      "first_lesson": 7,
+      "review_count": 0,
+      "next_review": 9
     }
   }
 }
