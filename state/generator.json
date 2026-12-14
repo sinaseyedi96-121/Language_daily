@@ -1,6 +1,6 @@
 {
-  "next_lesson": 8,
-  "grammar_index": 7,
+  "next_lesson": 9,
+  "grammar_index": 8,
   "inbox_consumed": 0,
   "vocab": {
     "carrello": {
@@ -75,8 +75,10 @@
       "word": "bucato",
       "article": "il",
       "first_lesson": 3,
-      "review_count": 0,
-      "next_review": 5
+      "review_count": 1,
+      "next_review": 15,
+      "last_review": 8,
+      "times_reviewed": 1
     },
     "stendere": {
       "word": "stendere",
@@ -174,8 +176,10 @@
       "word": "rinnovare",
       "article": null,
       "first_lesson": 6,
-      "review_count": 0,
-      "next_review": 8
+      "review_count": 1,
+      "next_review": 15,
+      "last_review": 8,
+      "times_reviewed": 1
     },
     "fila": {
       "word": "fila",
@@ -218,6 +222,34 @@
       "first_lesson": 7,
       "review_count": 0,
       "next_review": 9
+    },
+    "cameriere": {
+      "word": "cameriere",
+      "article": "il",
+      "first_lesson": 8,
+      "review_count": 0,
+      "next_review": 10
+    },
+    "coperto": {
+      "word": "coperto",
+      "article": "il",
+      "first_lesson": 8,
+      "review_count": 0,
+      "next_review": 10
+    },
+    "ordinare": {
+      "word": "ordinare",
+      "article": null,
+      "first_lesson": 8,
+      "review_count": 0,
+      "next_review": 10
+    },
+    "consigliare": {
+      "word": "consigliare",
+      "article": null,
+      "first_lesson": 8,
+      "review_count": 0,
+      "next_review": 10
     }
   }
 }

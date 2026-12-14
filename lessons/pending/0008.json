@@ -1,0 +1,192 @@
+{
+  "lesson": 8,
+  "theme": {
+    "it": "Al bar e al ristorante",
+    "en": "at the cafe and restaurant"
+  },
+  "generated_at": "2026-12-14T16:48:11+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "cameriere",
+      "article": "il",
+      "plural": "i camerieri",
+      "level": "A2",
+      "english": "waiter",
+      "farsi": "گارسون، پیشخدمت",
+      "usage": "The feminine form is \"la cameriera\". To get attention, Italians usually say \"Scusi!\" rather than \"Cameriere!\".",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "la cameriera",
+          "english": "waitress; chambermaid"
+        },
+        {
+          "word": "la camera",
+          "english": "room, bedroom"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Chiediamo al cameriere se c'è un tavolo libero fuori.",
+          "en": "Let's ask the waiter if there's a free table outside.",
+          "fa": "از گارسون بپرسیم بیرون میز خالی هست یا نه."
+        },
+        {
+          "it": "Il cameriere è stato gentilissimo e ci ha portato subito l'acqua.",
+          "en": "The waiter was really kind and brought us water right away.",
+          "fa": "گارسون خیلی مهربان بود و فوراً برایمان آب آورد."
+        }
+      ]
+    },
+    {
+      "word": "coperto",
+      "article": "il",
+      "plural": "i coperti",
+      "level": "B1",
+      "english": "cover charge; place setting",
+      "farsi": "هزینهٔ سرویس میز",
+      "usage": "A fixed charge per person, often covering bread and table setting. It is not a tip. As an adjective, \"coperto\" means covered or overcast.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "coprire",
+          "english": "to cover"
+        },
+        {
+          "word": "la coperta",
+          "english": "blanket"
+        },
+        {
+          "word": "il coperchio",
+          "english": "lid"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Guarda che qui il coperto costa due euro a persona.",
+          "en": "Look, the cover charge here is two euros per person.",
+          "fa": "ببین، اینجا هزینهٔ سرویس میز نفری دو یورو است."
+        },
+        {
+          "it": "Non pensavo che si pagasse il coperto anche a pranzo.",
+          "en": "I didn't think you paid a cover charge at lunch too.",
+          "fa": "فکر نمی‌کردم ناهار هم هزینهٔ سرویس میز داشته باشد."
+        }
+      ]
+    },
+    {
+      "word": "ordinare",
+      "article": null,
+      "plural": null,
+      "level": "A2",
+      "english": "to order",
+      "farsi": "سفارش دادن",
+      "usage": "Used for food, drinks and online purchases. It can also mean to tidy or put in order. At the counter people often just say \"Vorrei...\" or \"Prendo...\".",
+      "synonyms": [
+        "prendere"
+      ],
+      "family": [
+        {
+          "word": "l'ordine",
+          "english": "order"
+        },
+        {
+          "word": "l'ordinazione",
+          "english": "order (in a bar or restaurant)"
+        },
+        {
+          "word": "ordinato",
+          "english": "tidy; ordered"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Aspettiamo ancora cinque minuti prima di ordinare, Marco sta arrivando.",
+          "en": "Let's wait another five minutes before ordering, Marco is on his way.",
+          "fa": "پنج دقیقهٔ دیگر صبر کنیم و بعد سفارش بدهیم، مارکو دارد می‌رسد."
+        },
+        {
+          "it": "Ho ordinato un cappuccino, ma mi hanno portato un caffè.",
+          "en": "I ordered a cappuccino, but they brought me a coffee.",
+          "fa": "کاپوچینو سفارش دادم، ولی برایم قهوه آوردند."
+        }
+      ]
+    },
+    {
+      "word": "consigliare",
+      "article": null,
+      "plural": null,
+      "level": "B1",
+      "english": "to recommend, to advise",
+      "farsi": "پیشنهاد کردن، توصیه کردن",
+      "usage": "Takes an indirect object for the person: \"Cosa mi consiglia?\" With a verb, use \"di\": \"Ti consiglio di prenotare\".",
+      "synonyms": [
+        "suggerire",
+        "raccomandare"
+      ],
+      "family": [
+        {
+          "word": "il consiglio",
+          "english": "advice, tip"
+        },
+        {
+          "word": "sconsigliare",
+          "english": "to advise against"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Scusi, cosa ci consiglia come primo?",
+          "en": "Excuse me, what do you recommend as a first course?",
+          "fa": "ببخشید، برای غذای اول چه پیشنهادی به ما می‌کنید؟"
+        },
+        {
+          "it": "Ti consiglio di prenotare, perché il sabato sera è sempre pieno.",
+          "en": "I'd advise you to book, because it's always full on Saturday evenings.",
+          "fa": "توصیه می‌کنم رزرو کنی، چون شنبه‌شب‌ها همیشه پر است."
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "rinnovare",
+      "article": null,
+      "english": "to renew",
+      "farsi": "تمدید کردن",
+      "example": {
+        "it": "Devo rinnovare l'abbonamento dell'autobus prima della fine del mese.",
+        "en": "I have to renew my bus pass before the end of the month.",
+        "fa": "باید قبل از آخر ماه اشتراک اتوبوسم را تمدید کنم."
+      }
+    },
+    {
+      "word": "bucato",
+      "article": "il",
+      "english": "laundry, washing",
+      "farsi": "لباس‌های شستنی، رخت",
+      "example": {
+        "it": "Oggi piove, quindi il bucato lo faccio domani.",
+        "en": "It's raining today, so I'll do the laundry tomorrow.",
+        "fa": "امروز باران می‌آید، پس فردا لباس‌ها را می‌شویم."
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "The little words ci and ne in everyday speech",
+    "explanation": "\"Ci\" often means \"there\" and replaces a place already mentioned: \"Vai al bar? Sì, ci vado.\" \"Ne\" means \"of it\" or \"of them\", especially with quantities: \"Quanti cornetti vuoi? Ne voglio due.\" \"Ci\" can also replace \"a + something\" (\"Ci penso io\"), while \"ne\" can replace \"di + something\" (\"Ne parliamo dopo\"). Both usually go before the conjugated verb.",
+    "examples": [
+      {
+        "it": "Conosci quella trattoria? Ci andiamo stasera?",
+        "en": "Do you know that trattoria? Shall we go there tonight?",
+        "fa": "آن رستوران کوچک را می‌شناسی؟ امشب برویم آنجا؟"
+      },
+      {
+        "it": "Buono questo pane, ne prendo ancora un po'.",
+        "en": "This bread is good, I'll have a bit more of it.",
+        "fa": "این نان خوشمزه است، کمی دیگر از آن برمی‌دارم."
+      }
+    ]
+  }
+}
