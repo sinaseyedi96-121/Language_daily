@@ -1,0 +1,187 @@
+{
+  "lesson": 9,
+  "theme": {
+    "it": "Al lavoro",
+    "en": "at work: colleagues and meetings"
+  },
+  "generated_at": "2026-12-15T13:30:27+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "riunione",
+      "article": "la",
+      "plural": "le riunioni",
+      "level": "A2",
+      "english": "meeting",
+      "farsi": "جلسه",
+      "usage": "Very common at work. Say 'fare una riunione' or 'essere in riunione' (to be in a meeting). 'Meeting' is also used in offices, but 'riunione' is more natural.",
+      "synonyms": [
+        "l'incontro"
+      ],
+      "family": [
+        {
+          "word": "riunirsi",
+          "english": "to meet, to get together"
+        },
+        {
+          "word": "riunire",
+          "english": "to gather"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Domani mattina abbiamo una riunione alle nove.",
+          "en": "Tomorrow morning we have a meeting at nine.",
+          "fa": "فردا صبح ساعت نه جلسه داریم."
+        },
+        {
+          "it": "Scusa, non posso rispondere: sono in riunione.",
+          "en": "Sorry, I can't answer: I'm in a meeting.",
+          "fa": "ببخش، نمی‌توانم جواب بدهم: توی جلسه هستم."
+        }
+      ]
+    },
+    {
+      "word": "rimandare",
+      "article": null,
+      "plural": null,
+      "level": "B1",
+      "english": "to postpone, to put off",
+      "farsi": "به تعویق انداختن",
+      "usage": "Used for meetings, appointments and tasks. Often 'rimandare a' + day: 'rimandare a lunedì'. Also means 'to send back'.",
+      "synonyms": [
+        "posticipare",
+        "spostare"
+      ],
+      "family": [
+        {
+          "word": "il rimando",
+          "english": "postponement, reference"
+        },
+        {
+          "word": "mandare",
+          "english": "to send"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Possiamo rimandare la riunione a giovedì?",
+          "en": "Can we postpone the meeting to Thursday?",
+          "fa": "می‌توانیم جلسه را بیندازیم به پنجشنبه؟"
+        },
+        {
+          "it": "Non rimandare sempre le cose all'ultimo momento!",
+          "en": "Don't always put things off until the last minute!",
+          "fa": "همیشه کارها را به آخرین لحظه موکول نکن!"
+        }
+      ]
+    },
+    {
+      "word": "collega",
+      "article": "il",
+      "plural": "i colleghi",
+      "level": "A2",
+      "english": "colleague, coworker",
+      "farsi": "همکار",
+      "usage": "Masculine: il collega, i colleghi. Feminine: la collega, le colleghe. The article changes with gender, the noun form stays the same in the singular.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "la collega",
+          "english": "female colleague"
+        },
+        {
+          "word": "collaborare",
+          "english": "to collaborate"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Un mio collega mi ha dato un passaggio in macchina.",
+          "en": "One of my colleagues gave me a ride.",
+          "fa": "یکی از همکارانم مرا با ماشین رساند."
+        },
+        {
+          "it": "Vado a pranzo con le colleghe dell'ufficio.",
+          "en": "I'm going to lunch with the colleagues from the office.",
+          "fa": "با همکاران خانم اداره می‌روم ناهار."
+        }
+      ]
+    },
+    {
+      "word": "occuparsi",
+      "article": null,
+      "plural": null,
+      "level": "B1",
+      "english": "to take care of, to deal with",
+      "farsi": "رسیدگی کردن به، مسئول چیزی بودن",
+      "usage": "Always followed by 'di': 'occuparsi di qualcosa'. Very common for sharing tasks: 'Me ne occupo io' (I'll take care of it).",
+      "synonyms": [
+        "gestire",
+        "curare"
+      ],
+      "family": [
+        {
+          "word": "occupato",
+          "english": "busy, occupied"
+        },
+        {
+          "word": "l'occupazione",
+          "english": "occupation, employment"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Chi si occupa dei nuovi clienti?",
+          "en": "Who takes care of the new clients?",
+          "fa": "چه کسی مسئول مشتری‌های جدید است؟"
+        },
+        {
+          "it": "Non ti preoccupare, mi occupo io della presentazione.",
+          "en": "Don't worry, I'll take care of the presentation.",
+          "fa": "نگران نباش، من خودم به ارائه رسیدگی می‌کنم."
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "binario",
+      "article": "il",
+      "english": "platform, track",
+      "farsi": "سکوی قطار، خط ریل",
+      "example": {
+        "it": "Il treno per Milano parte dal binario sette.",
+        "en": "The train to Milan leaves from platform seven.",
+        "fa": "قطار میلان از سکوی هفت حرکت می‌کند."
+      }
+    },
+    {
+      "word": "ricetta",
+      "article": "la",
+      "english": "recipe; prescription",
+      "farsi": "دستور پخت؛ نسخه پزشک",
+      "example": {
+        "it": "Il medico mi ha scritto la ricetta per le medicine.",
+        "en": "The doctor wrote me the prescription for the medicine.",
+        "fa": "دکتر برایم نسخه داروها را نوشت."
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "Reflexive verbs: mi alzo, mi sono alzato/a",
+    "explanation": "Reflexive verbs use the pronouns mi, ti, si, ci, vi, si before the verb: mi alzo, ti lavi, si sveglia. In the passato prossimo they always take essere, and the past participle agrees with the subject: io mi sono alzato (man) or mi sono alzata (woman); loro si sono alzati/e. In the infinitive the pronoun attaches to the end: devo alzarmi presto.",
+    "examples": [
+      {
+        "it": "Stamattina mi sono alzata alle sei.",
+        "en": "This morning I got up at six.",
+        "fa": "امروز صبح ساعت شش بلند شدم."
+      },
+      {
+        "it": "Giulia si è dimenticata della riunione.",
+        "en": "Giulia forgot about the meeting.",
+        "fa": "جولیا جلسه را فراموش کرد."
+      }
+    ]
+  }
+}
