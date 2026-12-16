@@ -1,0 +1,177 @@
+{
+  "lesson": 10,
+  "theme": {
+    "it": "Il tempo e le stagioni",
+    "en": "weather and seasons"
+  },
+  "generated_at": "2026-12-16T14:15:10+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "ombrello",
+      "article": "l'",
+      "plural": "gli ombrelli",
+      "level": "A2",
+      "english": "umbrella",
+      "farsi": "چتر",
+      "usage": "Common verbs: prendere, aprire, chiudere l'ombrello. 'L'ombrellone' is a beach or patio umbrella.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "l'ombrellone",
+          "english": "beach umbrella, parasol"
+        },
+        {
+          "word": "l'ombra",
+          "english": "shade, shadow"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Prendi l'ombrello, che oggi pomeriggio piove.",
+          "en": "Take the umbrella, it's going to rain this afternoon.",
+          "fa": "چتر بردار، امروز بعدازظهر بارون میاد."
+        },
+        {
+          "it": "Ho dimenticato l'ombrello sull'autobus un'altra volta.",
+          "en": "I left my umbrella on the bus again.",
+          "fa": "دوباره چترم رو توی اتوبوس جا گذاشتم."
+        }
+      ]
+    },
+    {
+      "word": "schiarirsi",
+      "article": null,
+      "plural": null,
+      "level": "B1",
+      "english": "to clear up, to brighten (sky, weather)",
+      "farsi": "صاف شدن (هوا، آسمان)",
+      "usage": "For weather it's often 'si sta schiarendo' or 'si è schiarito'. 'Schiarirsi la voce' means to clear your throat.",
+      "synonyms": [
+        "rasserenarsi"
+      ],
+      "family": [
+        {
+          "word": "chiaro",
+          "english": "clear, light"
+        },
+        {
+          "word": "la schiarita",
+          "english": "sunny spell"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Se si schiarisce un po', andiamo a fare due passi.",
+          "en": "If it clears up a bit, we'll go for a walk.",
+          "fa": "اگه هوا یه کم صاف بشه، می‌ریم یه قدمی بزنیم."
+        },
+        {
+          "it": "Stamattina era tutto grigio, ma adesso il cielo si è schiarito.",
+          "en": "This morning it was all grey, but now the sky has cleared up.",
+          "fa": "امروز صبح همه‌جا گرفته بود، ولی الان آسمون صاف شده."
+        }
+      ]
+    },
+    {
+      "word": "nebbia",
+      "article": "la",
+      "plural": "le nebbie",
+      "level": "A2",
+      "english": "fog",
+      "farsi": "مه",
+      "usage": "Say 'c'è nebbia' for 'it's foggy'. Very common in winter in northern Italy.",
+      "synonyms": [
+        "la foschia"
+      ],
+      "family": [
+        {
+          "word": "nebbioso",
+          "english": "foggy"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Vai piano in macchina, c'è tanta nebbia stasera.",
+          "en": "Drive slowly, it's really foggy tonight.",
+          "fa": "با ماشین آروم برو، امشب خیلی مه هست."
+        },
+        {
+          "it": "Con questa nebbia non si vede neanche la casa di fronte.",
+          "en": "With this fog you can't even see the house across the street.",
+          "fa": "با این مه حتی خونهٔ روبه‌رو هم دیده نمی‌شه."
+        }
+      ]
+    },
+    {
+      "word": "afoso",
+      "article": null,
+      "plural": null,
+      "level": "B1",
+      "english": "muggy, sultry",
+      "farsi": "شرجی، دم‌کرده",
+      "usage": "Used for hot, humid, airless weather. People also say 'c'è afa'.",
+      "synonyms": [
+        "soffocante"
+      ],
+      "family": [
+        {
+          "word": "l'afa",
+          "english": "muggy heat"
+        }
+      ],
+      "examples": [
+        {
+          "it": "A luglio a Milano è così afoso che non riesco a dormire.",
+          "en": "In July it's so muggy in Milan that I can't sleep.",
+          "fa": "تیرماه توی میلان هوا اون‌قدر شرجیه که نمی‌تونم بخوابم."
+        },
+        {
+          "it": "Oggi è troppo afoso per uscire, aspettiamo stasera.",
+          "en": "It's too muggy to go out today, let's wait until this evening.",
+          "fa": "امروز هوا زیادی دم داره که بریم بیرون، صبر کنیم تا عصر."
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "ordinare",
+      "article": null,
+      "english": "to order",
+      "farsi": "سفارش دادن",
+      "example": {
+        "it": "Con questo freddo ordiniamo una pizza e restiamo a casa.",
+        "en": "It's so cold, let's order a pizza and stay in.",
+        "fa": "توی این سرما یه پیتزا سفارش بدیم و بمونیم خونه."
+      }
+    },
+    {
+      "word": "carrello",
+      "article": "il",
+      "english": "shopping cart, trolley",
+      "farsi": "چرخ خرید",
+      "example": {
+        "it": "Pioveva così forte che ho lasciato il carrello e sono corso in macchina.",
+        "en": "It was raining so hard that I left the trolley and ran to the car.",
+        "fa": "اون‌قدر بارون شدید بود که چرخ خرید رو ول کردم و دویدم سمت ماشین."
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "Futuro semplice and the future of guessing",
+    "explanation": "Form the futuro semplice by adding -ò, -ai, -à, -emo, -ete, -anno to the future stem; -are verbs change a to e (parlerò, prenderò, dormirò). Learn the common irregular stems: essere sar-, avere avr-, fare far-, andare andr-, venire verr-. For near, planned events Italians often just use the present (Domani lavoro). The future is also used to guess about the present, like 'must be' or 'probably': Sarà stanco means 'He's probably tired'.",
+    "examples": [
+      {
+        "it": "Nel weekend farà bel tempo e andremo al mare.",
+        "en": "The weather will be nice this weekend and we'll go to the seaside.",
+        "fa": "آخر هفته هوا خوب می‌شه و می‌ریم دریا."
+      },
+      {
+        "it": "Marco non risponde: sarà ancora bloccato nella nebbia.",
+        "en": "Marco isn't answering: he's probably still stuck in the fog.",
+        "fa": "مارکو جواب نمی‌ده؛ لابد هنوز توی مه گیر کرده."
+      }
+    ]
+  }
+}

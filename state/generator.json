@@ -1,16 +1,16 @@
 {
-  "next_lesson": 10,
-  "grammar_index": 9,
+  "next_lesson": 11,
+  "grammar_index": 10,
   "inbox_consumed": 0,
   "vocab": {
     "carrello": {
       "word": "carrello",
       "article": "il",
       "first_lesson": 1,
-      "review_count": 1,
-      "next_review": 10,
-      "last_review": 3,
-      "times_reviewed": 1
+      "review_count": 2,
+      "next_review": 31,
+      "last_review": 10,
+      "times_reviewed": 2
     },
     "scadenza": {
       "word": "scadenza",
@@ -61,8 +61,8 @@
       "word": "tosse",
       "article": "la",
       "first_lesson": 2,
-      "review_count": 0,
-      "next_review": 4
+      "review_count": 1,
+      "next_review": 11
     },
     "gonfio": {
       "word": "gonfio",
@@ -245,8 +245,10 @@
       "word": "ordinare",
       "article": null,
       "first_lesson": 8,
-      "review_count": 0,
-      "next_review": 10
+      "review_count": 1,
+      "next_review": 17,
+      "last_review": 10,
+      "times_reviewed": 1
     },
     "consigliare": {
       "word": "consigliare",
@@ -282,6 +284,34 @@
       "first_lesson": 9,
       "review_count": 0,
       "next_review": 11
+    },
+    "ombrello": {
+      "word": "ombrello",
+      "article": "l'",
+      "first_lesson": 10,
+      "review_count": 0,
+      "next_review": 12
+    },
+    "schiarirsi": {
+      "word": "schiarirsi",
+      "article": null,
+      "first_lesson": 10,
+      "review_count": 0,
+      "next_review": 12
+    },
+    "nebbia": {
+      "word": "nebbia",
+      "article": "la",
+      "first_lesson": 10,
+      "review_count": 0,
+      "next_review": 12
+    },
+    "afoso": {
+      "word": "afoso",
+      "article": null,
+      "first_lesson": 10,
+      "review_count": 0,
+      "next_review": 12
     }
   }
 }
