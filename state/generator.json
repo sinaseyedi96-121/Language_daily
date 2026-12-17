@@ -1,6 +1,6 @@
 {
-  "next_lesson": 11,
-  "grammar_index": 10,
+  "next_lesson": 12,
+  "grammar_index": 11,
   "inbox_consumed": 0,
   "vocab": {
     "carrello": {
@@ -61,8 +61,10 @@
       "word": "tosse",
       "article": "la",
       "first_lesson": 2,
-      "review_count": 1,
-      "next_review": 11
+      "review_count": 2,
+      "next_review": 32,
+      "last_review": 11,
+      "times_reviewed": 1
     },
     "gonfio": {
       "word": "gonfio",
@@ -86,8 +88,8 @@
       "word": "stendere",
       "article": null,
       "first_lesson": 3,
-      "review_count": 0,
-      "next_review": 5
+      "review_count": 1,
+      "next_review": 12
     },
     "spazzatura": {
       "word": "spazzatura",
@@ -261,8 +263,10 @@
       "word": "riunione",
       "article": "la",
       "first_lesson": 9,
-      "review_count": 0,
-      "next_review": 11
+      "review_count": 1,
+      "next_review": 18,
+      "last_review": 11,
+      "times_reviewed": 1
     },
     "rimandare": {
       "word": "rimandare",
@@ -312,6 +316,34 @@
       "first_lesson": 10,
       "review_count": 0,
       "next_review": 12
+    },
+    "arrabbiato": {
+      "word": "arrabbiato",
+      "article": null,
+      "first_lesson": 11,
+      "review_count": 0,
+      "next_review": 13
+    },
+    "sfogarsi": {
+      "word": "sfogarsi",
+      "article": null,
+      "first_lesson": 11,
+      "review_count": 0,
+      "next_review": 13
+    },
+    "paura": {
+      "word": "paura",
+      "article": "la",
+      "first_lesson": 11,
+      "review_count": 0,
+      "next_review": 13
+    },
+    "sollevato": {
+      "word": "sollevato",
+      "article": null,
+      "first_lesson": 11,
+      "review_count": 0,
+      "next_review": 13
     }
   }
 }

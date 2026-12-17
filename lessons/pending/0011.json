@@ -1,0 +1,183 @@
+{
+  "lesson": 11,
+  "theme": {
+    "it": "Emozioni e stati d'animo",
+    "en": "feelings and moods"
+  },
+  "generated_at": "2026-12-17T13:34:02+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "arrabbiato",
+      "article": null,
+      "plural": null,
+      "level": "A2",
+      "english": "angry",
+      "farsi": "عصبانی",
+      "usage": "Use 'arrabbiato con' + person and 'arrabbiato per' + reason. The ending agrees: arrabbiata, arrabbiati, arrabbiate.",
+      "synonyms": [
+        "infuriato"
+      ],
+      "family": [
+        {
+          "word": "arrabbiarsi",
+          "english": "to get angry"
+        },
+        {
+          "word": "la rabbia",
+          "english": "anger"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Sei ancora arrabbiata con me per ieri sera?",
+          "en": "Are you still angry with me about last night?",
+          "fa": "هنوز به خاطر دیشب از دستم عصبانی هستی؟"
+        },
+        {
+          "it": "Il vicino era arrabbiato perché gli avevano parcheggiato davanti al garage.",
+          "en": "The neighbour was angry because someone had parked in front of his garage.",
+          "fa": "همسایه عصبانی بود چون جلوی گاراژش پارک کرده بودند."
+        }
+      ]
+    },
+    {
+      "word": "sfogarsi",
+      "article": null,
+      "plural": null,
+      "level": "B1",
+      "english": "to vent, to let it all out",
+      "farsi": "درد دل کردن، خود را خالی کردن",
+      "usage": "Reflexive: 'sfogarsi con' someone. 'Sfogarsi su' someone means taking your frustration out on them.",
+      "synonyms": [
+        "confidarsi"
+      ],
+      "family": [
+        {
+          "word": "lo sfogo",
+          "english": "outburst, venting"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Scusa se ti chiamo a quest'ora, ma avevo bisogno di sfogarmi.",
+          "en": "Sorry for calling at this hour, but I needed to vent.",
+          "fa": "ببخش که این وقت زنگ می‌زنم، ولی لازم داشتم باهات درد دل کنم."
+        },
+        {
+          "it": "Quando ha problemi al lavoro, si sfoga con sua sorella.",
+          "en": "When he has problems at work, he vents to his sister.",
+          "fa": "وقتی سر کار مشکلی دارد، با خواهرش درد دل می‌کند."
+        }
+      ]
+    },
+    {
+      "word": "paura",
+      "article": "la",
+      "plural": "le paure",
+      "level": "A2",
+      "english": "fear",
+      "farsi": "ترس",
+      "usage": "Italian uses 'avere paura di' (to be afraid of), not 'essere'. 'Fare paura' means to be scary.",
+      "synonyms": [
+        "il timore"
+      ],
+      "family": [
+        {
+          "word": "pauroso",
+          "english": "fearful; scary"
+        },
+        {
+          "word": "impaurito",
+          "english": "frightened"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Mio figlio ha paura del dentista.",
+          "en": "My son is afraid of the dentist.",
+          "fa": "پسرم از دندان‌پزشک می‌ترسد."
+        },
+        {
+          "it": "Mamma mia, che paura! Non ti avevo sentito entrare.",
+          "en": "Goodness, you scared me! I didn't hear you come in.",
+          "fa": "وای، چقدر ترسیدم! نشنیدم آمدی تو."
+        }
+      ]
+    },
+    {
+      "word": "sollevato",
+      "article": null,
+      "plural": null,
+      "level": "B1",
+      "english": "relieved",
+      "farsi": "آسوده‌خاطر، راحت‌شده",
+      "usage": "Often with 'sentirsi' or 'essere'. It is also the past participle of 'sollevare' (to lift).",
+      "synonyms": [
+        "rassicurato"
+      ],
+      "family": [
+        {
+          "word": "il sollievo",
+          "english": "relief"
+        },
+        {
+          "word": "sollevare",
+          "english": "to lift; to relieve"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Quando il medico mi ha detto che non era niente, mi sono sentito sollevato.",
+          "en": "When the doctor told me it was nothing, I felt relieved.",
+          "fa": "وقتی دکتر گفت چیز مهمی نیست، خیالم راحت شد."
+        },
+        {
+          "it": "Sono proprio sollevata che tu sia arrivato a casa sano e salvo.",
+          "en": "I'm so relieved you got home safe and sound.",
+          "fa": "واقعاً خیالم راحت شد که صحیح و سالم رسیدی خانه."
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "la riunione",
+      "article": "la",
+      "english": "meeting",
+      "farsi": "جلسه",
+      "example": {
+        "it": "Dopo quella riunione di tre ore ero davvero sfinito.",
+        "en": "After that three-hour meeting I was really exhausted.",
+        "fa": "بعد از آن جلسهٔ سه‌ساعته واقعاً از پا افتاده بودم."
+      }
+    },
+    {
+      "word": "la tosse",
+      "article": "la",
+      "english": "cough",
+      "farsi": "سرفه",
+      "example": {
+        "it": "Questa tosse non mi fa dormire e sono sempre nervoso.",
+        "en": "This cough keeps me awake and I'm always irritable.",
+        "fa": "این سرفه نمی‌گذارد بخوابم و همیشه کلافه‌ام."
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "Condizionale presente for polite requests and wishes (vorrei, potrebbe)",
+    "explanation": "The present conditional works like English 'would' or 'could' and makes requests sound polite: 'Voglio un caffè' can sound blunt, while 'Vorrei un caffè' is what you'd say at the bar. To ask someone to do something, use potrebbe + infinitive with Lei (formal) and potresti + infinitive with tu (informal). For wishes, use vorrei or mi piacerebbe + infinitive, as in 'Mi piacerebbe riposarmi un po''.",
+    "examples": [
+      {
+        "it": "Potrebbe ripetere, per favore?",
+        "en": "Could you repeat that, please?",
+        "fa": "ممکن است لطفاً دوباره بگویید؟"
+      },
+      {
+        "it": "Vorrei sentirmi più tranquillo prima dell'esame.",
+        "en": "I'd like to feel calmer before the exam.",
+        "fa": "دلم می‌خواهد قبل از امتحان آرام‌تر باشم."
+      }
+    ]
+  }
+}
