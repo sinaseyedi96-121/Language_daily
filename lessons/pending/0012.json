@@ -1,0 +1,206 @@
+{
+  "lesson": 12,
+  "theme": {
+    "it": "Chiacchiere e nuove amicizie",
+    "en": "small talk and making friends"
+  },
+  "generated_at": "2026-12-18T12:45:11+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "chiacchierare",
+      "article": null,
+      "plural": null,
+      "level": "A2",
+      "english": "to chat",
+      "farsi": "گپ زدن",
+      "usage": "Informal and very common. Often 'chiacchierare con qualcuno' or 'fare due chiacchiere'. The noun 'la chiacchierata' means a nice long chat.",
+      "synonyms": [
+        "parlare",
+        "conversare"
+      ],
+      "family": [
+        {
+          "word": "la chiacchiera",
+          "english": "chat, small talk"
+        },
+        {
+          "word": "la chiacchierata",
+          "english": "a chat"
+        },
+        {
+          "word": "chiacchierone",
+          "english": "talkative"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Ieri ho chiacchierato per un'ora con la mia vicina.",
+          "en": "Yesterday I chatted with my neighbour for an hour.",
+          "fa": "دیروز یک ساعت با همسایه‌ام گپ زدم."
+        },
+        {
+          "it": "Ti va di chiacchierare un po' davanti a un caffè?",
+          "en": "Do you feel like chatting for a bit over a coffee?",
+          "fa": "دوست داری کمی پای یک قهوه گپ بزنیم؟"
+        }
+      ]
+    },
+    {
+      "word": "frequentare",
+      "article": null,
+      "plural": null,
+      "level": "B1",
+      "english": "to see regularly, to hang out with; to attend",
+      "farsi": "رفت‌وآمد داشتن با، مرتب رفتن به",
+      "usage": "Used for people ('frequentare degli amici') and places or courses ('frequentare un corso'). It does not mean 'to frequent' in a negative way.",
+      "synonyms": [
+        "vedere spesso"
+      ],
+      "family": [
+        {
+          "word": "frequente",
+          "english": "frequent"
+        },
+        {
+          "word": "la frequenza",
+          "english": "frequency, attendance"
+        },
+        {
+          "word": "frequentemente",
+          "english": "frequently"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Frequento un corso di italiano e ho conosciuto molte persone.",
+          "en": "I attend an Italian course and I've met a lot of people.",
+          "fa": "من در یک کلاس ایتالیایی شرکت می‌کنم و با آدم‌های زیادی آشنا شده‌ام."
+        },
+        {
+          "it": "Non frequento più quelle persone, siamo troppo diversi.",
+          "en": "I don't see those people anymore, we're too different.",
+          "fa": "دیگر با آن آدم‌ها رفت‌وآمد ندارم، خیلی با هم فرق داریم."
+        }
+      ]
+    },
+    {
+      "word": "simpatico",
+      "article": null,
+      "plural": null,
+      "level": "A2",
+      "english": "nice, likeable, pleasant",
+      "farsi": "خوش‌برخورد، دوست‌داشتنی",
+      "usage": "Said of people. False friend: it is not 'sympathetic'. The opposite is 'antipatico'. For 'sympathetic' use 'comprensivo'.",
+      "synonyms": [
+        "piacevole",
+        "simpatica"
+      ],
+      "family": [
+        {
+          "word": "la simpatia",
+          "english": "liking, warmth"
+        },
+        {
+          "word": "antipatico",
+          "english": "unpleasant, disliked"
+        },
+        {
+          "word": "simpatizzare",
+          "english": "to take a liking to"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Il tuo amico è davvero simpatico, mi è piaciuto subito.",
+          "en": "Your friend is really nice, I liked him right away.",
+          "fa": "دوستت واقعاً خوش‌برخورد است، همان اول از او خوشم آمد."
+        },
+        {
+          "it": "La nuova collega è molto simpatica e ride sempre.",
+          "en": "The new colleague is very likeable and always laughs.",
+          "fa": "همکار جدید خیلی دوست‌داشتنی است و همیشه می‌خندد."
+        }
+      ]
+    },
+    {
+      "word": "socievole",
+      "article": null,
+      "plural": null,
+      "level": "B1",
+      "english": "sociable, outgoing",
+      "farsi": "اجتماعی، خوش‌معاشرت",
+      "usage": "Describes someone who easily talks to and befriends others. Same form for masculine and feminine. Opposite: 'timido' or 'chiuso'.",
+      "synonyms": [
+        "aperto",
+        "estroverso"
+      ],
+      "family": [
+        {
+          "word": "la socievolezza",
+          "english": "sociability"
+        },
+        {
+          "word": "sociale",
+          "english": "social"
+        },
+        {
+          "word": "la società",
+          "english": "society"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Sei così socievole che hai già fatto amicizia con tutto il palazzo!",
+          "en": "You're so outgoing that you've already made friends with the whole building!",
+          "fa": "آنقدر خوش‌معاشرتی که با تمام ساختمان دوست شده‌ای!"
+        },
+        {
+          "it": "Io non sono molto socievole, ci metto un po' a fidarmi.",
+          "en": "I'm not very sociable, it takes me a while to trust people.",
+          "fa": "من خیلی اجتماعی نیستم، کمی طول می‌کشد تا اعتماد کنم."
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "afoso",
+      "article": null,
+      "english": "muggy, sultry",
+      "farsi": "شرجی، خفه",
+      "example": {
+        "it": "A luglio la sera è sempre afosa e non si dorme.",
+        "en": "In July the evenings are always muggy and you can't sleep.",
+        "fa": "در تیرماه شب‌ها همیشه شرجی است و آدم نمی‌تواند بخوابد."
+      }
+    },
+    {
+      "word": "stendere",
+      "article": null,
+      "english": "to hang out (laundry), to spread",
+      "farsi": "پهن کردن (لباس)",
+      "example": {
+        "it": "Stendo i panni sul balcone appena finisce la lavatrice.",
+        "en": "I hang the clothes on the balcony as soon as the washing machine finishes.",
+        "fa": "به محض تمام شدن ماشین لباسشویی، لباس‌ها را روی بالکن پهن می‌کنم."
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "Informal imperative (tu/voi) and pronouns attached (dimmi, fallo, vattene)",
+    "explanation": "In the affirmative tu and voi imperative, pronouns attach to the end of the verb: dimmi, fallo, ditemi, fatelo. With the short tu forms da', di', fa', sta', va', the first consonant of the pronoun doubles: dammi, dimmi, fammi, vattene (but gli does not double: dagli). In the negative you can attach the pronoun to the infinitive or put it before the verb: non dirmelo or non me lo dire. With two pronouns, the order is indirect then direct and the form changes: me lo, te lo, glielo (dimmelo, daglielo).",
+    "examples": [
+      {
+        "it": "Dimmi tutto, sono curioso! Non farlo aspettare, chiamalo.",
+        "en": "Tell me everything, I'm curious! Don't keep him waiting, call him.",
+        "fa": "همه‌چیز را بگو، کنجکاوم! منتظرش نگذار، به او زنگ بزن."
+      },
+      {
+        "it": "Ragazzi, sedetevi e fatelo con calma. Non dirmelo adesso!",
+        "en": "Guys, sit down and do it calmly. Don't tell me now!",
+        "fa": "بچه‌ها، بنشینید و با آرامش انجامش بدهید. الان به من نگو!"
+      }
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "next_lesson": 12,
-  "grammar_index": 11,
+  "next_lesson": 13,
+  "grammar_index": 12,
   "inbox_consumed": 0,
   "vocab": {
     "carrello": {
@@ -88,8 +88,10 @@
       "word": "stendere",
       "article": null,
       "first_lesson": 3,
-      "review_count": 1,
-      "next_review": 12
+      "review_count": 2,
+      "next_review": 33,
+      "last_review": 12,
+      "times_reviewed": 1
     },
     "spazzatura": {
       "word": "spazzatura",
@@ -113,8 +115,8 @@
       "word": "affitto",
       "article": "l'",
       "first_lesson": 4,
-      "review_count": 0,
-      "next_review": 6
+      "review_count": 1,
+      "next_review": 13
     },
     "caparra": {
       "word": "caparra",
@@ -129,15 +131,15 @@
       "word": "arredato",
       "article": null,
       "first_lesson": 4,
-      "review_count": 0,
-      "next_review": 6
+      "review_count": 1,
+      "next_review": 13
     },
     "traslocare": {
       "word": "traslocare",
       "article": null,
       "first_lesson": 4,
-      "review_count": 0,
-      "next_review": 6
+      "review_count": 1,
+      "next_review": 13
     },
     "bolletta": {
       "word": "bolletta",
@@ -314,8 +316,10 @@
       "word": "afoso",
       "article": null,
       "first_lesson": 10,
-      "review_count": 0,
-      "next_review": 12
+      "review_count": 1,
+      "next_review": 19,
+      "last_review": 12,
+      "times_reviewed": 1
     },
     "arrabbiato": {
       "word": "arrabbiato",
@@ -344,6 +348,34 @@
       "first_lesson": 11,
       "review_count": 0,
       "next_review": 13
+    },
+    "chiacchierare": {
+      "word": "chiacchierare",
+      "article": null,
+      "first_lesson": 12,
+      "review_count": 0,
+      "next_review": 14
+    },
+    "frequentare": {
+      "word": "frequentare",
+      "article": null,
+      "first_lesson": 12,
+      "review_count": 0,
+      "next_review": 14
+    },
+    "simpatico": {
+      "word": "simpatico",
+      "article": null,
+      "first_lesson": 12,
+      "review_count": 0,
+      "next_review": 14
+    },
+    "socievole": {
+      "word": "socievole",
+      "article": null,
+      "first_lesson": 12,
+      "review_count": 0,
+      "next_review": 14
     }
   }
 }
