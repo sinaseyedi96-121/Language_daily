@@ -1,6 +1,6 @@
 {
-  "next_lesson": 13,
-  "grammar_index": 12,
+  "next_lesson": 14,
+  "grammar_index": 13,
   "inbox_consumed": 0,
   "vocab": {
     "carrello": {
@@ -138,8 +138,10 @@
       "word": "traslocare",
       "article": null,
       "first_lesson": 4,
-      "review_count": 1,
-      "next_review": 13
+      "review_count": 2,
+      "next_review": 34,
+      "last_review": 13,
+      "times_reviewed": 1
     },
     "bolletta": {
       "word": "bolletta",
@@ -154,22 +156,22 @@
       "word": "bonifico",
       "article": "il",
       "first_lesson": 5,
-      "review_count": 0,
-      "next_review": 7
+      "review_count": 1,
+      "next_review": 14
     },
     "conto": {
       "word": "conto",
       "article": "il",
       "first_lesson": 5,
-      "review_count": 0,
-      "next_review": 7
+      "review_count": 1,
+      "next_review": 14
     },
     "addebitare": {
       "word": "addebitare",
       "article": null,
       "first_lesson": 5,
-      "review_count": 0,
-      "next_review": 7
+      "review_count": 1,
+      "next_review": 14
     },
     "modulo": {
       "word": "modulo",
@@ -325,8 +327,10 @@
       "word": "arrabbiato",
       "article": null,
       "first_lesson": 11,
-      "review_count": 0,
-      "next_review": 13
+      "review_count": 1,
+      "next_review": 20,
+      "last_review": 13,
+      "times_reviewed": 1
     },
     "sfogarsi": {
       "word": "sfogarsi",
@@ -376,6 +380,34 @@
       "first_lesson": 12,
       "review_count": 0,
       "next_review": 14
+    },
+    "squillare": {
+      "word": "squillare",
+      "article": null,
+      "first_lesson": 13,
+      "review_count": 0,
+      "next_review": 15
+    },
+    "rispondere": {
+      "word": "rispondere",
+      "article": null,
+      "first_lesson": 13,
+      "review_count": 0,
+      "next_review": 15
+    },
+    "linea": {
+      "word": "linea",
+      "article": "la",
+      "first_lesson": 13,
+      "review_count": 0,
+      "next_review": 15
+    },
+    "richiamare": {
+      "word": "richiamare",
+      "article": null,
+      "first_lesson": 13,
+      "review_count": 0,
+      "next_review": 15
     }
   }
 }
