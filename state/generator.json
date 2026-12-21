@@ -1,6 +1,6 @@
 {
-  "next_lesson": 15,
-  "grammar_index": 14,
+  "next_lesson": 16,
+  "grammar_index": 15,
   "inbox_consumed": 0,
   "vocab": {
     "carrello": {
@@ -202,8 +202,10 @@
       "word": "ricevuta",
       "article": "la",
       "first_lesson": 6,
-      "review_count": 1,
-      "next_review": 15
+      "review_count": 2,
+      "next_review": 36,
+      "last_review": 15,
+      "times_reviewed": 1
     },
     "binario": {
       "word": "binario",
@@ -218,22 +220,22 @@
       "word": "coincidenza",
       "article": "la",
       "first_lesson": 7,
-      "review_count": 0,
-      "next_review": 9
+      "review_count": 1,
+      "next_review": 16
     },
     "fermata": {
       "word": "fermata",
       "article": "la",
       "first_lesson": 7,
-      "review_count": 0,
-      "next_review": 9
+      "review_count": 1,
+      "next_review": 16
     },
     "timbrare": {
       "word": "timbrare",
       "article": null,
       "first_lesson": 7,
-      "review_count": 0,
-      "next_review": 9
+      "review_count": 1,
+      "next_review": 16
     },
     "cameriere": {
       "word": "cameriere",
@@ -410,8 +412,10 @@
       "word": "richiamare",
       "article": null,
       "first_lesson": 13,
-      "review_count": 0,
-      "next_review": 15
+      "review_count": 1,
+      "next_review": 22,
+      "last_review": 15,
+      "times_reviewed": 1
     },
     "patente": {
       "word": "patente",
@@ -440,6 +444,34 @@
       "first_lesson": 14,
       "review_count": 0,
       "next_review": 16
+    },
+    "maglione": {
+      "word": "maglione",
+      "article": "il",
+      "first_lesson": 15,
+      "review_count": 0,
+      "next_review": 17
+    },
+    "camerino": {
+      "word": "camerino",
+      "article": "il",
+      "first_lesson": 15,
+      "review_count": 0,
+      "next_review": 17
+    },
+    "stretto": {
+      "word": "stretto",
+      "article": null,
+      "first_lesson": 15,
+      "review_count": 0,
+      "next_review": 17
+    },
+    "cambiare idea": {
+      "word": "cambiare idea",
+      "article": null,
+      "first_lesson": 15,
+      "review_count": 0,
+      "next_review": 17
     }
   }
 }
