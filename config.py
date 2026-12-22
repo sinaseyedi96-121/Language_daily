@@ -5,7 +5,7 @@ Two halves, connected only through this git repo:
   - generate_lessons.py  runs on the Mac. Claude Code (Sonnet, medium effort,
     your Claude subscription - no API key) writes lessons into lessons/pending/.
   - publish.py           runs on GitHub Actions. No AI at all: it posts the
-    oldest pending lesson to Telegram (+ an Italian voice note) and collects
+    oldest pending lesson to Telegram (+ an Italian/English voice note) and collects
     the words you DM the bot.
 
 Each half owns its own state file, so they never edit the same file:
@@ -30,7 +30,7 @@ TZ = ZoneInfo("Europe/Rome")
 POST_HOUR = 8            # lessons go out at 08:00 Italian time (DST handled)
 
 # ---- lesson shape -----------------------------------------------------------
-LEVEL = "A2/B1"
+LEVEL = "A1/A2"
 NEW_WORDS_PER_LESSON = 4
 REVIEWS_PER_LESSON = 2
 EXAMPLES_PER_WORD = 2
@@ -44,7 +44,12 @@ REVIEW_INTERVALS = [2, 7, 21, 60]
 REVIEW_WINDOW = 5
 
 # ---- voice (Microsoft Edge TTS, free, no key) -------------------------------
+# Every line is spoken separately by a native voice for its language, then the
+# clips are joined, so neither language is read with a foreign accent.
 VOICE = "it-IT-ElsaNeural"
+VOICE_EN = "en-US-JennyNeural"
+PAUSE_BEFORE_ENGLISH = 0.5   # seconds between an Italian line and its translation
+PAUSE_BETWEEN_LINES = 0.9    # seconds before the next Italian line
 
 
 def now_local():

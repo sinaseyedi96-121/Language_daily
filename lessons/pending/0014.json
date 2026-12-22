@@ -4,70 +4,17 @@
     "it": "La macchina e la strada",
     "en": "the car and driving"
   },
-  "generated_at": "2026-12-20T08:41:12+01:00",
+  "generated_at": "2026-12-22T01:13:19+01:00",
   "generated_by": "Claude Code on Mac (sonnet, medium effort)",
   "new_words": [
-    {
-      "word": "patente",
-      "article": "la",
-      "plural": "le patenti",
-      "level": "A2",
-      "english": "driving licence",
-      "farsi": "گواهینامه رانندگی",
-      "usage": "Say 'prendere la patente' (get one) and 'guidare senza patente'. Don't confuse it with 'il passaporto' or 'la carta d'identità'.",
-      "synonyms": [],
-      "family": [],
-      "examples": [
-        {
-          "it": "Ho preso la patente a diciotto anni.",
-          "en": "I got my driving licence when I was eighteen.",
-          "fa": "من وقتی هجده سالم بود گواهینامه گرفتم."
-        },
-        {
-          "it": "Mi dai la patente e il libretto, per favore?",
-          "en": "Can you give me your licence and the car registration, please?",
-          "fa": "لطفاً گواهینامه و کارت ماشینت را به من می‌دهی؟"
-        }
-      ]
-    },
-    {
-      "word": "multa",
-      "article": "la",
-      "plural": "le multe",
-      "level": "B1",
-      "english": "fine, parking/traffic ticket",
-      "farsi": "جریمه",
-      "usage": "Typical collocations: 'prendere una multa', 'pagare la multa', 'fare una multa' (said by the police). Not the same as a prison sentence.",
-      "synonyms": [
-        "la sanzione the fine"
-      ],
-      "family": [
-        {
-          "word": "multare",
-          "english": "to fine"
-        }
-      ],
-      "examples": [
-        {
-          "it": "Ho preso una multa perché ho parcheggiato in doppia fila.",
-          "en": "I got a fine because I double-parked.",
-          "fa": "جریمه شدم چون دوبله پارک کرده بودم."
-        },
-        {
-          "it": "Devi pagare la multa entro trenta giorni.",
-          "en": "You have to pay the fine within thirty days.",
-          "fa": "باید جریمه را تا سی روز دیگر پرداخت کنی."
-        }
-      ]
-    },
     {
       "word": "parcheggio",
       "article": "il",
       "plural": "i parcheggi",
       "level": "A2",
-      "english": "parking space, car park",
+      "english": "parking space or car park",
       "farsi": "پارکینگ، جای پارک",
-      "usage": "Used both for a car park and for a single space: 'Non trovo parcheggio'. Note: no article after 'trovare' in this phrase.",
+      "usage": "Means both a car park and a single space. Common phrase: cercare parcheggio, to look for parking.",
       "synonyms": [
         "il posteggio"
       ],
@@ -75,91 +22,157 @@
         {
           "word": "parcheggiare",
           "english": "to park"
+        },
+        {
+          "word": "il parcheggiatore",
+          "english": "parking attendant"
         }
       ],
       "examples": [
         {
-          "it": "Non c'è mai parcheggio vicino al mercato.",
-          "en": "There is never any parking near the market.",
-          "fa": "نزدیک بازار هیچ‌وقت جای پارک پیدا نمی‌شود."
+          "it": "Non trovo parcheggio vicino a casa.",
+          "en": "I can't find parking near home.",
+          "fa": "نزدیک خانه جای پارک پیدا نمی‌کنم."
         },
         {
-          "it": "Il parcheggio è a pagamento fino alle otto di sera.",
-          "en": "Parking is paid until eight in the evening.",
-          "fa": "پارکینگ تا ساعت هشت شب پولی است."
+          "it": "Il parcheggio costa due euro all'ora.",
+          "en": "Parking costs two euros an hour.",
+          "fa": "پارکینگ ساعتی دو یورو است."
         }
       ]
     },
     {
-      "word": "fare il pieno",
+      "word": "guidare",
       "article": null,
       "plural": null,
-      "level": "B1",
-      "english": "to fill up the tank",
-      "farsi": "باک را پر کردن",
-      "usage": "Said at petrol stations: 'Faccio il pieno?' or to the attendant 'Il pieno, per favore'. Also 'benzina' or 'diesel' can follow.",
+      "level": "A1",
+      "english": "to drive",
+      "farsi": "رانندگی کردن",
+      "usage": "Use guidare for driving a car. Saying I go by car is vado in macchina.",
       "synonyms": [],
       "family": [
         {
-          "word": "pieno",
-          "english": "full"
+          "word": "la guida",
+          "english": "driving or guide"
         },
         {
-          "word": "riempire",
-          "english": "to fill"
+          "word": "il guidatore",
+          "english": "driver"
         }
       ],
       "examples": [
         {
-          "it": "Prima di partire facciamo il pieno, così non ci fermiamo in autostrada.",
-          "en": "Let's fill up before leaving, so we don't have to stop on the motorway.",
-          "fa": "قبل از رفتن باک را پر کنیم تا در اتوبان نایستیم."
+          "it": "Sai guidare la macchina?",
+          "en": "Can you drive a car?",
+          "fa": "رانندگی بلدی؟"
         },
         {
-          "it": "Ho fatto il pieno e ho speso settanta euro.",
-          "en": "I filled the tank and spent seventy euros.",
-          "fa": "باک را پر کردم و هفتاد یورو خرج شد."
+          "it": "Stasera guido io.",
+          "en": "I'm driving tonight.",
+          "fa": "امشب من رانندگی می‌کنم."
+        }
+      ]
+    },
+    {
+      "word": "patente",
+      "article": "la",
+      "plural": "le patenti",
+      "level": "A2",
+      "english": "driving licence",
+      "farsi": "گواهینامه‌ی رانندگی",
+      "usage": "Common phrases: prendere la patente, to get your licence, and patente scaduta, expired licence.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "il patentino",
+          "english": "moped licence or small permit"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Ho dimenticato la patente a casa.",
+          "en": "I left my driving licence at home.",
+          "fa": "گواهینامه‌ام را در خانه جا گذاشتم."
+        },
+        {
+          "it": "Voglio prendere la patente italiana.",
+          "en": "I want to get an Italian driving licence.",
+          "fa": "می‌خواهم گواهینامه‌ی ایتالیایی بگیرم."
+        }
+      ]
+    },
+    {
+      "word": "strada",
+      "article": "la",
+      "plural": "le strade",
+      "level": "A1",
+      "english": "road or street",
+      "farsi": "خیابان، جاده، راه",
+      "usage": "Also means the way to a place. Chiedere la strada means to ask for directions.",
+      "synonyms": [
+        "la via"
+      ],
+      "family": [
+        {
+          "word": "stradale",
+          "english": "relating to roads"
+        },
+        {
+          "word": "l'autostrada",
+          "english": "motorway"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Questa strada è molto stretta.",
+          "en": "This street is very narrow.",
+          "fa": "این خیابان خیلی باریک است."
+        },
+        {
+          "it": "Scusi, ho sbagliato strada.",
+          "en": "Sorry, I took the wrong road.",
+          "fa": "ببخشید، راه را اشتباه آمدم."
         }
       ]
     }
   ],
   "review_words": [
     {
-      "word": "simpatico",
+      "word": "frequentare",
       "article": null,
-      "english": "nice, likeable",
-      "farsi": "خوش‌برخورد، دوست‌داشتنی",
+      "english": "to attend, or to spend time with someone",
+      "farsi": "در کلاسی شرکت کردن، با کسی رفت‌وآمد داشتن",
       "example": {
-        "it": "Il nuovo vicino è molto simpatico.",
-        "en": "The new neighbour is very nice.",
-        "fa": "همسایه جدید خیلی خوش‌برخورد است."
+        "it": "Frequento un corso di italiano la sera.",
+        "en": "I attend an Italian course in the evening.",
+        "fa": "عصرها به کلاس ایتالیایی می‌روم."
       }
     },
     {
       "word": "bonifico",
       "article": "il",
       "english": "bank transfer",
-      "farsi": "انتقال بانکی، حواله",
+      "farsi": "حواله‌ی بانکی",
       "example": {
-        "it": "Ti faccio il bonifico domani mattina.",
-        "en": "I'll make the bank transfer tomorrow morning.",
-        "fa": "فردا صبح برایت حواله بانکی می‌کنم."
+        "it": "Pago l'assicurazione della macchina con un bonifico.",
+        "en": "I pay the car insurance by bank transfer.",
+        "fa": "بیمه‌ی ماشین را با حواله‌ی بانکی پرداخت می‌کنم."
       }
     }
   ],
   "grammar_tip": {
-    "topic": "Congiuntivo presente after penso che, credo che, voglio che, spero che",
-    "explanation": "After verbs of opinion, wish or hope, when the subject of the second clause is different, Italian uses the congiuntivo: penso che, credo che, voglio che, spero che + subjunctive. For -are verbs the endings are -i (io, tu, lui/lei) and -ino (loro); for -ere and -ire they are -a and -ano. Common irregulars: sia (essere), abbia (avere), vada (andare), faccia (fare). If the subject is the same, use the infinitive instead: 'Spero di arrivare in tempo'.",
+    "topic": "Present tense of regular verbs: -are, -ere, -ire",
+    "explanation": "Remove -are, -ere or -ire and add the ending for the person. For guidare (-are) the endings give guido, guidi, guida, guidiamo, guidate, guidano. For prendere (-ere) and dormire (-ire) they give prendo, prendi, prende, prendiamo, prendete, prendono and dormo, dormi, dorme, dormiamo, dormite, dormono. Some -ire verbs, like finire, add -isc- in all forms except noi and voi: finisco, finiamo.",
     "examples": [
       {
-        "it": "Penso che il parcheggio sia chiuso.",
-        "en": "I think the car park is closed.",
-        "fa": "فکر می‌کنم پارکینگ بسته است."
+        "it": "Guidiamo piano in città.",
+        "en": "We drive slowly in town.",
+        "fa": "در شهر آرام رانندگی می‌کنیم."
       },
       {
-        "it": "Voglio che tu guidi con calma.",
-        "en": "I want you to drive calmly.",
-        "fa": "می‌خواهم آرام رانندگی کنی."
+        "it": "Marco prende la macchina e parte.",
+        "en": "Marco takes the car and leaves.",
+        "fa": "مارکو ماشین را برمی‌دارد و راه می‌افتد."
       }
     ]
   }

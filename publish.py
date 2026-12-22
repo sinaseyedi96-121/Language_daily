@@ -6,8 +6,8 @@ Each run:
   1. Reads the words you DM'd the bot (only from ALLOWED_USER_ID) into the
      inbox in state/publisher.json, where the Mac generator picks them up.
   2. From 08:00 Italian time, if today's lesson isn't out yet, posts the
-     oldest lesson in lessons/pending/ to the channel, plus an Italian voice
-     note, and moves the file to lessons/published/.
+     oldest lesson in lessons/pending/ to the channel, plus a voice note (each
+     Italian line followed by its English translation), and moves the file to lessons/published/.
 The workflow then commits lessons/ and state/ back to the repo.
 
     python publish.py              # normal scheduled run
@@ -21,7 +21,6 @@ import html
 import os
 import re
 import subprocess
-import tempfile
 import time
 
 import config as C
@@ -143,35 +142,91 @@ def build_messages(lesson, day=None):
     return messages
 
 
+def speakable(text):
+    """Tidy text for speech: 'line / signal' -> 'line, signal'; drop brackets."""
+    text = re.sub(r"\s*\([^)]*\)", "", str(text or ""))
+    return re.sub(r"\s*/\s*", ", ", text).strip()
+
+
 def voice_script(lesson):
-    """Italian only: headwords + example sentences. English/Farsi never spoken."""
+    """[(lang, text), ...]: each Italian line, then its English translation."""
     lines = []
+
+    def add(it, en):
+        for lang, text in (("it", speakable(it)), ("en", speakable(en))):
+            if text:
+                lines.append((lang, text))
+
     for w in lesson.get("new_words") or []:
-        lines.append(f"{headword(w)}.")
-        lines += [ex["it"] for ex in w.get("examples") or [] if ex.get("it")]
+        add(f"{headword(w)}.", w.get("english"))
+        for ex in w.get("examples") or []:
+            add(ex.get("it"), ex.get("en"))
     reviews = lesson.get("review_words") or []
     if reviews:
-        lines.append("Ripasso.")
+        add("Ripasso.", "Review.")
         for r in reviews:
-            lines.append(f"{headword(r)}.")
-            if (r.get("example") or {}).get("it"):
-                lines.append(r["example"]["it"])
-    lines += [ex["it"] for ex in (lesson.get("grammar_tip") or {}).get("examples") or [] if ex.get("it")]
-    return "\n".join(lines)
+            add(f"{headword(r)}.", r.get("english"))
+            ex = r.get("example") or {}
+            add(ex.get("it"), ex.get("en"))
+    for ex in (lesson.get("grammar_tip") or {}).get("examples") or []:
+        add(ex.get("it"), ex.get("en"))
+    return lines
 
 
 # --------------------------------------------------------------------------- #
-#  VOICE  (Microsoft Edge TTS -> ogg/opus voice note)
+#  VOICE  (Microsoft Edge TTS, one clip per line -> joined ogg/opus voice note)
 # --------------------------------------------------------------------------- #
-def synthesize_voice(text):
+PCM_RATE = 24000             # Edge TTS native sample rate; 16-bit mono
+TTS_PARALLEL = 4             # clips requested at the same time
+TTS_ATTEMPTS = 4
+# Cut the silence Edge TTS adds around each clip, so our own pauses decide.
+TRIM = ("silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.05,areverse,"
+        "silenceremove=start_periods=1:start_threshold=-50dB:start_silence=0.1,areverse")
+
+
+async def _speak(text, voice, gate):
+    """One line of speech as mp3 bytes, retried on network hiccups."""
     import edge_tts
-    with tempfile.TemporaryDirectory() as tmp:
-        mp3, ogg = os.path.join(tmp, "v.mp3"), os.path.join(tmp, "v.ogg")
-        asyncio.run(edge_tts.Communicate(text, voice=C.VOICE).save(mp3))
-        subprocess.run(["ffmpeg", "-y", "-i", mp3, "-c:a", "libopus", "-b:a", "48k",
-                        "-ar", "48000", "-ac", "1", ogg], check=True, capture_output=True)
-        with open(ogg, "rb") as f:
-            return f.read()
+    async with gate:
+        for attempt in range(1, TTS_ATTEMPTS + 1):
+            try:
+                audio = b""
+                async for part in edge_tts.Communicate(text, voice=voice).stream():
+                    if part["type"] == "audio":
+                        audio += part["data"]
+                if audio:
+                    return audio
+                raise RuntimeError("no audio returned")
+            except Exception:
+                if attempt == TTS_ATTEMPTS:
+                    raise
+                await asyncio.sleep(2 * attempt)
+
+
+async def _speak_all(lines):
+    gate = asyncio.Semaphore(TTS_PARALLEL)
+    voices = {"it": C.VOICE, "en": C.VOICE_EN}
+    return await asyncio.gather(*(_speak(text, voices[lang], gate) for lang, text in lines))
+
+
+def _ffmpeg(args, data):
+    return subprocess.run(["ffmpeg", "-v", "error", *args], input=data,
+                          check=True, capture_output=True).stdout
+
+
+def _silence(seconds):
+    return bytes(2 * int(PCM_RATE * seconds))
+
+
+def synthesize_voice(lines):
+    raw = ["-f", "s16le", "-ar", str(PCM_RATE), "-ac", "1"]
+    pcm = b""
+    for (lang, _), mp3 in zip(lines, asyncio.run(_speak_all(lines))):
+        if pcm:
+            pcm += _silence(C.PAUSE_BEFORE_ENGLISH if lang == "en" else C.PAUSE_BETWEEN_LINES)
+        pcm += _ffmpeg(["-i", "pipe:0", "-af", TRIM, *raw, "pipe:1"], mp3)
+    return _ffmpeg([*raw, "-i", "pipe:0", "-c:a", "libopus", "-b:a", "48k",
+                    "-ar", "48000", "-f", "ogg", "pipe:1"], pcm)
 
 
 # --------------------------------------------------------------------------- #
@@ -324,7 +379,7 @@ def post_lesson(state, name):
         if i < len(messages) - 1:
             time.sleep(1)
     try:
-        tg("sendVoice", data={"chat_id": TELEGRAM_CHAT_ID, "caption": "🇮🇹 Ascolta: parole ed esempi"},
+        tg("sendVoice", data={"chat_id": TELEGRAM_CHAT_ID, "caption": "🇮🇹🇬🇧 Ascolta: parole ed esempi, con traduzione"},
            files={"voice": ("lezione.ogg", synthesize_voice(voice_script(lesson)), "audio/ogg")})
     except Exception as e:   # the text lesson already went out; don't fail the run
         print(f"Voice note failed: {e}")
@@ -350,7 +405,7 @@ def main():
         lesson = C.load_json(os.path.join(C.PENDING_DIR, pending[0]), None)
         for m in build_messages(lesson):
             print(m, "\n----- (message break) -----")
-        print("\n[voice]\n" + voice_script(lesson))
+        print("\n[voice]\n" + "\n".join(f"{lang}: {text}" for lang, text in voice_script(lesson)))
         return
 
     if not (TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID):

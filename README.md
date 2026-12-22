@@ -2,12 +2,13 @@
 
 A daily Italian lesson in a Telegram channel, at 08:00 Italian time:
 
-- **4 new words** (A2/B1, around a daily theme), each with its article and plural,
+- **4 new words** (A1/A2, around a daily theme), each with its article and plural,
   the **English** and **Farsi** meaning, a usage note, synonyms, related words,
   and 2 example sentences translated into English and Farsi
 - **Ripasso**: 2 earlier words coming back on a spaced-repetition schedule
-- **Grammatica**: a short B1 grammar tip (22 topics, then it loops)
-- An **Italian voice note** reading the words and example sentences
+- **Grammatica**: a short A1/A2 grammar tip (30 topics, then it loops)
+- A **voice note** reading each Italian word and sentence, then its English
+  translation, each in a native voice (one clip per line, joined with ffmpeg)
 
 ## How it works (no API use)
 
@@ -60,7 +61,7 @@ Secrets: `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID` (optional
 ## Tuning
 
 Everything is in `config.py`: words per lesson, reviews, examples, buffer
-size, post hour, voice. Themes and grammar topics are in `generate_lessons.py`.
+size, post hour, voices and pauses. Themes and grammar topics are in `generate_lessons.py`.
 
 ## State files
 

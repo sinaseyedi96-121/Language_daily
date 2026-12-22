@@ -4,173 +4,183 @@
     "it": "Al telefono e in chat",
     "en": "phone calls and messages"
   },
-  "generated_at": "2026-12-19T08:38:17+01:00",
+  "generated_at": "2026-12-22T01:13:08+01:00",
   "generated_by": "Claude Code on Mac (sonnet, medium effort)",
   "new_words": [
-    {
-      "word": "squillare",
-      "article": null,
-      "plural": null,
-      "level": "A2",
-      "english": "to ring",
-      "farsi": "زنگ خوردن",
-      "usage": "Used for phones: 'il telefono squilla'. Not used for doorbells (use 'suonare').",
-      "synonyms": [
-        "suonare"
-      ],
-      "family": [
-        {
-          "word": "lo squillo",
-          "english": "ring (of a phone)"
-        }
-      ],
-      "examples": [
-        {
-          "it": "Il telefono squilla, ma nessuno risponde.",
-          "en": "The phone is ringing, but nobody answers.",
-          "fa": "تلفن زنگ می‌خورد، ولی هیچ‌کس جواب نمی‌دهد."
-        },
-        {
-          "it": "Ho fatto squillare il cellulare, ma era spento.",
-          "en": "I let the mobile ring, but it was off.",
-          "fa": "گوشی را زنگ زدم، ولی خاموش بود."
-        }
-      ]
-    },
-    {
-      "word": "rispondere",
-      "article": null,
-      "plural": null,
-      "level": "B1",
-      "english": "to answer, to reply",
-      "farsi": "جواب دادن",
-      "usage": "Irregular verb (past participle: risposto). Use 'rispondere al telefono' and 'rispondere a un messaggio'.",
-      "synonyms": [],
-      "family": [
-        {
-          "word": "la risposta",
-          "english": "answer"
-        },
-        {
-          "word": "la segreteria telefonica",
-          "english": "voicemail"
-        }
-      ],
-      "examples": [
-        {
-          "it": "Scusa, non ho risposto perché ero in riunione.",
-          "en": "Sorry, I didn't answer because I was in a meeting.",
-          "fa": "ببخشید، جواب ندادم چون در جلسه بودم."
-        },
-        {
-          "it": "Ti rispondo appena arrivo a casa.",
-          "en": "I'll reply to you as soon as I get home.",
-          "fa": "به محض رسیدن به خانه جوابت را می‌دهم."
-        }
-      ]
-    },
-    {
-      "word": "linea",
-      "article": "la",
-      "plural": "le linee",
-      "level": "A2",
-      "english": "line, signal, connection",
-      "farsi": "آنتن / خط تلفن",
-      "usage": "Common phrases: 'non c'è linea' (no signal), 'cade la linea' (the call drops), 'resti in linea' (hold the line).",
-      "synonyms": [
-        "il segnale"
-      ],
-      "family": [
-        {
-          "word": "in linea",
-          "english": "online / on the line"
-        }
-      ],
-      "examples": [
-        {
-          "it": "Scusi, non c'è linea, la richiamo tra poco.",
-          "en": "Sorry, there's no signal, I'll call you back shortly.",
-          "fa": "ببخشید، آنتن نیست، کمی بعد دوباره زنگ می‌زنم."
-        },
-        {
-          "it": "È caduta la linea mentre parlavamo.",
-          "en": "The call dropped while we were talking.",
-          "fa": "وسط صحبت‌مان تماس قطع شد."
-        }
-      ]
-    },
     {
       "word": "richiamare",
       "article": null,
       "plural": null,
-      "level": "B1",
+      "level": "A2",
       "english": "to call back",
-      "farsi": "دوباره تماس گرفتن",
-      "usage": "Very common on the phone: 'ti richiamo io' (I'll call you back). It can also mean 'to recall'.",
+      "farsi": "دوباره زنگ زدن",
+      "usage": "Very common on the phone: «Ti richiamo dopo» means I'll call you back later. Italians often use the present tense for this.",
       "synonyms": [
         "ritelefonare"
       ],
       "family": [
         {
-          "word": "la chiamata",
-          "english": "call"
-        },
-        {
           "word": "chiamare",
           "english": "to call"
+        },
+        {
+          "word": "la chiamata",
+          "english": "phone call"
         }
       ],
       "examples": [
         {
-          "it": "Adesso sono occupato, ti richiamo più tardi.",
-          "en": "I'm busy now, I'll call you back later.",
-          "fa": "الان مشغولم، بعداً بهت زنگ می‌زنم."
+          "it": "Scusa, ti richiamo tra cinque minuti.",
+          "en": "Sorry, I'll call you back in five minutes.",
+          "fa": "ببخشید، پنج دقیقه دیگه بهت زنگ می‌زنم."
         },
         {
-          "it": "Può richiamare domani mattina?",
-          "en": "Can you call back tomorrow morning?",
-          "fa": "می‌توانید فردا صبح دوباره تماس بگیرید؟"
+          "it": "Mi può richiamare domani mattina?",
+          "en": "Can you call me back tomorrow morning?",
+          "fa": "می‌تونید فردا صبح دوباره به من زنگ بزنید؟"
+        }
+      ]
+    },
+    {
+      "word": "messaggio",
+      "article": "il",
+      "plural": "i messaggi",
+      "level": "A1",
+      "english": "message",
+      "farsi": "پیام",
+      "usage": "Common phrases are «mandare un messaggio» and «un messaggio vocale», a voice message, often just called «un vocale».",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "il messaggino",
+          "english": "short text message"
+        },
+        {
+          "word": "la messaggeria",
+          "english": "messaging service"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Ti mando un messaggio stasera.",
+          "en": "I'll send you a message tonight.",
+          "fa": "امشب بهت پیام می‌دم."
+        },
+        {
+          "it": "Hai letto il mio messaggio?",
+          "en": "Did you read my message?",
+          "fa": "پیامم رو خوندی؟"
+        }
+      ]
+    },
+    {
+      "word": "scarico",
+      "article": null,
+      "plural": null,
+      "level": "A2",
+      "english": "out of battery",
+      "farsi": "بدون شارژ",
+      "usage": "Use it for phones and batteries: «Ho il telefono scarico». The feminine form is «scarica», as in «la batteria è scarica».",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "scaricare",
+          "english": "to download or unload"
+        },
+        {
+          "word": "caricare",
+          "english": "to charge or load"
+        },
+        {
+          "word": "il caricabatterie",
+          "english": "charger"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Scusa, ho il telefono quasi scarico.",
+          "en": "Sorry, my phone battery is almost dead.",
+          "fa": "ببخشید، شارژ گوشیم داره تموم می‌شه."
+        },
+        {
+          "it": "Il mio cellulare è scarico.",
+          "en": "My mobile phone is out of battery.",
+          "fa": "گوشیم شارژ نداره."
+        }
+      ]
+    },
+    {
+      "word": "mandare",
+      "article": null,
+      "plural": null,
+      "level": "A1",
+      "english": "to send",
+      "farsi": "فرستادن",
+      "usage": "In chats it is more common than «inviare», which sounds a bit more formal.",
+      "synonyms": [
+        "inviare"
+      ],
+      "family": [
+        {
+          "word": "il mandante",
+          "english": "sender of an order or instigator"
+        },
+        {
+          "word": "rimandare",
+          "english": "to postpone or send back"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Mi mandi la foto, per favore?",
+          "en": "Can you send me the photo, please?",
+          "fa": "می‌شه عکس رو برام بفرستی؟"
+        },
+        {
+          "it": "Ti ho mandato l'indirizzo in chat.",
+          "en": "I sent you the address in the chat.",
+          "fa": "آدرس رو توی چت برات فرستادم."
         }
       ]
     }
   ],
   "review_words": [
     {
-      "word": "arrabbiato",
+      "word": "sfogarsi",
       "article": null,
-      "english": "angry",
-      "farsi": "عصبانی",
+      "english": "to let off steam",
+      "farsi": "درد دل کردن",
       "example": {
-        "it": "Mia sorella è arrabbiata perché non l'ho richiamata.",
-        "en": "My sister is angry because I didn't call her back.",
-        "fa": "خواهرم عصبانی است چون بهش زنگ نزدم."
+        "it": "Ho chiamato mia sorella per sfogarmi.",
+        "en": "I called my sister to let off steam.",
+        "fa": "به خواهرم زنگ زدم تا باهاش درد دل کنم."
       }
     },
     {
-      "word": "traslocare",
-      "article": null,
-      "english": "to move house",
-      "farsi": "اسباب‌کشی کردن",
+      "word": "affitto",
+      "article": "l'",
+      "english": "rent",
+      "farsi": "اجاره",
       "example": {
-        "it": "Il mese prossimo traslochiamo in un appartamento più grande.",
-        "en": "Next month we're moving to a bigger apartment.",
-        "fa": "ماه آینده به آپارتمان بزرگ‌تری اسباب‌کشی می‌کنیم."
+        "it": "Ho mandato l'affitto al padrone di casa.",
+        "en": "I sent the rent to the landlord.",
+        "fa": "اجاره رو برای صاحب‌خونه فرستادم."
       }
     }
   ],
   "grammar_tip": {
-    "topic": "Formal imperative with Lei in shops and offices (mi dica, si accomodi)",
-    "explanation": "With people you don't know, use the Lei form, which is the third person singular of the present subjunctive: dire becomes 'dica', accomodarsi becomes 'si accomodi', aspettare becomes 'aspetti'. For -are verbs the ending is -i, and for -ere and -ire verbs it is -a. In the affirmative the pronoun goes before the verb ('mi dica', 'si sieda'). In the negative you add 'non' ('non si preoccupi'). Handy phrases: 'Mi dica', 'Si accomodi', 'Resti in linea', 'Aspetti un attimo'.",
+    "topic": "Stare + gerundio (sto mangiando)",
+    "explanation": "Use stare in the present plus the gerund to say what is happening right now: sto, stai, sta, stiamo, state, stanno. Verbs in -are take -ando (parlando), while verbs in -ere and -ire take -endo (scrivendo, dormendo). Some common verbs are irregular, such as fare (facendo), dire (dicendo) and bere (bevendo). Do not use it for future plans or habits; use the simple present instead.",
     "examples": [
       {
-        "it": "Buongiorno, mi dica, come posso aiutarla?",
-        "en": "Good morning, how can I help you?",
-        "fa": "سلام، بفرمایید، چطور می‌توانم کمکتان کنم؟"
+        "it": "Sto parlando al telefono.",
+        "en": "I am talking on the phone.",
+        "fa": "دارم با تلفن حرف می‌زنم."
       },
       {
-        "it": "Si accomodi pure, il dottore arriva subito.",
-        "en": "Please take a seat, the doctor is coming right away.",
-        "fa": "بفرمایید بنشینید، دکتر همین الان می‌آید."
+        "it": "Che cosa stai facendo?",
+        "en": "What are you doing?",
+        "fa": "داری چی کار می‌کنی؟"
       }
     ]
   }

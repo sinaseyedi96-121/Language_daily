@@ -1,0 +1,179 @@
+{
+  "lesson": 15,
+  "theme": {
+    "it": "Vestiti e negozi",
+    "en": "clothes and shops"
+  },
+  "generated_at": "2026-12-21T08:31:05+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "maglione",
+      "article": "il",
+      "plural": "i maglioni",
+      "level": "A2",
+      "english": "sweater, jumper",
+      "farsi": "پلیور، بافتنی",
+      "usage": "A warm knitted top. A lighter knit is often called \"la maglia\" or \"il maglioncino\".",
+      "synonyms": [
+        "il pullover"
+      ],
+      "family": [
+        {
+          "word": "la maglia",
+          "english": "top, knit, jersey"
+        },
+        {
+          "word": "la maglietta",
+          "english": "T-shirt"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Mettiti il maglione, che fuori fa un freddo cane.",
+          "en": "Put your sweater on, it's freezing outside.",
+          "fa": "پلیورت را بپوش، بیرون خیلی سرد است."
+        },
+        {
+          "it": "Ho comprato un maglione di lana, ma mi pizzica un po'.",
+          "en": "I bought a wool sweater, but it's a bit itchy.",
+          "fa": "یک پلیور پشمی خریدم، ولی کمی تنم را می‌خاراند."
+        }
+      ]
+    },
+    {
+      "word": "camerino",
+      "article": "il",
+      "plural": "i camerini",
+      "level": "B1",
+      "english": "fitting room",
+      "farsi": "اتاق پرو",
+      "usage": "In shops ask \"Dove sono i camerini?\". \"Il camerino\" is also a dressing room in a theatre.",
+      "synonyms": [
+        "lo spogliatoio"
+      ],
+      "family": [
+        {
+          "word": "la camera",
+          "english": "room, bedroom"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Scusi, posso provare questi pantaloni in camerino?",
+          "en": "Excuse me, can I try these trousers on in the fitting room?",
+          "fa": "ببخشید، می‌توانم این شلوار را در اتاق پرو امتحان کنم؟"
+        },
+        {
+          "it": "C'era così tanta gente ai camerini che ho lasciato perdere.",
+          "en": "There were so many people at the fitting rooms that I gave up.",
+          "fa": "آن‌قدر جلوی اتاق‌های پرو شلوغ بود که بی‌خیال شدم."
+        }
+      ]
+    },
+    {
+      "word": "stretto",
+      "article": null,
+      "plural": null,
+      "level": "A2",
+      "english": "tight, narrow",
+      "farsi": "تنگ",
+      "usage": "Agrees with the noun: la gonna stretta, le scarpe strette. The opposite for clothes is \"largo\".",
+      "synonyms": [
+        "aderente"
+      ],
+      "family": [
+        {
+          "word": "stringere",
+          "english": "to tighten, to take in"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Queste scarpe mi vanno strette, ha mezzo numero in più?",
+          "en": "These shoes are tight on me, do you have them half a size bigger?",
+          "fa": "این کفش‌ها برایم تنگ است، نیم شماره بزرگ‌ترش را دارید؟"
+        },
+        {
+          "it": "La giacca è bella, però è un po' stretta sulle spalle.",
+          "en": "The jacket is nice, but it's a bit tight across the shoulders.",
+          "fa": "کت قشنگی است، ولی سرشانه‌هایش کمی تنگ است."
+        }
+      ]
+    },
+    {
+      "word": "cambiare idea",
+      "article": null,
+      "plural": null,
+      "level": "B1",
+      "english": "to change one's mind",
+      "farsi": "نظر خود را عوض کردن، پشیمان شدن",
+      "usage": "Fixed expression with no article: \"ho cambiato idea\". Handy when returning or exchanging a purchase.",
+      "synonyms": [
+        "ripensarci"
+      ],
+      "family": [
+        {
+          "word": "il cambio",
+          "english": "exchange, change"
+        },
+        {
+          "word": "cambiarsi",
+          "english": "to get changed"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Se cambia idea, può riportare la maglia entro quattordici giorni.",
+          "en": "If you change your mind, you can bring the top back within fourteen days.",
+          "fa": "اگر نظرتان عوض شد، می‌توانید تا چهارده روز لباس را برگردانید."
+        },
+        {
+          "it": "Volevo il cappotto nero, ma ho cambiato idea e ho preso quello blu.",
+          "en": "I wanted the black coat, but I changed my mind and got the blue one.",
+          "fa": "پالتوی مشکی را می‌خواستم، ولی نظرم عوض شد و آبی را برداشتم."
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "richiamare",
+      "article": null,
+      "english": "to call back",
+      "farsi": "دوباره تماس گرفتن",
+      "example": {
+        "it": "Ti richiamo tra dieci minuti, sono alla cassa.",
+        "en": "I'll call you back in ten minutes, I'm at the checkout.",
+        "fa": "ده دقیقه دیگر بهت زنگ می‌زنم، الان پای صندوقم."
+      }
+    },
+    {
+      "word": "ricevuta",
+      "article": "la",
+      "english": "receipt",
+      "farsi": "رسید",
+      "example": {
+        "it": "Conservi la ricevuta, le serve se vuole fare un cambio.",
+        "en": "Keep the receipt, you'll need it if you want to make an exchange.",
+        "fa": "رسید را نگه دارید، اگر بخواهید جنس را عوض کنید لازمتان می‌شود."
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "Comparatives and superlatives: più... di/che, migliore, il più..., -issimo",
+    "explanation": "Use \"più/meno ... di\" before a noun, pronoun or number (più caro di quello), and \"che\" when comparing two qualities, verbs or phrases with prepositions (più comodo che elegante). The relative superlative is article + (noun) + più + adjective, often followed by \"di\": il negozio più economico della città. Add -issimo for \"very\" (carissimo), and remember that \"migliore\" means \"better\" for an adjective, while \"meglio\" is the adverb.",
+    "examples": [
+      {
+        "it": "Questo cappotto è più caldo di quello, ma è carissimo.",
+        "en": "This coat is warmer than that one, but it's very expensive.",
+        "fa": "این پالتو از آن یکی گرم‌تر است، ولی خیلی گران است."
+      },
+      {
+        "it": "È il negozio migliore del quartiere: conviene più comprare lì che online.",
+        "en": "It's the best shop in the neighbourhood: it's better value to buy there than online.",
+        "fa": "بهترین مغازه محله است: خرید از آنجا به‌صرفه‌تر از خرید اینترنتی است."
+      }
+    ]
+  }
+}

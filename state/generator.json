@@ -1,6 +1,6 @@
 {
   "next_lesson": 16,
-  "grammar_index": 15,
+  "grammar_index": 3,
   "inbox_consumed": 0,
   "vocab": {
     "carrello": {
@@ -115,8 +115,10 @@
       "word": "affitto",
       "article": "l'",
       "first_lesson": 4,
-      "review_count": 1,
-      "next_review": 13
+      "review_count": 2,
+      "next_review": 34,
+      "last_review": 13,
+      "times_reviewed": 1
     },
     "caparra": {
       "word": "caparra",
@@ -138,10 +140,8 @@
       "word": "traslocare",
       "article": null,
       "first_lesson": 4,
-      "review_count": 2,
-      "next_review": 34,
-      "last_review": 13,
-      "times_reviewed": 1
+      "review_count": 1,
+      "next_review": 13
     },
     "bolletta": {
       "word": "bolletta",
@@ -195,17 +195,17 @@
       "word": "fila",
       "article": "la",
       "first_lesson": 6,
-      "review_count": 1,
-      "next_review": 15
+      "review_count": 2,
+      "next_review": 36,
+      "last_review": 15,
+      "times_reviewed": 1
     },
     "ricevuta": {
       "word": "ricevuta",
       "article": "la",
       "first_lesson": 6,
-      "review_count": 2,
-      "next_review": 36,
-      "last_review": 15,
-      "times_reviewed": 1
+      "review_count": 1,
+      "next_review": 15
     },
     "binario": {
       "word": "binario",
@@ -331,17 +331,17 @@
       "word": "arrabbiato",
       "article": null,
       "first_lesson": 11,
-      "review_count": 1,
-      "next_review": 20,
-      "last_review": 13,
-      "times_reviewed": 1
+      "review_count": 0,
+      "next_review": 13
     },
     "sfogarsi": {
       "word": "sfogarsi",
       "article": null,
       "first_lesson": 11,
-      "review_count": 0,
-      "next_review": 13
+      "review_count": 1,
+      "next_review": 20,
+      "last_review": 13,
+      "times_reviewed": 1
     },
     "paura": {
       "word": "paura",
@@ -368,17 +368,17 @@
       "word": "frequentare",
       "article": null,
       "first_lesson": 12,
-      "review_count": 0,
-      "next_review": 14
+      "review_count": 1,
+      "next_review": 21,
+      "last_review": 14,
+      "times_reviewed": 1
     },
     "simpatico": {
       "word": "simpatico",
       "article": null,
       "first_lesson": 12,
-      "review_count": 1,
-      "next_review": 21,
-      "last_review": 14,
-      "times_reviewed": 1
+      "review_count": 0,
+      "next_review": 14
     },
     "socievole": {
       "word": "socievole",
@@ -387,29 +387,22 @@
       "review_count": 0,
       "next_review": 14
     },
-    "squillare": {
-      "word": "squillare",
-      "article": null,
-      "first_lesson": 13,
-      "review_count": 0,
-      "next_review": 15
-    },
-    "rispondere": {
-      "word": "rispondere",
-      "article": null,
-      "first_lesson": 13,
-      "review_count": 0,
-      "next_review": 15
-    },
-    "linea": {
-      "word": "linea",
-      "article": "la",
-      "first_lesson": 13,
-      "review_count": 0,
-      "next_review": 15
-    },
     "richiamare": {
       "word": "richiamare",
+      "article": null,
+      "first_lesson": 13,
+      "review_count": 0,
+      "next_review": 15
+    },
+    "messaggio": {
+      "word": "messaggio",
+      "article": "il",
+      "first_lesson": 13,
+      "review_count": 0,
+      "next_review": 15
+    },
+    "scarico": {
+      "word": "scarico",
       "article": null,
       "first_lesson": 13,
       "review_count": 1,
@@ -417,19 +410,12 @@
       "last_review": 15,
       "times_reviewed": 1
     },
-    "patente": {
-      "word": "patente",
-      "article": "la",
-      "first_lesson": 14,
+    "mandare": {
+      "word": "mandare",
+      "article": null,
+      "first_lesson": 13,
       "review_count": 0,
-      "next_review": 16
-    },
-    "multa": {
-      "word": "multa",
-      "article": "la",
-      "first_lesson": 14,
-      "review_count": 0,
-      "next_review": 16
+      "next_review": 15
     },
     "parcheggio": {
       "word": "parcheggio",
@@ -438,36 +424,50 @@
       "review_count": 0,
       "next_review": 16
     },
-    "fare il pieno": {
-      "word": "fare il pieno",
+    "guidare": {
+      "word": "guidare",
       "article": null,
       "first_lesson": 14,
       "review_count": 0,
       "next_review": 16
     },
-    "maglione": {
-      "word": "maglione",
-      "article": "il",
+    "patente": {
+      "word": "patente",
+      "article": "la",
+      "first_lesson": 14,
+      "review_count": 0,
+      "next_review": 16
+    },
+    "strada": {
+      "word": "strada",
+      "article": "la",
+      "first_lesson": 14,
+      "review_count": 0,
+      "next_review": 16
+    },
+    "taglia": {
+      "word": "taglia",
+      "article": "la",
       "first_lesson": 15,
       "review_count": 0,
       "next_review": 17
     },
-    "camerino": {
-      "word": "camerino",
-      "article": "il",
+    "scarpa": {
+      "word": "scarpa",
+      "article": "la",
       "first_lesson": 15,
       "review_count": 0,
       "next_review": 17
     },
-    "stretto": {
-      "word": "stretto",
+    "provare": {
+      "word": "provare",
       "article": null,
       "first_lesson": 15,
       "review_count": 0,
       "next_review": 17
     },
-    "cambiare idea": {
-      "word": "cambiare idea",
+    "caro": {
+      "word": "caro",
       "article": null,
       "first_lesson": 15,
       "review_count": 0,

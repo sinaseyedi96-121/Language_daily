@@ -1,0 +1,177 @@
+{
+  "lesson": 13,
+  "theme": {
+    "it": "Al telefono e in chat",
+    "en": "phone calls and messages"
+  },
+  "generated_at": "2026-12-19T08:38:17+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "squillare",
+      "article": null,
+      "plural": null,
+      "level": "A2",
+      "english": "to ring",
+      "farsi": "زنگ خوردن",
+      "usage": "Used for phones: 'il telefono squilla'. Not used for doorbells (use 'suonare').",
+      "synonyms": [
+        "suonare"
+      ],
+      "family": [
+        {
+          "word": "lo squillo",
+          "english": "ring (of a phone)"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Il telefono squilla, ma nessuno risponde.",
+          "en": "The phone is ringing, but nobody answers.",
+          "fa": "تلفن زنگ می‌خورد، ولی هیچ‌کس جواب نمی‌دهد."
+        },
+        {
+          "it": "Ho fatto squillare il cellulare, ma era spento.",
+          "en": "I let the mobile ring, but it was off.",
+          "fa": "گوشی را زنگ زدم، ولی خاموش بود."
+        }
+      ]
+    },
+    {
+      "word": "rispondere",
+      "article": null,
+      "plural": null,
+      "level": "B1",
+      "english": "to answer, to reply",
+      "farsi": "جواب دادن",
+      "usage": "Irregular verb (past participle: risposto). Use 'rispondere al telefono' and 'rispondere a un messaggio'.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "la risposta",
+          "english": "answer"
+        },
+        {
+          "word": "la segreteria telefonica",
+          "english": "voicemail"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Scusa, non ho risposto perché ero in riunione.",
+          "en": "Sorry, I didn't answer because I was in a meeting.",
+          "fa": "ببخشید، جواب ندادم چون در جلسه بودم."
+        },
+        {
+          "it": "Ti rispondo appena arrivo a casa.",
+          "en": "I'll reply to you as soon as I get home.",
+          "fa": "به محض رسیدن به خانه جوابت را می‌دهم."
+        }
+      ]
+    },
+    {
+      "word": "linea",
+      "article": "la",
+      "plural": "le linee",
+      "level": "A2",
+      "english": "line, signal, connection",
+      "farsi": "آنتن / خط تلفن",
+      "usage": "Common phrases: 'non c'è linea' (no signal), 'cade la linea' (the call drops), 'resti in linea' (hold the line).",
+      "synonyms": [
+        "il segnale"
+      ],
+      "family": [
+        {
+          "word": "in linea",
+          "english": "online / on the line"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Scusi, non c'è linea, la richiamo tra poco.",
+          "en": "Sorry, there's no signal, I'll call you back shortly.",
+          "fa": "ببخشید، آنتن نیست، کمی بعد دوباره زنگ می‌زنم."
+        },
+        {
+          "it": "È caduta la linea mentre parlavamo.",
+          "en": "The call dropped while we were talking.",
+          "fa": "وسط صحبت‌مان تماس قطع شد."
+        }
+      ]
+    },
+    {
+      "word": "richiamare",
+      "article": null,
+      "plural": null,
+      "level": "B1",
+      "english": "to call back",
+      "farsi": "دوباره تماس گرفتن",
+      "usage": "Very common on the phone: 'ti richiamo io' (I'll call you back). It can also mean 'to recall'.",
+      "synonyms": [
+        "ritelefonare"
+      ],
+      "family": [
+        {
+          "word": "la chiamata",
+          "english": "call"
+        },
+        {
+          "word": "chiamare",
+          "english": "to call"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Adesso sono occupato, ti richiamo più tardi.",
+          "en": "I'm busy now, I'll call you back later.",
+          "fa": "الان مشغولم، بعداً بهت زنگ می‌زنم."
+        },
+        {
+          "it": "Può richiamare domani mattina?",
+          "en": "Can you call back tomorrow morning?",
+          "fa": "می‌توانید فردا صبح دوباره تماس بگیرید؟"
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "arrabbiato",
+      "article": null,
+      "english": "angry",
+      "farsi": "عصبانی",
+      "example": {
+        "it": "Mia sorella è arrabbiata perché non l'ho richiamata.",
+        "en": "My sister is angry because I didn't call her back.",
+        "fa": "خواهرم عصبانی است چون بهش زنگ نزدم."
+      }
+    },
+    {
+      "word": "traslocare",
+      "article": null,
+      "english": "to move house",
+      "farsi": "اسباب‌کشی کردن",
+      "example": {
+        "it": "Il mese prossimo traslochiamo in un appartamento più grande.",
+        "en": "Next month we're moving to a bigger apartment.",
+        "fa": "ماه آینده به آپارتمان بزرگ‌تری اسباب‌کشی می‌کنیم."
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "Formal imperative with Lei in shops and offices (mi dica, si accomodi)",
+    "explanation": "With people you don't know, use the Lei form, which is the third person singular of the present subjunctive: dire becomes 'dica', accomodarsi becomes 'si accomodi', aspettare becomes 'aspetti'. For -are verbs the ending is -i, and for -ere and -ire verbs it is -a. In the affirmative the pronoun goes before the verb ('mi dica', 'si sieda'). In the negative you add 'non' ('non si preoccupi'). Handy phrases: 'Mi dica', 'Si accomodi', 'Resti in linea', 'Aspetti un attimo'.",
+    "examples": [
+      {
+        "it": "Buongiorno, mi dica, come posso aiutarla?",
+        "en": "Good morning, how can I help you?",
+        "fa": "سلام، بفرمایید، چطور می‌توانم کمکتان کنم؟"
+      },
+      {
+        "it": "Si accomodi pure, il dottore arriva subito.",
+        "en": "Please take a seat, the doctor is coming right away.",
+        "fa": "بفرمایید بنشینید، دکتر همین الان می‌آید."
+      }
+    ]
+  }
+}

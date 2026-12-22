@@ -33,7 +33,7 @@ EFFORT = "medium"
 CLAUDE_TIMEOUT = 900          # seconds per lesson
 ATTEMPTS = 3                  # tries per lesson before giving up this run
 LOCK_FILE = os.path.join(C.ROOT, ".generator.lock")
-AUTO_LEVELS = ["A2", "B1", "A2", "B1"]   # levels for auto-picked words, in order
+AUTO_LEVELS = ["A2", "A1", "A2", "A1"]   # levels for auto-picked words, in order
 
 # A daily theme keeps the words varied and gives each post a topic.
 THEMES = [
@@ -69,30 +69,38 @@ THEMES = [
     ("Espressioni di tutti i giorni", "everyday expressions and idioms"),
 ]
 
-# Practical B1 grammar curriculum, one topic per lesson, then it loops.
+# Practical A1/A2 grammar curriculum, one topic per lesson, then it loops.
 GRAMMAR_TOPICS = [
-    "Passato prossimo vs. imperfetto: finished events vs. background and habits",
-    "Passato prossimo with essere or avere, and past-participle agreement",
+    "Stare + gerundio (sto mangiando) for what is happening right now",
+    "Present tense of regular verbs: -are, -ere, -ire",
+    "Essere and avere, and avere expressions (ho fame, ho freddo, ho bisogno di)",
+    "Piacere: mi piace, mi piacciono",
+    "Very common irregular verbs: andare, fare, venire, uscire",
+    "Modal verbs: potere, volere, dovere + infinitive",
+    "Time expressions: da, fa, tra/fra (vivo qui da due anni)",
+    "Possessives: il mio, la tua, i suoi, and family words without the article",
+    "Making plurals and noun gender: -o/-i, -a/-e, -e/-i",
+    "Adjective agreement: rosso, rossa, rossi, rosse, grande, grandi",
+    "C'è and ci sono: saying what there is",
+    "Simple comparisons: più... di, meno... di, and -issimo",
+    "Prepositions of place: a, in, da (a Roma, in Italia, dal medico)",
+    "Question words: chi, che cosa, dove, quando, come, perché, quanto",
+    "Questo and quello: this and that",
+    "Telling the time and talking about days and dates",
+    "Adverbs of frequency: sempre, spesso, a volte, mai (non... mai)",
+    "Quantities: un po' di, qualche, alcuni, molto, troppo",
+    "Passato prossimo with avere: ho mangiato, ho visto",
+    "Passato prossimo with essere: sono andato/a, sono arrivati/e",
     "Definite articles: il, lo, la, l', i, gli, le, and when to use each",
     "Articulated prepositions: del, al, dal, nel, sul (di/a/da/in/su + article)",
-    "Direct object pronouns: lo, la, li, le (and agreement in the passato prossimo)",
-    "Indirect object pronouns: mi, ti, gli, le, ci, vi, gli",
-    "Combined pronouns: me lo, te la, glielo, ce ne",
-    "The little words ci and ne in everyday speech",
-    "Reflexive verbs: mi alzo, mi sono alzato/a",
-    "Futuro semplice, including the 'future of guessing' (sarà stanco)",
-    "Condizionale presente for polite requests and wishes (vorrei, potrebbe)",
-    "Informal imperative (tu/voi) and pronouns attached (dimmi, fallo, vattene)",
-    "Formal imperative with Lei in shops and offices (mi dica, si accomodi)",
-    "Congiuntivo presente after penso che, credo che, voglio che, spero che",
-    "Comparatives and superlatives: più... di/che, migliore, il più..., -issimo",
-    "Stare + gerundio (sto facendo) and stare per (sto per uscire)",
-    "Time expressions: da, fa, per, tra/fra (vivo qui da due anni)",
-    "Relative pronouns: che, cui, il quale",
-    "Impersonal si and passive si (si mangia bene, si affittano case)",
-    "Piacere and similar verbs: mi piace, mi mancano, mi serve, mi tocca",
-    "Trapassato prossimo: what had already happened",
-    "If-clauses: se + presente, and se + congiuntivo imperfetto + condizionale",
+    "Reflexive verbs in the present: mi alzo, ti chiami, si veste",
+    "Direct object pronouns: lo, la, li, le",
+    "Indirect object pronouns: mi, ti, gli, le",
+    "Imperfetto for habits and descriptions: ero, avevo, andavo",
+    "Futuro semplice for simple plans: andrò, farò, sarò",
+    "Polite requests: vorrei, potrebbe",
+    "Informal imperative (tu): vieni, aspetta, non andare",
+    "Fixed polite Lei phrases in shops and offices: scusi, mi dica, si accomodi",
 ]
 
 ARTICLE_RE = re.compile(r"^(il|lo|la|i|gli|le|un|uno|una|un')\s+|^l['’]\s*", re.IGNORECASE)
@@ -152,9 +160,9 @@ English, learning the practical Italian needed for daily life in Italy, at
 Choosing NEW words (when asked to pick them yourself):
 - High-frequency, practical, spoken Italian that fits today's theme: things you
   say at home, in shops, at the doctor, at work, in offices, with neighbours.
-- A2 means everyday basics (la bolletta, prenotare, lo scontrino, in ritardo).
-  B1 is a step up but still everyday (la ricevuta, rinnovare, il preventivo,
-  sbrigarsi, accorgersi). Never rare, literary, bureaucratic-jargon or
+- A1 means the most basic daily words (la chiave, aprire, la spesa, stanco).
+  A2 is a small step up, still everyday (la bolletta, prenotare, lo scontrino,
+  in ritardo). Never B1 or above, never rare, literary, bureaucratic-jargon or
   newspaper-only words. Prefer concrete over abstract. Mix nouns, verbs,
   adjectives and common fixed expressions.
 
@@ -167,7 +175,7 @@ Field rules for every word:
 - Nouns: "article" is the definite article (il, lo, la, l', i, gli, le) and
   "plural" is the plural WITH its article (e.g. "i frigoriferi"). Other parts
   of speech: both null. Invariable nouns still get a plural (e.g. "le città").
-- "level": "A2" or "B1".
+- "level": "A1" or "A2" (for a word the learner asked for, its real level).
 - "english": the natural English meaning, short.
 - "farsi": the natural meaning in standard Iranian Persian, in Persian script,
   as an Iranian would actually say it (not a word-for-word crib). Use the
@@ -178,13 +186,17 @@ Field rules for every word:
 - "family": 0-3 common words from the same root, each with an English gloss.
   Never invent weak synonyms or family members just to fill the list.
 - "examples": exactly {C.EXAMPLES_PER_WORD} natural, spoken sentences a native would
-  really say, at B1 level, each with an English ("en") and Persian ("fa")
-  translation.
+  really say, each with an English ("en") and Persian ("fa") translation.
+- ALL Italian sentences (new words, reviews, grammar) stay at A1/A2 level:
+  short (about 4-10 words), common words, mostly present tense or passato
+  prossimo. No subjunctive, no complex subordinate clauses.
+- "english" and "en" are also read aloud, so write plain words: no slashes,
+  brackets or abbreviations.
 
 REVIEW words: return exactly the words given (same spelling and article), each
 with a short English and Farsi meaning and ONE fresh example sentence.
 
-Grammar tip: on the topic given, 2-4 clear, practical sentences in English
+Grammar tip: on the topic given, 2-4 clear, simple, practical sentences in English
 (plain text, no markdown or HTML), plus 2 short example sentences with English
 and Persian translations.
 
