@@ -1,6 +1,6 @@
 {
-  "next_lesson": 16,
-  "grammar_index": 3,
+  "next_lesson": 17,
+  "grammar_index": 4,
   "inbox_consumed": 0,
   "vocab": {
     "carrello": {
@@ -16,8 +16,8 @@
       "word": "scadenza",
       "article": "la",
       "first_lesson": 1,
-      "review_count": 1,
-      "next_review": 10,
+      "review_count": 2,
+      "next_review": 31,
       "last_review": 3,
       "times_reviewed": 1
     },
@@ -234,22 +234,24 @@
       "word": "timbrare",
       "article": null,
       "first_lesson": 7,
-      "review_count": 1,
-      "next_review": 16
+      "review_count": 2,
+      "next_review": 37,
+      "last_review": 16,
+      "times_reviewed": 1
     },
     "cameriere": {
       "word": "cameriere",
       "article": "il",
       "first_lesson": 8,
-      "review_count": 0,
-      "next_review": 10
+      "review_count": 1,
+      "next_review": 17
     },
     "coperto": {
       "word": "coperto",
       "article": "il",
       "first_lesson": 8,
-      "review_count": 0,
-      "next_review": 10
+      "review_count": 1,
+      "next_review": 17
     },
     "ordinare": {
       "word": "ordinare",
@@ -264,8 +266,8 @@
       "word": "consigliare",
       "article": null,
       "first_lesson": 8,
-      "review_count": 0,
-      "next_review": 10
+      "review_count": 1,
+      "next_review": 17
     },
     "riunione": {
       "word": "riunione",
@@ -421,8 +423,10 @@
       "word": "parcheggio",
       "article": "il",
       "first_lesson": 14,
-      "review_count": 0,
-      "next_review": 16
+      "review_count": 1,
+      "next_review": 23,
+      "last_review": 16,
+      "times_reviewed": 1
     },
     "guidare": {
       "word": "guidare",
@@ -472,6 +476,34 @@
       "first_lesson": 15,
       "review_count": 0,
       "next_review": 17
+    },
+    "raffreddore": {
+      "word": "raffreddore",
+      "article": "il",
+      "first_lesson": 16,
+      "review_count": 0,
+      "next_review": 18
+    },
+    "testa": {
+      "word": "testa",
+      "article": "la",
+      "first_lesson": 16,
+      "review_count": 0,
+      "next_review": 18
+    },
+    "riposarsi": {
+      "word": "riposarsi",
+      "article": null,
+      "first_lesson": 16,
+      "review_count": 0,
+      "next_review": 18
+    },
+    "stanco": {
+      "word": "stanco",
+      "article": null,
+      "first_lesson": 16,
+      "review_count": 0,
+      "next_review": 18
     }
   }
 }

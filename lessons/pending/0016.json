@@ -1,0 +1,193 @@
+{
+  "lesson": 16,
+  "theme": {
+    "it": "Il corpo e la salute",
+    "en": "the body and health"
+  },
+  "generated_at": "2026-12-22T13:30:21+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "raffreddore",
+      "article": "il",
+      "plural": "i raffreddori",
+      "level": "A2",
+      "english": "cold (illness)",
+      "farsi": "سرماخوردگی",
+      "usage": "Say \"ho il raffreddore\" for \"I have a cold\". It is different from \"ho freddo\", which means \"I feel cold\".",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "freddo",
+          "english": "cold"
+        },
+        {
+          "word": "raffreddarsi",
+          "english": "to get cold"
+        },
+        {
+          "word": "raffreddato",
+          "english": "having a cold, or cooled down"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Ho il raffreddore da tre giorni.",
+          "en": "I've had a cold for three days.",
+          "fa": "سه روزه سرما خورده‌ام."
+        },
+        {
+          "it": "Con questo raffreddore non dormo bene.",
+          "en": "With this cold I'm not sleeping well.",
+          "fa": "با این سرماخوردگی خوب نمی‌خوابم."
+        }
+      ]
+    },
+    {
+      "word": "testa",
+      "article": "la",
+      "plural": "le teste",
+      "level": "A1",
+      "english": "head",
+      "farsi": "سر",
+      "usage": "\"Ho mal di testa\" means \"I have a headache\". No article is needed before \"mal\".",
+      "synonyms": [
+        "il capo"
+      ],
+      "family": [
+        {
+          "word": "la testata",
+          "english": "a bump with the head"
+        },
+        {
+          "word": "il testardo",
+          "english": "stubborn person"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Oggi ho mal di testa.",
+          "en": "I have a headache today.",
+          "fa": "امروز سرم درد می‌کنه."
+        },
+        {
+          "it": "Mettiti il cappello in testa.",
+          "en": "Put your hat on your head.",
+          "fa": "کلاهت رو بذار سرت."
+        }
+      ]
+    },
+    {
+      "word": "riposarsi",
+      "article": null,
+      "plural": null,
+      "level": "A2",
+      "english": "to rest",
+      "farsi": "استراحت کردن",
+      "usage": "Reflexive verb: mi riposo, ti riposi, si riposa. In the past it takes \"essere\": mi sono riposato or riposata.",
+      "synonyms": [
+        "rilassarsi"
+      ],
+      "family": [
+        {
+          "word": "il riposo",
+          "english": "rest"
+        },
+        {
+          "word": "riposato",
+          "english": "rested"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Oggi resto a casa e mi riposo.",
+          "en": "Today I'm staying home and resting.",
+          "fa": "امروز خونه می‌مونم و استراحت می‌کنم."
+        },
+        {
+          "it": "Devi riposarti un po'.",
+          "en": "You need to rest a bit.",
+          "fa": "باید یه کم استراحت کنی."
+        }
+      ]
+    },
+    {
+      "word": "stanco",
+      "article": null,
+      "plural": null,
+      "level": "A1",
+      "english": "tired",
+      "farsi": "خسته",
+      "usage": "It agrees with the person: stanco, stanca, stanchi, stanche. \"Stanco morto\" means very tired.",
+      "synonyms": [
+        "affaticato"
+      ],
+      "family": [
+        {
+          "word": "la stanchezza",
+          "english": "tiredness"
+        },
+        {
+          "word": "stancarsi",
+          "english": "to get tired"
+        },
+        {
+          "word": "stancante",
+          "english": "tiring"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Stasera sono molto stanca.",
+          "en": "I'm very tired this evening.",
+          "fa": "امشب خیلی خسته‌ام."
+        },
+        {
+          "it": "Sei stanco? Vai a letto.",
+          "en": "Are you tired? Go to bed.",
+          "fa": "خسته‌ای؟ برو بخواب."
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "parcheggio",
+      "article": "il",
+      "english": "parking, parking lot",
+      "farsi": "پارکینگ، جای پارک",
+      "example": {
+        "it": "C'è un parcheggio vicino alla farmacia?",
+        "en": "Is there a parking lot near the pharmacy?",
+        "fa": "نزدیک داروخونه پارکینگ هست؟"
+      }
+    },
+    {
+      "word": "timbrare",
+      "article": null,
+      "english": "to stamp, to validate a ticket",
+      "farsi": "مهر زدن، باطل کردن بلیت",
+      "example": {
+        "it": "Devo timbrare il biglietto prima di salire.",
+        "en": "I have to validate the ticket before getting on.",
+        "fa": "قبل از سوار شدن باید بلیت رو باطل کنم."
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "Piacere: mi piace, mi piacciono",
+    "explanation": "With piacere, the thing you like is the subject of the sentence. Use mi piace with one thing or with a verb, and mi piacciono with several things. Change the pronoun to say who likes it: mi (I), ti (you), gli (he), le (she). To say you don't like something, put non before the pronoun: non mi piace.",
+    "examples": [
+      {
+        "it": "Mi piace camminare al parco.",
+        "en": "I like walking in the park.",
+        "fa": "دوست دارم توی پارک پیاده‌روی کنم."
+      },
+      {
+        "it": "Non mi piacciono le medicine amare.",
+        "en": "I don't like bitter medicines.",
+        "fa": "از داروهای تلخ خوشم نمیاد."
+      }
+    ]
+  }
+}
