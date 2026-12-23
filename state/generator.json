@@ -1,6 +1,6 @@
 {
-  "next_lesson": 17,
-  "grammar_index": 4,
+  "next_lesson": 18,
+  "grammar_index": 5,
   "inbox_consumed": 0,
   "vocab": {
     "carrello": {
@@ -34,8 +34,8 @@
       "word": "esaurito",
       "article": null,
       "first_lesson": 1,
-      "review_count": 1,
-      "next_review": 11,
+      "review_count": 2,
+      "next_review": 32,
       "last_review": 4,
       "times_reviewed": 1
     },
@@ -70,8 +70,8 @@
       "word": "gonfio",
       "article": null,
       "first_lesson": 2,
-      "review_count": 1,
-      "next_review": 11,
+      "review_count": 2,
+      "next_review": 32,
       "last_review": 4,
       "times_reviewed": 1
     },
@@ -250,8 +250,10 @@
       "word": "coperto",
       "article": "il",
       "first_lesson": 8,
-      "review_count": 1,
-      "next_review": 17
+      "review_count": 2,
+      "next_review": 38,
+      "last_review": 17,
+      "times_reviewed": 1
     },
     "ordinare": {
       "word": "ordinare",
@@ -282,22 +284,22 @@
       "word": "rimandare",
       "article": null,
       "first_lesson": 9,
-      "review_count": 0,
-      "next_review": 11
+      "review_count": 1,
+      "next_review": 18
     },
     "collega": {
       "word": "collega",
       "article": "il",
       "first_lesson": 9,
-      "review_count": 0,
-      "next_review": 11
+      "review_count": 1,
+      "next_review": 18
     },
     "occuparsi": {
       "word": "occuparsi",
       "article": null,
       "first_lesson": 9,
-      "review_count": 0,
-      "next_review": 11
+      "review_count": 1,
+      "next_review": 18
     },
     "ombrello": {
       "word": "ombrello",
@@ -474,8 +476,10 @@
       "word": "caro",
       "article": null,
       "first_lesson": 15,
-      "review_count": 0,
-      "next_review": 17
+      "review_count": 1,
+      "next_review": 24,
+      "last_review": 17,
+      "times_reviewed": 1
     },
     "raffreddore": {
       "word": "raffreddore",
@@ -504,6 +508,34 @@
       "first_lesson": 16,
       "review_count": 0,
       "next_review": 18
+    },
+    "pentola": {
+      "word": "pentola",
+      "article": "la",
+      "first_lesson": 17,
+      "review_count": 0,
+      "next_review": 19
+    },
+    "cucinare": {
+      "word": "cucinare",
+      "article": null,
+      "first_lesson": 17,
+      "review_count": 0,
+      "next_review": 19
+    },
+    "mescolare": {
+      "word": "mescolare",
+      "article": null,
+      "first_lesson": 17,
+      "review_count": 0,
+      "next_review": 19
+    },
+    "sale": {
+      "word": "sale",
+      "article": "il",
+      "first_lesson": 17,
+      "review_count": 0,
+      "next_review": 19
     }
   }
 }

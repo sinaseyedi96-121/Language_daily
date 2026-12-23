@@ -1,0 +1,175 @@
+{
+  "lesson": 17,
+  "theme": {
+    "it": "In cucina",
+    "en": "cooking"
+  },
+  "generated_at": "2026-12-23T08:38:31+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "pentola",
+      "article": "la",
+      "plural": "le pentole",
+      "level": "A2",
+      "english": "pot, saucepan",
+      "farsi": "قابلمه",
+      "usage": "A pentola is a deep pot; a frying pan is la padella.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "il pentolino",
+          "english": "small saucepan"
+        }
+      ],
+      "examples": [
+        {
+          "it": "La pentola è sul fuoco.",
+          "en": "The pot is on the stove.",
+          "fa": "قابلمه روی گاز است."
+        },
+        {
+          "it": "Mi serve una pentola grande.",
+          "en": "I need a big pot.",
+          "fa": "یک قابلمه‌ی بزرگ لازم دارم."
+        }
+      ]
+    },
+    {
+      "word": "cucinare",
+      "article": null,
+      "plural": null,
+      "level": "A1",
+      "english": "to cook",
+      "farsi": "آشپزی کردن",
+      "usage": "Regular verb ending in -are: cucino, cucini, cucina.",
+      "synonyms": [
+        "preparare da mangiare"
+      ],
+      "family": [
+        {
+          "word": "la cucina",
+          "english": "kitchen, cooking"
+        },
+        {
+          "word": "il cuoco",
+          "english": "cook"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Stasera cucino io.",
+          "en": "I am cooking tonight.",
+          "fa": "امشب من آشپزی می‌کنم."
+        },
+        {
+          "it": "Ti piace cucinare?",
+          "en": "Do you like cooking?",
+          "fa": "آشپزی کردن را دوست داری؟"
+        }
+      ]
+    },
+    {
+      "word": "mescolare",
+      "article": null,
+      "plural": null,
+      "level": "A2",
+      "english": "to stir, to mix",
+      "farsi": "هم زدن",
+      "usage": "You will often see it in recipes and hear it in the kitchen.",
+      "synonyms": [
+        "girare"
+      ],
+      "family": [
+        {
+          "word": "il mescolo",
+          "english": "ladle or stirring spoon"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Mescola bene il sugo.",
+          "en": "Stir the sauce well.",
+          "fa": "سس را خوب هم بزن."
+        },
+        {
+          "it": "Devo mescolare il risotto spesso.",
+          "en": "I have to stir the risotto often.",
+          "fa": "باید ریزوتو را مرتب هم بزنم."
+        }
+      ]
+    },
+    {
+      "word": "sale",
+      "article": "il",
+      "plural": "i sali",
+      "level": "A1",
+      "english": "salt",
+      "farsi": "نمک",
+      "usage": "Il sale is masculine. Le sale means rooms, the plural of la sala. The plural i sali is rarely used in the kitchen.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "salato",
+          "english": "salty"
+        },
+        {
+          "word": "salare",
+          "english": "to add salt"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Mi passi il sale, per favore?",
+          "en": "Can you pass me the salt, please?",
+          "fa": "می‌شود نمک را به من بدهی، لطفاً؟"
+        },
+        {
+          "it": "Nella pasta manca il sale.",
+          "en": "The pasta needs salt.",
+          "fa": "پاستا کم‌نمک است."
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "caro",
+      "article": null,
+      "english": "expensive, dear",
+      "farsi": "گران، عزیز",
+      "example": {
+        "it": "Questo olio è troppo caro.",
+        "en": "This oil is too expensive.",
+        "fa": "این روغن خیلی گران است."
+      }
+    },
+    {
+      "word": "coperto",
+      "article": "il",
+      "english": "cover charge",
+      "farsi": "هزینه‌ی سرویس میز",
+      "example": {
+        "it": "Il coperto costa due euro.",
+        "en": "The cover charge is two euros.",
+        "fa": "هزینه‌ی سرویس میز دو یورو است."
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "Very common irregular verbs: andare, fare, venire, uscire",
+    "explanation": "These verbs change their stem in the present tense, so learn them by heart. Andare: vado, vai, va, andiamo, andate, vanno. Fare: faccio, fai, fa, facciamo, fate, fanno. Venire: vengo, vieni, viene, veniamo, venite, vengono, and uscire: esco, esci, esce, usciamo, uscite, escono.",
+    "examples": [
+      {
+        "it": "Vado al mercato e poi faccio la pasta.",
+        "en": "I am going to the market and then I will make pasta.",
+        "fa": "می‌روم بازار و بعد پاستا درست می‌کنم."
+      },
+      {
+        "it": "Esco alle otto. Vieni con me?",
+        "en": "I am going out at eight. Are you coming with me?",
+        "fa": "ساعت هشت بیرون می‌روم. با من می‌آیی؟"
+      }
+    ]
+  }
+}
