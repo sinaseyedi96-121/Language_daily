@@ -1,6 +1,6 @@
 {
-  "next_lesson": 18,
-  "grammar_index": 5,
+  "next_lesson": 19,
+  "grammar_index": 6,
   "inbox_consumed": 0,
   "vocab": {
     "carrello": {
@@ -25,8 +25,8 @@
       "word": "scontrino",
       "article": "lo",
       "first_lesson": 1,
-      "review_count": 1,
-      "next_review": 12,
+      "review_count": 2,
+      "next_review": 33,
       "last_review": 5,
       "times_reviewed": 1
     },
@@ -97,8 +97,8 @@
       "word": "spazzatura",
       "article": "la",
       "first_lesson": 3,
-      "review_count": 1,
-      "next_review": 12,
+      "review_count": 2,
+      "next_review": 33,
       "last_review": 5,
       "times_reviewed": 1
     },
@@ -291,8 +291,10 @@
       "word": "collega",
       "article": "il",
       "first_lesson": 9,
-      "review_count": 1,
-      "next_review": 18
+      "review_count": 2,
+      "next_review": 39,
+      "last_review": 18,
+      "times_reviewed": 1
     },
     "occuparsi": {
       "word": "occuparsi",
@@ -305,22 +307,22 @@
       "word": "ombrello",
       "article": "l'",
       "first_lesson": 10,
-      "review_count": 0,
-      "next_review": 12
+      "review_count": 1,
+      "next_review": 19
     },
     "schiarirsi": {
       "word": "schiarirsi",
       "article": null,
       "first_lesson": 10,
-      "review_count": 0,
-      "next_review": 12
+      "review_count": 1,
+      "next_review": 19
     },
     "nebbia": {
       "word": "nebbia",
       "article": "la",
       "first_lesson": 10,
-      "review_count": 0,
-      "next_review": 12
+      "review_count": 1,
+      "next_review": 19
     },
     "afoso": {
       "word": "afoso",
@@ -492,8 +494,10 @@
       "word": "testa",
       "article": "la",
       "first_lesson": 16,
-      "review_count": 0,
-      "next_review": 18
+      "review_count": 1,
+      "next_review": 25,
+      "last_review": 18,
+      "times_reviewed": 1
     },
     "riposarsi": {
       "word": "riposarsi",
@@ -536,6 +540,34 @@
       "first_lesson": 17,
       "review_count": 0,
       "next_review": 19
+    },
+    "allenarsi": {
+      "word": "allenarsi",
+      "article": null,
+      "first_lesson": 18,
+      "review_count": 0,
+      "next_review": 20
+    },
+    "nuotare": {
+      "word": "nuotare",
+      "article": null,
+      "first_lesson": 18,
+      "review_count": 0,
+      "next_review": 20
+    },
+    "abbonamento": {
+      "word": "abbonamento",
+      "article": "l'",
+      "first_lesson": 18,
+      "review_count": 0,
+      "next_review": 20
+    },
+    "partita": {
+      "word": "partita",
+      "article": "la",
+      "first_lesson": 18,
+      "review_count": 0,
+      "next_review": 20
     }
   }
 }

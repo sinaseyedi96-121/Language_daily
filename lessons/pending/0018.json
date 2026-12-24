@@ -1,0 +1,174 @@
+{
+  "lesson": 18,
+  "theme": {
+    "it": "Tempo libero e sport",
+    "en": "free time and sport"
+  },
+  "generated_at": "2026-12-24T08:39:08+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "allenarsi",
+      "article": null,
+      "plural": null,
+      "level": "A2",
+      "english": "to train, to work out",
+      "farsi": "تمرین ورزشی کردن",
+      "usage": "Reflexive verb: mi alleno, ti alleni, si allena. Common with in palestra.",
+      "synonyms": [
+        "esercitarsi"
+      ],
+      "family": [
+        {
+          "word": "l'allenamento",
+          "english": "training, workout"
+        },
+        {
+          "word": "l'allenatore",
+          "english": "coach"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Mi alleno due volte a settimana.",
+          "en": "I work out twice a week.",
+          "fa": "هفته‌ای دو بار ورزش می‌کنم."
+        },
+        {
+          "it": "Oggi non ho voglia di allenarmi.",
+          "en": "I don't feel like working out today.",
+          "fa": "امروز حوصلهٔ ورزش کردن ندارم."
+        }
+      ]
+    },
+    {
+      "word": "nuotare",
+      "article": null,
+      "plural": null,
+      "level": "A1",
+      "english": "to swim",
+      "farsi": "شنا کردن",
+      "usage": "For the sport in general, Italians often say fare nuoto.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "il nuoto",
+          "english": "swimming"
+        },
+        {
+          "word": "il nuotatore",
+          "english": "swimmer"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Sai nuotare?",
+          "en": "Can you swim?",
+          "fa": "شنا بلدی؟"
+        },
+        {
+          "it": "D'estate nuoto al mare.",
+          "en": "In summer I swim in the sea.",
+          "fa": "تابستان‌ها توی دریا شنا می‌کنم."
+        }
+      ]
+    },
+    {
+      "word": "abbonamento",
+      "article": "l'",
+      "plural": "gli abbonamenti",
+      "level": "A2",
+      "english": "membership, season ticket, subscription",
+      "farsi": "اشتراک",
+      "usage": "Used for gyms, buses, trains and phone plans. Fare l'abbonamento means to sign up.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "abbonarsi",
+          "english": "to subscribe"
+        },
+        {
+          "word": "l'abbonato",
+          "english": "subscriber"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Quanto costa l'abbonamento in palestra?",
+          "en": "How much is the gym membership?",
+          "fa": "اشتراک باشگاه چقدر است؟"
+        },
+        {
+          "it": "Ho fatto l'abbonamento per un mese.",
+          "en": "I got a one month membership.",
+          "fa": "اشتراک یک‌ماهه گرفتم."
+        }
+      ]
+    },
+    {
+      "word": "partita",
+      "article": "la",
+      "plural": "le partite",
+      "level": "A1",
+      "english": "match, game",
+      "farsi": "مسابقه، بازی",
+      "usage": "Use it for a sports match or a game of cards. Guardare la partita means to watch the match.",
+      "synonyms": [
+        "la gara"
+      ],
+      "family": [],
+      "examples": [
+        {
+          "it": "Stasera guardo la partita.",
+          "en": "Tonight I am watching the match.",
+          "fa": "امشب بازی را تماشا می‌کنم."
+        },
+        {
+          "it": "A che ora comincia la partita?",
+          "en": "What time does the match start?",
+          "fa": "بازی ساعت چند شروع می‌شود؟"
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "testa",
+      "article": "la",
+      "english": "head",
+      "farsi": "سر",
+      "example": {
+        "it": "Dopo la palestra mi fa male la testa.",
+        "en": "After the gym my head hurts.",
+        "fa": "بعد از باشگاه سرم درد می‌کند."
+      }
+    },
+    {
+      "word": "collega",
+      "article": "il",
+      "english": "colleague",
+      "farsi": "همکار",
+      "example": {
+        "it": "Gioco a tennis con un mio collega.",
+        "en": "I play tennis with a colleague of mine.",
+        "fa": "با یکی از همکارهایم تنیس بازی می‌کنم."
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "Modal verbs: potere, volere, dovere + infinitive",
+    "explanation": "Potere means can or may, volere means to want, and dovere means must or have to. Conjugate the modal verb and keep the second verb in the infinitive. The most useful forms for I are posso, voglio and devo, and for you they are puoi, vuoi and devi. To ask for something politely, say vorrei, which means I would like.",
+    "examples": [
+      {
+        "it": "Stasera non posso venire, devo lavorare.",
+        "en": "I can't come tonight, I have to work.",
+        "fa": "امشب نمی‌توانم بیایم، باید کار کنم."
+      },
+      {
+        "it": "Vuoi giocare a calcio con noi?",
+        "en": "Do you want to play football with us?",
+        "fa": "می‌خواهی با ما فوتبال بازی کنی؟"
+      }
+    ]
+  }
+}
