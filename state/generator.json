@@ -1,6 +1,6 @@
 {
-  "next_lesson": 19,
-  "grammar_index": 6,
+  "next_lesson": 20,
+  "grammar_index": 7,
   "inbox_consumed": 0,
   "vocab": {
     "carrello": {
@@ -106,8 +106,8 @@
       "word": "spolverare",
       "article": null,
       "first_lesson": 3,
-      "review_count": 1,
-      "next_review": 13,
+      "review_count": 2,
+      "next_review": 34,
       "last_review": 6,
       "times_reviewed": 1
     },
@@ -124,8 +124,8 @@
       "word": "caparra",
       "article": "la",
       "first_lesson": 4,
-      "review_count": 1,
-      "next_review": 13,
+      "review_count": 2,
+      "next_review": 34,
       "last_review": 6,
       "times_reviewed": 1
     },
@@ -133,15 +133,15 @@
       "word": "arredato",
       "article": null,
       "first_lesson": 4,
-      "review_count": 1,
-      "next_review": 13
+      "review_count": 2,
+      "next_review": 34
     },
     "traslocare": {
       "word": "traslocare",
       "article": null,
       "first_lesson": 4,
-      "review_count": 1,
-      "next_review": 13
+      "review_count": 2,
+      "next_review": 34
     },
     "bolletta": {
       "word": "bolletta",
@@ -307,8 +307,10 @@
       "word": "ombrello",
       "article": "l'",
       "first_lesson": 10,
-      "review_count": 1,
-      "next_review": 19
+      "review_count": 2,
+      "next_review": 40,
+      "last_review": 19,
+      "times_reviewed": 1
     },
     "schiarirsi": {
       "word": "schiarirsi",
@@ -337,8 +339,8 @@
       "word": "arrabbiato",
       "article": null,
       "first_lesson": 11,
-      "review_count": 0,
-      "next_review": 13
+      "review_count": 1,
+      "next_review": 20
     },
     "sfogarsi": {
       "word": "sfogarsi",
@@ -353,15 +355,15 @@
       "word": "paura",
       "article": "la",
       "first_lesson": 11,
-      "review_count": 0,
-      "next_review": 13
+      "review_count": 1,
+      "next_review": 20
     },
     "sollevato": {
       "word": "sollevato",
       "article": null,
       "first_lesson": 11,
-      "review_count": 0,
-      "next_review": 13
+      "review_count": 1,
+      "next_review": 20
     },
     "chiacchierare": {
       "word": "chiacchierare",
@@ -538,8 +540,10 @@
       "word": "sale",
       "article": "il",
       "first_lesson": 17,
-      "review_count": 0,
-      "next_review": 19
+      "review_count": 1,
+      "next_review": 26,
+      "last_review": 19,
+      "times_reviewed": 1
     },
     "allenarsi": {
       "word": "allenarsi",
@@ -568,6 +572,34 @@
       "first_lesson": 18,
       "review_count": 0,
       "next_review": 20
+    },
+    "guasto": {
+      "word": "guasto",
+      "article": "il",
+      "first_lesson": 19,
+      "review_count": 0,
+      "next_review": 21
+    },
+    "rotto": {
+      "word": "rotto",
+      "article": null,
+      "first_lesson": 19,
+      "review_count": 0,
+      "next_review": 21
+    },
+    "scivolare": {
+      "word": "scivolare",
+      "article": null,
+      "first_lesson": 19,
+      "review_count": 0,
+      "next_review": 21
+    },
+    "perdere": {
+      "word": "perdere",
+      "article": null,
+      "first_lesson": 19,
+      "review_count": 0,
+      "next_review": 21
     }
   }
 }

@@ -1,0 +1,179 @@
+{
+  "lesson": 19,
+  "theme": {
+    "it": "Imprevisti e problemi",
+    "en": "mishaps and problems"
+  },
+  "generated_at": "2026-12-25T08:56:21+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "guasto",
+      "article": "il",
+      "plural": "i guasti",
+      "level": "A2",
+      "english": "breakdown, fault",
+      "farsi": "خرابی",
+      "usage": "Used for machines and services. As an adjective, guasto means out of order: l'ascensore è guasto.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "guastarsi",
+          "english": "to break down, to go bad"
+        }
+      ],
+      "examples": [
+        {
+          "it": "C'è un guasto alla caldaia.",
+          "en": "There is a fault in the boiler.",
+          "fa": "پکیج خراب شده است."
+        },
+        {
+          "it": "Il treno è fermo per un guasto.",
+          "en": "The train has stopped because of a breakdown.",
+          "fa": "قطار به‌خاطر خرابی متوقف شده است."
+        }
+      ]
+    },
+    {
+      "word": "rotto",
+      "article": null,
+      "plural": null,
+      "level": "A1",
+      "english": "broken",
+      "farsi": "شکسته، خراب",
+      "usage": "It agrees with the noun: il telefono è rotto, la sedia è rotta.",
+      "synonyms": [
+        "guasto"
+      ],
+      "family": [
+        {
+          "word": "rompere",
+          "english": "to break"
+        },
+        {
+          "word": "rompersi",
+          "english": "to get broken"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Il mio telefono è rotto.",
+          "en": "My phone is broken.",
+          "fa": "گوشی‌ام خراب است."
+        },
+        {
+          "it": "Attenzione, la sedia è rotta.",
+          "en": "Careful, the chair is broken.",
+          "fa": "مواظب باش، صندلی شکسته است."
+        }
+      ]
+    },
+    {
+      "word": "scivolare",
+      "article": null,
+      "plural": null,
+      "level": "A2",
+      "english": "to slip",
+      "farsi": "سُر خوردن",
+      "usage": "When a person slips, the past tense takes essere: sono scivolato, or sono scivolata for a woman.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "lo scivolo",
+          "english": "slide, ramp"
+        },
+        {
+          "word": "scivoloso",
+          "english": "slippery"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Sono scivolato sulle scale.",
+          "en": "I slipped on the stairs.",
+          "fa": "روی پله‌ها سُر خوردم."
+        },
+        {
+          "it": "Attento a non scivolare!",
+          "en": "Be careful not to slip!",
+          "fa": "مواظب باش سُر نخوری!"
+        }
+      ]
+    },
+    {
+      "word": "perdere",
+      "article": null,
+      "plural": null,
+      "level": "A1",
+      "english": "to lose, to miss",
+      "farsi": "گم کردن، از دست دادن",
+      "usage": "Use it for losing objects and for missing a bus or train: perdere il treno. The past participle is perso.",
+      "synonyms": [
+        "smarrire"
+      ],
+      "family": [
+        {
+          "word": "la perdita",
+          "english": "loss, leak"
+        },
+        {
+          "word": "perdersi",
+          "english": "to get lost"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Ho perso le chiavi di casa.",
+          "en": "I have lost my house keys.",
+          "fa": "کلید خانه را گم کرده‌ام."
+        },
+        {
+          "it": "Corri, perdiamo l'autobus!",
+          "en": "Run, we are going to miss the bus!",
+          "fa": "بدو، اتوبوس را از دست می‌دهیم!"
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "sale",
+      "article": "il",
+      "english": "salt",
+      "farsi": "نمک",
+      "example": {
+        "it": "Mi passi il sale, per favore?",
+        "en": "Can you pass me the salt, please?",
+        "fa": "لطفاً نمک را به من می‌دهی؟"
+      }
+    },
+    {
+      "word": "ombrello",
+      "article": "l'",
+      "english": "umbrella",
+      "farsi": "چتر",
+      "example": {
+        "it": "Ho dimenticato l'ombrello in autobus.",
+        "en": "I forgot my umbrella on the bus.",
+        "fa": "چترم را در اتوبوس جا گذاشتم."
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "Time expressions: da, fa, tra/fra",
+    "explanation": "Use da with the present tense for something that started in the past and is still going on: Vivo qui da due anni. Put fa after a length of time to mean ago, usually with the passato prossimo: due giorni fa. Use tra or fra before a length of time to say how long from now something will happen: tra un'ora. Tra and fra mean the same thing.",
+    "examples": [
+      {
+        "it": "Aspetto l'idraulico da due ore.",
+        "en": "I have been waiting for the plumber for two hours.",
+        "fa": "دو ساعت است که منتظر لوله‌کش هستم."
+      },
+      {
+        "it": "Ha chiamato un'ora fa, arriva tra poco.",
+        "en": "He called an hour ago, and he will arrive soon.",
+        "fa": "یک ساعت پیش زنگ زد و کمی دیگر می‌رسد."
+      }
+    ]
+  }
+}
