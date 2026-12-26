@@ -1,0 +1,168 @@
+{
+  "lesson": 20,
+  "theme": {
+    "it": "Guasti e riparazioni",
+    "en": "things breaking and repairs"
+  },
+  "generated_at": "2026-12-26T13:30:23+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "idraulico",
+      "article": "l'",
+      "plural": "gli idraulici",
+      "level": "A2",
+      "english": "plumber",
+      "farsi": "لوله‌کش",
+      "usage": "Common phrase: chiamare l'idraulico, to call the plumber. The stress is on the letters au: i-DRAU-li-co.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "idraulico (aggettivo)",
+          "english": "hydraulic, related to plumbing"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Dobbiamo chiamare l'idraulico.",
+          "en": "We need to call the plumber.",
+          "fa": "باید به لوله‌کش زنگ بزنیم."
+        },
+        {
+          "it": "L'idraulico viene domani mattina.",
+          "en": "The plumber is coming tomorrow morning.",
+          "fa": "لوله‌کش فردا صبح می‌آید."
+        }
+      ]
+    },
+    {
+      "word": "rompere",
+      "article": null,
+      "plural": null,
+      "level": "A1",
+      "english": "to break",
+      "farsi": "شکستن، خراب کردن",
+      "usage": "The past participle is irregular: rotto. Use rompersi when something breaks by itself: si è rotto.",
+      "synonyms": [
+        "spaccare"
+      ],
+      "family": [
+        {
+          "word": "la rottura",
+          "english": "breakage, break"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Attento, non rompere il bicchiere!",
+          "en": "Careful, don't break the glass!",
+          "fa": "مواظب باش، لیوان را نشکن!"
+        },
+        {
+          "it": "Ho rotto il telefono ieri.",
+          "en": "I broke my phone yesterday.",
+          "fa": "دیروز گوشی‌ام را شکستم."
+        }
+      ]
+    },
+    {
+      "word": "aggiustare",
+      "article": null,
+      "plural": null,
+      "level": "A2",
+      "english": "to fix",
+      "farsi": "تعمیر کردن، درست کردن",
+      "usage": "The everyday spoken word for repairing things. Riparare means the same and sounds a bit more formal.",
+      "synonyms": [
+        "riparare",
+        "sistemare"
+      ],
+      "family": [
+        {
+          "word": "giusto",
+          "english": "right, correct"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Puoi aggiustare la sedia?",
+          "en": "Can you fix the chair?",
+          "fa": "می‌توانی صندلی را درست کنی؟"
+        },
+        {
+          "it": "Il tecnico ha aggiustato la lavatrice.",
+          "en": "The technician fixed the washing machine.",
+          "fa": "تعمیرکار ماشین لباسشویی را تعمیر کرد."
+        }
+      ]
+    },
+    {
+      "word": "luce",
+      "article": "la",
+      "plural": "le luci",
+      "level": "A1",
+      "english": "light",
+      "farsi": "برق، چراغ، نور",
+      "usage": "In daily speech, la luce also means electricity. È andata via la luce means the power went out.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "luminoso",
+          "english": "bright"
+        }
+      ],
+      "examples": [
+        {
+          "it": "È andata via la luce.",
+          "en": "The power has gone out.",
+          "fa": "برق رفته است."
+        },
+        {
+          "it": "La luce del bagno non funziona.",
+          "en": "The bathroom light doesn't work.",
+          "fa": "چراغ دستشویی کار نمی‌کند."
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "partita",
+      "article": "la",
+      "english": "match, game",
+      "farsi": "مسابقه، بازی",
+      "example": {
+        "it": "Stasera guardiamo la partita a casa mia.",
+        "en": "Tonight we're watching the match at my place.",
+        "fa": "امشب مسابقه را در خانهٔ من تماشا می‌کنیم."
+      }
+    },
+    {
+      "word": "arrabbiato",
+      "article": null,
+      "english": "angry",
+      "farsi": "عصبانی",
+      "example": {
+        "it": "Il vicino è arrabbiato per il rumore.",
+        "en": "The neighbour is angry about the noise.",
+        "fa": "همسایه از سروصدا عصبانی است."
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "Possessives: il mio, la tua, i suoi, and family words without the article",
+    "explanation": "Italian possessives usually take an article and agree with the thing owned, not with the owner: il mio telefono, la tua chiave, i suoi attrezzi. So il suo can mean his or her. With a singular family member, drop the article: mia madre, tuo fratello, sua sorella. Keep the article with plurals and with loro: i miei fratelli, la loro figlia.",
+    "examples": [
+      {
+        "it": "La mia lavatrice è rotta.",
+        "en": "My washing machine is broken.",
+        "fa": "ماشین لباسشویی من خراب است."
+      },
+      {
+        "it": "Mio padre aggiusta i suoi attrezzi.",
+        "en": "My father fixes his tools.",
+        "fa": "پدرم ابزارهایش را تعمیر می‌کند."
+      }
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "next_lesson": 20,
-  "grammar_index": 7,
+  "next_lesson": 21,
+  "grammar_index": 8,
   "inbox_consumed": 0,
   "vocab": {
     "carrello": {
@@ -52,8 +52,8 @@
       "word": "peggiorare",
       "article": null,
       "first_lesson": 2,
-      "review_count": 1,
-      "next_review": 14,
+      "review_count": 2,
+      "next_review": 35,
       "last_review": 7,
       "times_reviewed": 1
     },
@@ -147,8 +147,8 @@
       "word": "bolletta",
       "article": "la",
       "first_lesson": 5,
-      "review_count": 1,
-      "next_review": 14,
+      "review_count": 2,
+      "next_review": 35,
       "last_review": 7,
       "times_reviewed": 1
     },
@@ -165,15 +165,15 @@
       "word": "conto",
       "article": "il",
       "first_lesson": 5,
-      "review_count": 1,
-      "next_review": 14
+      "review_count": 2,
+      "next_review": 35
     },
     "addebitare": {
       "word": "addebitare",
       "article": null,
       "first_lesson": 5,
-      "review_count": 1,
-      "next_review": 14
+      "review_count": 2,
+      "next_review": 35
     },
     "modulo": {
       "word": "modulo",
@@ -339,8 +339,10 @@
       "word": "arrabbiato",
       "article": null,
       "first_lesson": 11,
-      "review_count": 1,
-      "next_review": 20
+      "review_count": 2,
+      "next_review": 41,
+      "last_review": 20,
+      "times_reviewed": 1
     },
     "sfogarsi": {
       "word": "sfogarsi",
@@ -369,8 +371,8 @@
       "word": "chiacchierare",
       "article": null,
       "first_lesson": 12,
-      "review_count": 0,
-      "next_review": 14
+      "review_count": 1,
+      "next_review": 21
     },
     "frequentare": {
       "word": "frequentare",
@@ -385,15 +387,15 @@
       "word": "simpatico",
       "article": null,
       "first_lesson": 12,
-      "review_count": 0,
-      "next_review": 14
+      "review_count": 1,
+      "next_review": 21
     },
     "socievole": {
       "word": "socievole",
       "article": null,
       "first_lesson": 12,
-      "review_count": 0,
-      "next_review": 14
+      "review_count": 1,
+      "next_review": 21
     },
     "richiamare": {
       "word": "richiamare",
@@ -570,8 +572,10 @@
       "word": "partita",
       "article": "la",
       "first_lesson": 18,
-      "review_count": 0,
-      "next_review": 20
+      "review_count": 1,
+      "next_review": 27,
+      "last_review": 20,
+      "times_reviewed": 1
     },
     "guasto": {
       "word": "guasto",
@@ -600,6 +604,34 @@
       "first_lesson": 19,
       "review_count": 0,
       "next_review": 21
+    },
+    "idraulico": {
+      "word": "idraulico",
+      "article": "l'",
+      "first_lesson": 20,
+      "review_count": 0,
+      "next_review": 22
+    },
+    "rompere": {
+      "word": "rompere",
+      "article": null,
+      "first_lesson": 20,
+      "review_count": 0,
+      "next_review": 22
+    },
+    "aggiustare": {
+      "word": "aggiustare",
+      "article": null,
+      "first_lesson": 20,
+      "review_count": 0,
+      "next_review": 22
+    },
+    "luce": {
+      "word": "luce",
+      "article": "la",
+      "first_lesson": 20,
+      "review_count": 0,
+      "next_review": 22
     }
   }
 }
