@@ -1,0 +1,181 @@
+{
+  "lesson": 21,
+  "theme": {
+    "it": "Posta e pacchi",
+    "en": "post and parcels"
+  },
+  "generated_at": "2026-12-27T08:46:49+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "pacco",
+      "article": "il",
+      "plural": "i pacchi",
+      "level": "A2",
+      "english": "parcel, package",
+      "farsi": "بسته",
+      "usage": "Common phrases: spedire un pacco (send a parcel) and ritirare un pacco (pick up a parcel).",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "il pacchetto",
+          "english": "small package, packet"
+        },
+        {
+          "word": "impacchettare",
+          "english": "to wrap up"
+        }
+      ],
+      "examples": [
+        {
+          "it": "C'è un pacco per te.",
+          "en": "There is a parcel for you.",
+          "fa": "یک بسته برایت آمده."
+        },
+        {
+          "it": "Devo ritirare un pacco alla posta.",
+          "en": "I have to pick up a parcel at the post office.",
+          "fa": "باید یک بسته را از اداره پست تحویل بگیرم."
+        }
+      ]
+    },
+    {
+      "word": "posta",
+      "article": "la",
+      "plural": "le poste",
+      "level": "A1",
+      "english": "mail, post office",
+      "farsi": "پست، اداره پست",
+      "usage": "Italians say alla posta or in posta for the post office. La posta also means your mail or email.",
+      "synonyms": [
+        "l'ufficio postale",
+        "la corrispondenza"
+      ],
+      "family": [
+        {
+          "word": "il postino",
+          "english": "postman"
+        },
+        {
+          "word": "postale",
+          "english": "postal"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Vado alla posta stamattina.",
+          "en": "I am going to the post office this morning.",
+          "fa": "امروز صبح می‌روم اداره پست."
+        },
+        {
+          "it": "È arrivata la posta?",
+          "en": "Has the mail arrived?",
+          "fa": "نامه‌ها رسیده؟"
+        }
+      ]
+    },
+    {
+      "word": "spedire",
+      "article": null,
+      "plural": null,
+      "level": "A2",
+      "english": "to send, to ship",
+      "farsi": "پست کردن، فرستادن",
+      "usage": "Used for parcels and letters. It is an -isc- verb: io spedisco, tu spedisci.",
+      "synonyms": [
+        "inviare",
+        "mandare"
+      ],
+      "family": [
+        {
+          "word": "la spedizione",
+          "english": "shipping, shipment"
+        },
+        {
+          "word": "il mittente",
+          "english": "sender"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Vorrei spedire questo pacco in Iran.",
+          "en": "I would like to send this parcel to Iran.",
+          "fa": "می‌خواهم این بسته را به ایران پست کنم."
+        },
+        {
+          "it": "Ti spedisco i documenti domani.",
+          "en": "I will send you the documents tomorrow.",
+          "fa": "مدارک را فردا برایت پست می‌کنم."
+        }
+      ]
+    },
+    {
+      "word": "lettera",
+      "article": "la",
+      "plural": "le lettere",
+      "level": "A1",
+      "english": "letter",
+      "farsi": "نامه",
+      "usage": "It also means a letter of the alphabet.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "la letterina",
+          "english": "little letter"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Ho ricevuto una lettera dal comune.",
+          "en": "I got a letter from the town hall.",
+          "fa": "یک نامه از شهرداری برایم آمده."
+        },
+        {
+          "it": "Scrivo una lettera a mia madre.",
+          "en": "I am writing a letter to my mother.",
+          "fa": "دارم برای مادرم نامه می‌نویسم."
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "scivolare",
+      "article": null,
+      "english": "to slip",
+      "farsi": "سُر خوردن، لیز خوردن",
+      "example": {
+        "it": "Attento a non scivolare sul ghiaccio!",
+        "en": "Be careful not to slip on the ice!",
+        "fa": "مواظب باش روی یخ لیز نخوری!"
+      }
+    },
+    {
+      "word": "chiacchierare",
+      "article": null,
+      "english": "to chat",
+      "farsi": "گپ زدن",
+      "example": {
+        "it": "Mi piace chiacchierare con la mia vicina.",
+        "en": "I like chatting with my neighbour.",
+        "fa": "دوست دارم با همسایه‌ام گپ بزنم."
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "Making plurals and noun gender: -o/-i, -a/-e, -e/-i",
+    "explanation": "Nouns ending in -o are usually masculine and change to -i in the plural. Nouns ending in -a are usually feminine and change to -e. Nouns ending in -e can be masculine or feminine and change to -i, so learn each one with its article. There are exceptions, such as la mano, which becomes le mani.",
+    "examples": [
+      {
+        "it": "Ho un pacco e due lettere.",
+        "en": "I have one parcel and two letters.",
+        "fa": "یک بسته و دو تا نامه دارم."
+      },
+      {
+        "it": "La chiave è qui, le altre chiavi no.",
+        "en": "The key is here, but the other keys are not.",
+        "fa": "این کلید اینجاست، ولی بقیه کلیدها نه."
+      }
+    ]
+  }
+}
