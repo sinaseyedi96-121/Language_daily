@@ -1,6 +1,6 @@
 {
-  "next_lesson": 22,
-  "grammar_index": 9,
+  "next_lesson": 23,
+  "grammar_index": 10,
   "inbox_consumed": 0,
   "vocab": {
     "carrello": {
@@ -43,8 +43,8 @@
       "word": "ricetta",
       "article": "la",
       "first_lesson": 2,
-      "review_count": 1,
-      "next_review": 16,
+      "review_count": 2,
+      "next_review": 37,
       "last_review": 9,
       "times_reviewed": 1
     },
@@ -211,8 +211,8 @@
       "word": "binario",
       "article": "il",
       "first_lesson": 7,
-      "review_count": 1,
-      "next_review": 16,
+      "review_count": 2,
+      "next_review": 37,
       "last_review": 9,
       "times_reviewed": 1
     },
@@ -220,15 +220,15 @@
       "word": "coincidenza",
       "article": "la",
       "first_lesson": 7,
-      "review_count": 1,
-      "next_review": 16
+      "review_count": 2,
+      "next_review": 37
     },
     "fermata": {
       "word": "fermata",
       "article": "la",
       "first_lesson": 7,
-      "review_count": 1,
-      "next_review": 16
+      "review_count": 2,
+      "next_review": 37
     },
     "timbrare": {
       "word": "timbrare",
@@ -403,8 +403,10 @@
       "word": "richiamare",
       "article": null,
       "first_lesson": 13,
-      "review_count": 1,
-      "next_review": 22
+      "review_count": 2,
+      "next_review": 43,
+      "last_review": 22,
+      "times_reviewed": 1
     },
     "messaggio": {
       "word": "messaggio",
@@ -442,22 +444,22 @@
       "word": "guidare",
       "article": null,
       "first_lesson": 14,
-      "review_count": 0,
-      "next_review": 16
+      "review_count": 1,
+      "next_review": 23
     },
     "patente": {
       "word": "patente",
       "article": "la",
       "first_lesson": 14,
-      "review_count": 0,
-      "next_review": 16
+      "review_count": 1,
+      "next_review": 23
     },
     "strada": {
       "word": "strada",
       "article": "la",
       "first_lesson": 14,
-      "review_count": 0,
-      "next_review": 16
+      "review_count": 1,
+      "next_review": 23
     },
     "taglia": {
       "word": "taglia",
@@ -620,8 +622,10 @@
       "word": "rompere",
       "article": null,
       "first_lesson": 20,
-      "review_count": 0,
-      "next_review": 22
+      "review_count": 1,
+      "next_review": 29,
+      "last_review": 22,
+      "times_reviewed": 1
     },
     "aggiustare": {
       "word": "aggiustare",
@@ -664,6 +668,34 @@
       "first_lesson": 21,
       "review_count": 0,
       "next_review": 23
+    },
+    "ripassare": {
+      "word": "ripassare",
+      "article": null,
+      "first_lesson": 22,
+      "review_count": 0,
+      "next_review": 24
+    },
+    "esame": {
+      "word": "esame",
+      "article": "l'",
+      "first_lesson": 22,
+      "review_count": 0,
+      "next_review": 24
+    },
+    "appunto": {
+      "word": "appunto",
+      "article": "l'",
+      "first_lesson": 22,
+      "review_count": 0,
+      "next_review": 24
+    },
+    "biblioteca": {
+      "word": "biblioteca",
+      "article": "la",
+      "first_lesson": 22,
+      "review_count": 0,
+      "next_review": 24
     }
   }
 }

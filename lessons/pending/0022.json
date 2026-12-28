@@ -1,0 +1,173 @@
+{
+  "lesson": 22,
+  "theme": {
+    "it": "Studio e università",
+    "en": "studying and university"
+  },
+  "generated_at": "2026-12-28T08:30:18+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "ripassare",
+      "article": null,
+      "plural": null,
+      "level": "A2",
+      "english": "to review, to go over",
+      "farsi": "مرور کردن",
+      "usage": "Used for going over something you have already studied. It can also mean to come by again.",
+      "synonyms": [
+        "rivedere"
+      ],
+      "family": [
+        {
+          "word": "il ripasso",
+          "english": "review, revision"
+        },
+        {
+          "word": "passare",
+          "english": "to pass"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Stasera ripasso la lezione.",
+          "en": "Tonight I'm going over the lesson.",
+          "fa": "امشب درس را مرور می‌کنم."
+        },
+        {
+          "it": "Hai ripassato i verbi?",
+          "en": "Have you reviewed the verbs?",
+          "fa": "فعل‌ها را مرور کردی؟"
+        }
+      ]
+    },
+    {
+      "word": "esame",
+      "article": "l'",
+      "plural": "gli esami",
+      "level": "A1",
+      "english": "exam",
+      "farsi": "امتحان",
+      "usage": "Say fare un esame for taking an exam and superare un esame for passing it. At the doctor's, gli esami are medical tests.",
+      "synonyms": [
+        "la prova"
+      ],
+      "family": [
+        {
+          "word": "esaminare",
+          "english": "to examine"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Domani ho un esame di italiano.",
+          "en": "Tomorrow I have an Italian exam.",
+          "fa": "فردا امتحان ایتالیایی دارم."
+        },
+        {
+          "it": "Ho passato l'esame!",
+          "en": "I passed the exam!",
+          "fa": "امتحان را قبول شدم!"
+        }
+      ]
+    },
+    {
+      "word": "appunto",
+      "article": "l'",
+      "plural": "gli appunti",
+      "level": "A2",
+      "english": "note",
+      "farsi": "یادداشت، جزوه",
+      "usage": "Usually plural. Prendere appunti means to take notes. On its own, appunto in conversation can also mean exactly.",
+      "synonyms": [
+        "la nota"
+      ],
+      "family": [
+        {
+          "word": "appuntare",
+          "english": "to note down"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Mi presti i tuoi appunti?",
+          "en": "Can you lend me your notes?",
+          "fa": "جزوه‌هایت را به من قرض می‌دهی؟"
+        },
+        {
+          "it": "A lezione prendo sempre appunti.",
+          "en": "I always take notes in class.",
+          "fa": "سر کلاس همیشه یادداشت برمی‌دارم."
+        }
+      ]
+    },
+    {
+      "word": "biblioteca",
+      "article": "la",
+      "plural": "le biblioteche",
+      "level": "A1",
+      "english": "library",
+      "farsi": "کتابخانه",
+      "usage": "False friend: a bookshop is la libreria, not la biblioteca.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "il bibliotecario",
+          "english": "librarian"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Studio in biblioteca il pomeriggio.",
+          "en": "I study at the library in the afternoon.",
+          "fa": "بعدازظهرها در کتابخانه درس می‌خوانم."
+        },
+        {
+          "it": "A che ora chiude la biblioteca?",
+          "en": "What time does the library close?",
+          "fa": "کتابخانه ساعت چند می‌بندد؟"
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "rompere",
+      "article": null,
+      "english": "to break",
+      "farsi": "شکستن",
+      "example": {
+        "it": "Attento a non rompere il bicchiere!",
+        "en": "Be careful not to break the glass!",
+        "fa": "مواظب باش لیوان را نشکنی!"
+      }
+    },
+    {
+      "word": "richiamare",
+      "article": null,
+      "english": "to call back",
+      "farsi": "دوباره زنگ زدن",
+      "example": {
+        "it": "Ti richiamo dopo la lezione.",
+        "en": "I'll call you back after class.",
+        "fa": "بعد از کلاس دوباره بهت زنگ می‌زنم."
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "Adjective agreement: rosso, rossa, rossi, rosse, grande, grandi",
+    "explanation": "In Italian, adjectives change to match the gender and number of the noun. Adjectives ending in -o have four forms: rosso (masculine singular), rossa (feminine singular), rossi (masculine plural) and rosse (feminine plural). Adjectives ending in -e, like grande, have only two forms: grande for the singular and grandi for the plural, for both genders. Colours and many other adjectives usually come after the noun.",
+    "examples": [
+      {
+        "it": "Ho un quaderno rosso e due penne rosse.",
+        "en": "I have a red notebook and two red pens.",
+        "fa": "یک دفتر قرمز و دو تا خودکار قرمز دارم."
+      },
+      {
+        "it": "La biblioteca è grande, le aule sono grandi.",
+        "en": "The library is big, the classrooms are big.",
+        "fa": "کتابخانه بزرگ است و کلاس‌ها بزرگ‌اند."
+      }
+    ]
+  }
+}
