@@ -1,0 +1,175 @@
+{
+  "lesson": 23,
+  "theme": {
+    "it": "Feste e tradizioni",
+    "en": "Italian holidays and traditions"
+  },
+  "generated_at": "2026-12-29T08:39:17+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "festeggiare",
+      "article": null,
+      "plural": null,
+      "level": "A2",
+      "english": "to celebrate",
+      "farsi": "جشن گرفتن",
+      "usage": "Takes a direct object: festeggiare il compleanno, festeggiare Capodanno.",
+      "synonyms": [
+        "celebrare"
+      ],
+      "family": [
+        {
+          "word": "la festa",
+          "english": "party, holiday"
+        },
+        {
+          "word": "festivo",
+          "english": "holiday, non-working"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Dove festeggi Capodanno quest'anno?",
+          "en": "Where are you celebrating New Year's Eve this year?",
+          "fa": "امسال شب سال نو را کجا جشن می‌گیری؟"
+        },
+        {
+          "it": "Stasera festeggiamo il compleanno di Marco.",
+          "en": "Tonight we are celebrating Marco's birthday.",
+          "fa": "امشب تولد مارکو را جشن می‌گیریم."
+        }
+      ]
+    },
+    {
+      "word": "regalo",
+      "article": "il",
+      "plural": "i regali",
+      "level": "A1",
+      "english": "present, gift",
+      "farsi": "هدیه، کادو",
+      "usage": "Common phrase: fare un regalo a qualcuno, meaning to give someone a present.",
+      "synonyms": [
+        "il dono"
+      ],
+      "family": [
+        {
+          "word": "regalare",
+          "english": "to give as a present"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Questo regalo è per te.",
+          "en": "This present is for you.",
+          "fa": "این کادو برای توست."
+        },
+        {
+          "it": "Devo comprare un regalo per mia madre.",
+          "en": "I have to buy a present for my mother.",
+          "fa": "باید برای مادرم هدیه بخرم."
+        }
+      ]
+    },
+    {
+      "word": "cenone",
+      "article": "il",
+      "plural": "i cenoni",
+      "level": "A2",
+      "english": "big holiday dinner",
+      "farsi": "شام مفصل شب عید",
+      "usage": "Used mainly for the big dinner on Christmas Eve or New Year's Eve.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "la cena",
+          "english": "dinner"
+        },
+        {
+          "word": "cenare",
+          "english": "to have dinner"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Facciamo il cenone a casa dei nonni.",
+          "en": "We are having the big holiday dinner at our grandparents' house.",
+          "fa": "شام مفصل شب عید را خانه پدربزرگ و مادربزرگ می‌خوریم."
+        },
+        {
+          "it": "Al cenone mangiamo sempre le lenticchie.",
+          "en": "At the New Year's Eve dinner we always eat lentils.",
+          "fa": "در شام شب سال نو همیشه عدس می‌خوریم."
+        }
+      ]
+    },
+    {
+      "word": "auguri",
+      "article": "gli",
+      "plural": "gli auguri",
+      "level": "A1",
+      "english": "best wishes",
+      "farsi": "تبریک، آرزوهای خوب",
+      "usage": "Say Auguri! for birthdays and holidays. Fare gli auguri means to wish someone well.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "augurare",
+          "english": "to wish"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Tanti auguri di buon anno!",
+          "en": "Best wishes for a happy new year!",
+          "fa": "سال نو مبارک، با بهترین آرزوها!"
+        },
+        {
+          "it": "Chiamo la zia per farle gli auguri.",
+          "en": "I am calling my aunt to wish her well.",
+          "fa": "به خاله‌ام زنگ می‌زنم تا به او تبریک بگویم."
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "posta",
+      "article": "la",
+      "english": "mail, post office",
+      "farsi": "پست، اداره پست",
+      "example": {
+        "it": "La posta è chiusa il primo gennaio.",
+        "en": "The post office is closed on the first of January.",
+        "fa": "اداره پست اول ژانویه تعطیل است."
+      }
+    },
+    {
+      "word": "guidare",
+      "article": null,
+      "english": "to drive",
+      "farsi": "رانندگی کردن",
+      "example": {
+        "it": "Stasera non bevo perché devo guidare.",
+        "en": "Tonight I am not drinking because I have to drive.",
+        "fa": "امشب مشروب نمی‌خورم چون باید رانندگی کنم."
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "C'è and ci sono: saying what there is",
+    "explanation": "Use c'è, meaning there is, with one thing or person. Use ci sono, meaning there are, with two or more. For the negative, put non in front: non c'è, non ci sono. To ask a question, keep the same word order and raise your voice at the end.",
+    "examples": [
+      {
+        "it": "C'è un regalo sotto l'albero.",
+        "en": "There is a present under the tree.",
+        "fa": "یک هدیه زیر درخت هست."
+      },
+      {
+        "it": "Ci sono molte persone in piazza.",
+        "en": "There are many people in the square.",
+        "fa": "آدم‌های زیادی در میدان هستند."
+      }
+    ]
+  }
+}

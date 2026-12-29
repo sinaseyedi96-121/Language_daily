@@ -1,6 +1,6 @@
 {
-  "next_lesson": 23,
-  "grammar_index": 10,
+  "next_lesson": 24,
+  "grammar_index": 11,
   "inbox_consumed": 0,
   "vocab": {
     "carrello": {
@@ -243,8 +243,8 @@
       "word": "cameriere",
       "article": "il",
       "first_lesson": 8,
-      "review_count": 1,
-      "next_review": 17
+      "review_count": 2,
+      "next_review": 38
     },
     "coperto": {
       "word": "coperto",
@@ -259,8 +259,8 @@
       "word": "ordinare",
       "article": null,
       "first_lesson": 8,
-      "review_count": 1,
-      "next_review": 17,
+      "review_count": 2,
+      "next_review": 38,
       "last_review": 10,
       "times_reviewed": 1
     },
@@ -268,8 +268,8 @@
       "word": "consigliare",
       "article": null,
       "first_lesson": 8,
-      "review_count": 1,
-      "next_review": 17
+      "review_count": 2,
+      "next_review": 38
     },
     "riunione": {
       "word": "riunione",
@@ -444,8 +444,10 @@
       "word": "guidare",
       "article": null,
       "first_lesson": 14,
-      "review_count": 1,
-      "next_review": 23
+      "review_count": 2,
+      "next_review": 44,
+      "last_review": 23,
+      "times_reviewed": 1
     },
     "patente": {
       "word": "patente",
@@ -465,22 +467,22 @@
       "word": "taglia",
       "article": "la",
       "first_lesson": 15,
-      "review_count": 0,
-      "next_review": 17
+      "review_count": 1,
+      "next_review": 24
     },
     "scarpa": {
       "word": "scarpa",
       "article": "la",
       "first_lesson": 15,
-      "review_count": 0,
-      "next_review": 17
+      "review_count": 1,
+      "next_review": 24
     },
     "provare": {
       "word": "provare",
       "article": null,
       "first_lesson": 15,
-      "review_count": 0,
-      "next_review": 17
+      "review_count": 1,
+      "next_review": 24
     },
     "caro": {
       "word": "caro",
@@ -652,8 +654,10 @@
       "word": "posta",
       "article": "la",
       "first_lesson": 21,
-      "review_count": 0,
-      "next_review": 23
+      "review_count": 1,
+      "next_review": 30,
+      "last_review": 23,
+      "times_reviewed": 1
     },
     "spedire": {
       "word": "spedire",
@@ -696,6 +700,34 @@
       "first_lesson": 22,
       "review_count": 0,
       "next_review": 24
+    },
+    "festeggiare": {
+      "word": "festeggiare",
+      "article": null,
+      "first_lesson": 23,
+      "review_count": 0,
+      "next_review": 25
+    },
+    "regalo": {
+      "word": "regalo",
+      "article": "il",
+      "first_lesson": 23,
+      "review_count": 0,
+      "next_review": 25
+    },
+    "cenone": {
+      "word": "cenone",
+      "article": "il",
+      "first_lesson": 23,
+      "review_count": 0,
+      "next_review": 25
+    },
+    "auguri": {
+      "word": "auguri",
+      "article": "gli",
+      "first_lesson": 23,
+      "review_count": 0,
+      "next_review": 25
     }
   }
 }
