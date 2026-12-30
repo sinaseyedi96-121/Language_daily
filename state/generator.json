@@ -1,6 +1,6 @@
 {
-  "next_lesson": 24,
-  "grammar_index": 11,
+  "next_lesson": 25,
+  "grammar_index": 12,
   "inbox_consumed": 0,
   "vocab": {
     "carrello": {
@@ -275,8 +275,8 @@
       "word": "riunione",
       "article": "la",
       "first_lesson": 9,
-      "review_count": 1,
-      "next_review": 18,
+      "review_count": 2,
+      "next_review": 39,
       "last_review": 11,
       "times_reviewed": 1
     },
@@ -284,8 +284,8 @@
       "word": "rimandare",
       "article": null,
       "first_lesson": 9,
-      "review_count": 1,
-      "next_review": 18
+      "review_count": 2,
+      "next_review": 39
     },
     "collega": {
       "word": "collega",
@@ -300,8 +300,8 @@
       "word": "occuparsi",
       "article": null,
       "first_lesson": 9,
-      "review_count": 1,
-      "next_review": 18
+      "review_count": 2,
+      "next_review": 39
     },
     "ombrello": {
       "word": "ombrello",
@@ -467,8 +467,10 @@
       "word": "taglia",
       "article": "la",
       "first_lesson": 15,
-      "review_count": 1,
-      "next_review": 24
+      "review_count": 2,
+      "next_review": 45,
+      "last_review": 24,
+      "times_reviewed": 1
     },
     "scarpa": {
       "word": "scarpa",
@@ -497,8 +499,8 @@
       "word": "raffreddore",
       "article": "il",
       "first_lesson": 16,
-      "review_count": 0,
-      "next_review": 18
+      "review_count": 1,
+      "next_review": 25
     },
     "testa": {
       "word": "testa",
@@ -513,15 +515,15 @@
       "word": "riposarsi",
       "article": null,
       "first_lesson": 16,
-      "review_count": 0,
-      "next_review": 18
+      "review_count": 1,
+      "next_review": 25
     },
     "stanco": {
       "word": "stanco",
       "article": null,
       "first_lesson": 16,
-      "review_count": 0,
-      "next_review": 18
+      "review_count": 1,
+      "next_review": 25
     },
     "pentola": {
       "word": "pentola",
@@ -691,8 +693,10 @@
       "word": "appunto",
       "article": "l'",
       "first_lesson": 22,
-      "review_count": 0,
-      "next_review": 24
+      "review_count": 1,
+      "next_review": 31,
+      "last_review": 24,
+      "times_reviewed": 1
     },
     "biblioteca": {
       "word": "biblioteca",
@@ -728,6 +732,34 @@
       "first_lesson": 23,
       "review_count": 0,
       "next_review": 25
+    },
+    "disdire": {
+      "word": "disdire",
+      "article": null,
+      "first_lesson": 24,
+      "review_count": 0,
+      "next_review": 26
+    },
+    "appuntamento": {
+      "word": "appuntamento",
+      "article": "l'",
+      "first_lesson": 24,
+      "review_count": 0,
+      "next_review": 26
+    },
+    "prenotare": {
+      "word": "prenotare",
+      "article": null,
+      "first_lesson": 24,
+      "review_count": 0,
+      "next_review": 26
+    },
+    "stasera": {
+      "word": "stasera",
+      "article": null,
+      "first_lesson": 24,
+      "review_count": 0,
+      "next_review": 26
     }
   }
 }

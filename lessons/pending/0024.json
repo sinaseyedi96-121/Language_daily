@@ -1,0 +1,180 @@
+{
+  "lesson": 24,
+  "theme": {
+    "it": "Appuntamenti e programmi",
+    "en": "appointments and plans"
+  },
+  "generated_at": "2026-12-30T08:49:43+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "disdire",
+      "article": null,
+      "plural": null,
+      "level": "A2",
+      "english": "to cancel",
+      "farsi": "لغو کردن، کنسل کردن",
+      "usage": "Used for appointments, bookings and subscriptions. It is irregular and follows dire: disdico, ho disdetto.",
+      "synonyms": [
+        "annullare",
+        "cancellare"
+      ],
+      "family": [
+        {
+          "word": "la disdetta",
+          "english": "cancellation"
+        },
+        {
+          "word": "dire",
+          "english": "to say"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Devo disdire l'appuntamento di domani.",
+          "en": "I have to cancel tomorrow's appointment.",
+          "fa": "باید قرار فردا را کنسل کنم."
+        },
+        {
+          "it": "Ho disdetto la visita dal dentista.",
+          "en": "I cancelled the dentist visit.",
+          "fa": "وقت دندان‌پزشکی را کنسل کردم."
+        }
+      ]
+    },
+    {
+      "word": "appuntamento",
+      "article": "l'",
+      "plural": "gli appuntamenti",
+      "level": "A1",
+      "english": "appointment",
+      "farsi": "قرار، وقت ملاقات",
+      "usage": "Used for doctors, offices and meeting friends. Say prendere un appuntamento to make an appointment.",
+      "synonyms": [
+        "l'incontro"
+      ],
+      "family": [
+        {
+          "word": "appunto",
+          "english": "note"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Ho un appuntamento alle tre.",
+          "en": "I have an appointment at three.",
+          "fa": "ساعت سه قرار دارم."
+        },
+        {
+          "it": "Vorrei prendere un appuntamento.",
+          "en": "I would like to make an appointment.",
+          "fa": "می‌خواهم وقت بگیرم."
+        }
+      ]
+    },
+    {
+      "word": "prenotare",
+      "article": null,
+      "plural": null,
+      "level": "A2",
+      "english": "to book, to reserve",
+      "farsi": "رزرو کردن، نوبت گرفتن",
+      "usage": "Common for restaurants, train seats and medical visits.",
+      "synonyms": [
+        "riservare"
+      ],
+      "family": [
+        {
+          "word": "la prenotazione",
+          "english": "booking"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Voglio prenotare un tavolo per due.",
+          "en": "I want to book a table for two.",
+          "fa": "می‌خواهم یک میز دونفره رزرو کنم."
+        },
+        {
+          "it": "Hai prenotato la visita?",
+          "en": "Did you book the check-up?",
+          "fa": "برای ویزیت نوبت گرفتی؟"
+        }
+      ]
+    },
+    {
+      "word": "stasera",
+      "article": null,
+      "plural": null,
+      "level": "A1",
+      "english": "this evening, tonight",
+      "farsi": "امشب",
+      "usage": "Used for plans, often with the present tense: Stasera esco.",
+      "synonyms": [
+        "questa sera"
+      ],
+      "family": [
+        {
+          "word": "la sera",
+          "english": "evening"
+        },
+        {
+          "word": "la serata",
+          "english": "the whole evening"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Cosa fai stasera?",
+          "en": "What are you doing tonight?",
+          "fa": "امشب چه‌کار می‌کنی؟"
+        },
+        {
+          "it": "Stasera resto a casa.",
+          "en": "Tonight I am staying at home.",
+          "fa": "امشب خانه می‌مانم."
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "appunto",
+      "article": "l'",
+      "english": "note",
+      "farsi": "یادداشت",
+      "example": {
+        "it": "Prendo un appunto sul telefono.",
+        "en": "I am making a note on my phone.",
+        "fa": "توی گوشی‌ام یادداشت می‌کنم."
+      }
+    },
+    {
+      "word": "taglia",
+      "article": "la",
+      "english": "clothing size",
+      "farsi": "سایز",
+      "example": {
+        "it": "Avete una taglia più grande?",
+        "en": "Do you have a bigger size?",
+        "fa": "سایز بزرگ‌تر دارید؟"
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "Simple comparisons: più... di, meno... di, and -issimo",
+    "explanation": "To say more than, use più + adjective + di, and to say less than, use meno + adjective + di. Before an article, di joins it, for example di + il becomes del. To say very, remove the last vowel of the adjective and add -issimo, -issima, -issimi or -issime. The adjective still agrees with the noun it describes.",
+    "examples": [
+      {
+        "it": "Il treno è più veloce dell'autobus.",
+        "en": "The train is faster than the bus.",
+        "fa": "قطار از اتوبوس سریع‌تر است."
+      },
+      {
+        "it": "Oggi sono meno occupata di ieri, benissimo!",
+        "en": "Today I am less busy than yesterday, great!",
+        "fa": "امروز سرم از دیروز خلوت‌تر است، عالی است!"
+      }
+    ]
+  }
+}
