@@ -1,0 +1,172 @@
+{
+  "lesson": 25,
+  "theme": {
+    "it": "Dire la propria opinione",
+    "en": "giving your opinion"
+  },
+  "generated_at": "2026-12-31T08:48:21+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "essere d'accordo",
+      "article": null,
+      "plural": null,
+      "level": "A2",
+      "english": "to agree",
+      "farsi": "موافق بودن",
+      "usage": "Say \"Sono d'accordo con te\". It uses essere, so never say \"io accordo\". \"D'accordo!\" alone means \"Okay, agreed\".",
+      "synonyms": [
+        "concordare"
+      ],
+      "family": [
+        {
+          "word": "l'accordo",
+          "english": "agreement"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Sono d'accordo con te.",
+          "en": "I agree with you.",
+          "fa": "من با تو موافقم."
+        },
+        {
+          "it": "Mio marito non è d'accordo.",
+          "en": "My husband doesn't agree.",
+          "fa": "شوهرم موافق نیست."
+        }
+      ]
+    },
+    {
+      "word": "pensare",
+      "article": null,
+      "plural": null,
+      "level": "A1",
+      "english": "to think",
+      "farsi": "فکر کردن",
+      "usage": "\"Penso di sì\" means \"I think so\" and \"Penso di no\" means \"I don't think so\". Use \"pensare a\" for thinking about someone or something.",
+      "synonyms": [
+        "credere"
+      ],
+      "family": [
+        {
+          "word": "il pensiero",
+          "english": "thought"
+        },
+        {
+          "word": "il pensierino",
+          "english": "small gift"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Penso di sì.",
+          "en": "I think so.",
+          "fa": "فکر کنم آره."
+        },
+        {
+          "it": "Cosa pensi di questa casa?",
+          "en": "What do you think of this house?",
+          "fa": "نظرت درباره‌ی این خونه چیه؟"
+        }
+      ]
+    },
+    {
+      "word": "avere ragione",
+      "article": null,
+      "plural": null,
+      "level": "A2",
+      "english": "to be right",
+      "farsi": "حق داشتن",
+      "usage": "Italian uses avere here: \"Hai ragione\", not \"Sei ragione\". The opposite is \"avere torto\".",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "ragionevole",
+          "english": "reasonable"
+        },
+        {
+          "word": "ragionare",
+          "english": "to reason"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Hai ragione, fa troppo freddo.",
+          "en": "You're right, it's too cold.",
+          "fa": "حق با توئه، هوا خیلی سرده."
+        },
+        {
+          "it": "Secondo me ha ragione lei.",
+          "en": "In my opinion, she is right.",
+          "fa": "به نظر من حق با اونه."
+        }
+      ]
+    },
+    {
+      "word": "secondo me",
+      "article": null,
+      "plural": null,
+      "level": "A1",
+      "english": "in my opinion",
+      "farsi": "به نظر من",
+      "usage": "The most common way to give an opinion. You can also say \"secondo te?\" to ask \"what do you think?\".",
+      "synonyms": [
+        "per me"
+      ],
+      "family": [],
+      "examples": [
+        {
+          "it": "Secondo me è troppo tardi.",
+          "en": "In my opinion, it's too late.",
+          "fa": "به نظر من دیگه خیلی دیره."
+        },
+        {
+          "it": "Secondo te, questo vestito è bello?",
+          "en": "Do you think this dress is nice?",
+          "fa": "به نظرت این لباس قشنگه؟"
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "il cenone",
+      "article": "il",
+      "english": "big festive dinner",
+      "farsi": "شام مفصل جشن",
+      "example": {
+        "it": "Stasera facciamo il cenone a casa.",
+        "en": "Tonight we're having the big holiday dinner at home.",
+        "fa": "امشب شام مفصل عید رو توی خونه می‌خوریم."
+      }
+    },
+    {
+      "word": "il raffreddore",
+      "article": "il",
+      "english": "a cold",
+      "farsi": "سرماخوردگی",
+      "example": {
+        "it": "Ho il raffreddore, resto a casa.",
+        "en": "I have a cold, so I'm staying home.",
+        "fa": "سرما خوردم، خونه می‌مونم."
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "Prepositions of place: a, in, da",
+    "explanation": "Use \"a\" with cities and in phrases like \"a casa\" and \"a scuola\". Use \"in\" with countries and with many places such as \"in farmacia\", \"in ufficio\" and \"in centro\". Use \"da\" with people and their workplaces: \"dal medico\", \"da Marco\". The same preposition works for both being somewhere and going there.",
+    "examples": [
+      {
+        "it": "Abito a Milano, in Italia.",
+        "en": "I live in Milan, in Italy.",
+        "fa": "من توی میلان، در ایتالیا زندگی می‌کنم."
+      },
+      {
+        "it": "Vado dal medico e poi in farmacia.",
+        "en": "I'm going to the doctor and then to the pharmacy.",
+        "fa": "می‌رم دکتر و بعدش داروخونه."
+      }
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "next_lesson": 25,
-  "grammar_index": 12,
+  "next_lesson": 26,
+  "grammar_index": 13,
   "inbox_consumed": 0,
   "vocab": {
     "carrello": {
@@ -316,22 +316,22 @@
       "word": "schiarirsi",
       "article": null,
       "first_lesson": 10,
-      "review_count": 1,
-      "next_review": 19
+      "review_count": 2,
+      "next_review": 40
     },
     "nebbia": {
       "word": "nebbia",
       "article": "la",
       "first_lesson": 10,
-      "review_count": 1,
-      "next_review": 19
+      "review_count": 2,
+      "next_review": 40
     },
     "afoso": {
       "word": "afoso",
       "article": null,
       "first_lesson": 10,
-      "review_count": 1,
-      "next_review": 19,
+      "review_count": 2,
+      "next_review": 40,
       "last_review": 12,
       "times_reviewed": 1
     },
@@ -499,8 +499,10 @@
       "word": "raffreddore",
       "article": "il",
       "first_lesson": 16,
-      "review_count": 1,
-      "next_review": 25
+      "review_count": 2,
+      "next_review": 46,
+      "last_review": 25,
+      "times_reviewed": 1
     },
     "testa": {
       "word": "testa",
@@ -529,22 +531,22 @@
       "word": "pentola",
       "article": "la",
       "first_lesson": 17,
-      "review_count": 0,
-      "next_review": 19
+      "review_count": 1,
+      "next_review": 26
     },
     "cucinare": {
       "word": "cucinare",
       "article": null,
       "first_lesson": 17,
-      "review_count": 0,
-      "next_review": 19
+      "review_count": 1,
+      "next_review": 26
     },
     "mescolare": {
       "word": "mescolare",
       "article": null,
       "first_lesson": 17,
-      "review_count": 0,
-      "next_review": 19
+      "review_count": 1,
+      "next_review": 26
     },
     "sale": {
       "word": "sale",
@@ -723,8 +725,10 @@
       "word": "cenone",
       "article": "il",
       "first_lesson": 23,
-      "review_count": 0,
-      "next_review": 25
+      "review_count": 1,
+      "next_review": 32,
+      "last_review": 25,
+      "times_reviewed": 1
     },
     "auguri": {
       "word": "auguri",
@@ -760,6 +764,34 @@
       "first_lesson": 24,
       "review_count": 0,
       "next_review": 26
+    },
+    "essere d'accordo": {
+      "word": "essere d'accordo",
+      "article": null,
+      "first_lesson": 25,
+      "review_count": 0,
+      "next_review": 27
+    },
+    "pensare": {
+      "word": "pensare",
+      "article": null,
+      "first_lesson": 25,
+      "review_count": 0,
+      "next_review": 27
+    },
+    "avere ragione": {
+      "word": "avere ragione",
+      "article": null,
+      "first_lesson": 25,
+      "review_count": 0,
+      "next_review": 27
+    },
+    "secondo me": {
+      "word": "secondo me",
+      "article": null,
+      "first_lesson": 25,
+      "review_count": 0,
+      "next_review": 27
     }
   }
 }
