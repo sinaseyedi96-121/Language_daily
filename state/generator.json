@@ -1,6 +1,6 @@
 {
-  "next_lesson": 26,
-  "grammar_index": 13,
+  "next_lesson": 27,
+  "grammar_index": 14,
   "inbox_consumed": 0,
   "vocab": {
     "carrello": {
@@ -348,8 +348,8 @@
       "word": "sfogarsi",
       "article": null,
       "first_lesson": 11,
-      "review_count": 1,
-      "next_review": 20,
+      "review_count": 2,
+      "next_review": 41,
       "last_review": 13,
       "times_reviewed": 1
     },
@@ -357,15 +357,15 @@
       "word": "paura",
       "article": "la",
       "first_lesson": 11,
-      "review_count": 1,
-      "next_review": 20
+      "review_count": 2,
+      "next_review": 41
     },
     "sollevato": {
       "word": "sollevato",
       "article": null,
       "first_lesson": 11,
-      "review_count": 1,
-      "next_review": 20
+      "review_count": 2,
+      "next_review": 41
     },
     "chiacchierare": {
       "word": "chiacchierare",
@@ -531,8 +531,10 @@
       "word": "pentola",
       "article": "la",
       "first_lesson": 17,
-      "review_count": 1,
-      "next_review": 26
+      "review_count": 2,
+      "next_review": 47,
+      "last_review": 26,
+      "times_reviewed": 1
     },
     "cucinare": {
       "word": "cucinare",
@@ -561,22 +563,22 @@
       "word": "allenarsi",
       "article": null,
       "first_lesson": 18,
-      "review_count": 0,
-      "next_review": 20
+      "review_count": 1,
+      "next_review": 27
     },
     "nuotare": {
       "word": "nuotare",
       "article": null,
       "first_lesson": 18,
-      "review_count": 0,
-      "next_review": 20
+      "review_count": 1,
+      "next_review": 27
     },
     "abbonamento": {
       "word": "abbonamento",
       "article": "l'",
       "first_lesson": 18,
-      "review_count": 0,
-      "next_review": 20
+      "review_count": 1,
+      "next_review": 27
     },
     "partita": {
       "word": "partita",
@@ -741,8 +743,10 @@
       "word": "disdire",
       "article": null,
       "first_lesson": 24,
-      "review_count": 0,
-      "next_review": 26
+      "review_count": 1,
+      "next_review": 33,
+      "last_review": 26,
+      "times_reviewed": 1
     },
     "appuntamento": {
       "word": "appuntamento",
@@ -792,6 +796,34 @@
       "first_lesson": 25,
       "review_count": 0,
       "next_review": 27
+    },
+    "rimborso": {
+      "word": "rimborso",
+      "article": "il",
+      "first_lesson": 26,
+      "review_count": 0,
+      "next_review": 28
+    },
+    "pagare": {
+      "word": "pagare",
+      "article": null,
+      "first_lesson": 26,
+      "review_count": 0,
+      "next_review": 28
+    },
+    "consegna": {
+      "word": "consegna",
+      "article": "la",
+      "first_lesson": 26,
+      "review_count": 0,
+      "next_review": 28
+    },
+    "soldi": {
+      "word": "soldi",
+      "article": "i",
+      "first_lesson": 26,
+      "review_count": 0,
+      "next_review": 28
     }
   }
 }

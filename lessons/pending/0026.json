@@ -1,0 +1,173 @@
+{
+  "lesson": 26,
+  "theme": {
+    "it": "Soldi e acquisti online",
+    "en": "money and online shopping"
+  },
+  "generated_at": "2027-01-01T08:48:09+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "rimborso",
+      "article": "il",
+      "plural": "i rimborsi",
+      "level": "A2",
+      "english": "refund",
+      "farsi": "بازپرداخت، پس گرفتن پول",
+      "usage": "Common phrases: chiedere il rimborso, to ask for a refund.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "rimborsare",
+          "english": "to refund"
+        },
+        {
+          "word": "la borsa",
+          "english": "bag"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Vorrei un rimborso, per favore.",
+          "en": "I would like a refund, please.",
+          "fa": "لطفاً پولم را پس بدهید."
+        },
+        {
+          "it": "Il rimborso arriva tra cinque giorni.",
+          "en": "The refund arrives in five days.",
+          "fa": "پول تا پنج روز دیگر برمی‌گردد."
+        }
+      ]
+    },
+    {
+      "word": "pagare",
+      "article": null,
+      "plural": null,
+      "level": "A1",
+      "english": "to pay",
+      "farsi": "پول دادن، پرداخت کردن",
+      "usage": "No preposition for the thing you buy: pago il caffè means I pay for the coffee.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "il pagamento",
+          "english": "payment"
+        },
+        {
+          "word": "la paga",
+          "english": "wage"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Posso pagare con la carta?",
+          "en": "Can I pay by card?",
+          "fa": "می‌توانم با کارت پرداخت کنم؟"
+        },
+        {
+          "it": "Oggi pago io!",
+          "en": "Today I am paying!",
+          "fa": "امروز مهمان من!"
+        }
+      ]
+    },
+    {
+      "word": "consegna",
+      "article": "la",
+      "plural": "le consegne",
+      "level": "A2",
+      "english": "delivery",
+      "farsi": "تحویل، ارسال",
+      "usage": "Online you often see consegna gratuita, which means free delivery.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "consegnare",
+          "english": "to deliver"
+        }
+      ],
+      "examples": [
+        {
+          "it": "La consegna è gratis?",
+          "en": "Is the delivery free?",
+          "fa": "ارسالش رایگان است؟"
+        },
+        {
+          "it": "La consegna arriva domani mattina.",
+          "en": "The delivery arrives tomorrow morning.",
+          "fa": "سفارش فردا صبح می‌رسد."
+        }
+      ]
+    },
+    {
+      "word": "soldi",
+      "article": "i",
+      "plural": "i soldi",
+      "level": "A1",
+      "english": "money",
+      "farsi": "پول",
+      "usage": "Always plural in this meaning: i soldi sono pochi.",
+      "synonyms": [
+        "il denaro"
+      ],
+      "family": [
+        {
+          "word": "il soldo",
+          "english": "coin or penny"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Non ho soldi con me.",
+          "en": "I have no money with me.",
+          "fa": "پول همراهم نیست."
+        },
+        {
+          "it": "Quanti soldi ti servono?",
+          "en": "How much money do you need?",
+          "fa": "چقدر پول لازم داری؟"
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "disdire",
+      "article": null,
+      "english": "to cancel",
+      "farsi": "لغو کردن، کنسل کردن",
+      "example": {
+        "it": "Devo disdire l'abbonamento online.",
+        "en": "I have to cancel the subscription online.",
+        "fa": "باید اشتراک را آنلاین لغو کنم."
+      }
+    },
+    {
+      "word": "pentola",
+      "article": "la",
+      "english": "pot",
+      "farsi": "قابلمه",
+      "example": {
+        "it": "Ho comprato una pentola nuova su internet.",
+        "en": "I bought a new pot on the internet.",
+        "fa": "یک قابلمهٔ نو از اینترنت خریدم."
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "Question words: chi, che cosa, dove, quando, come, perché, quanto",
+    "explanation": "Chi means who, che cosa means what, dove means where, quando means when, and come means how. Perché means both why and because. Quanto means how much and stays the same before a verb, but before a noun it changes to match it: quanto, quanta, quanti, quante. Italian questions usually keep normal words and need no helper like do in English.",
+    "examples": [
+      {
+        "it": "Quanto costa la consegna?",
+        "en": "How much does the delivery cost?",
+        "fa": "هزینهٔ ارسال چقدر است؟"
+      },
+      {
+        "it": "Dove è il mio pacco?",
+        "en": "Where is my parcel?",
+        "fa": "بستهٔ من کجاست؟"
+      }
+    ]
+  }
+}
