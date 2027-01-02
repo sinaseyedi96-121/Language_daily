@@ -1,6 +1,6 @@
 {
-  "next_lesson": 27,
-  "grammar_index": 14,
+  "next_lesson": 28,
+  "grammar_index": 15,
   "inbox_consumed": 0,
   "vocab": {
     "carrello": {
@@ -380,8 +380,8 @@
       "word": "frequentare",
       "article": null,
       "first_lesson": 12,
-      "review_count": 1,
-      "next_review": 21,
+      "review_count": 2,
+      "next_review": 42,
       "last_review": 14,
       "times_reviewed": 1
     },
@@ -389,15 +389,15 @@
       "word": "simpatico",
       "article": null,
       "first_lesson": 12,
-      "review_count": 1,
-      "next_review": 21
+      "review_count": 2,
+      "next_review": 42
     },
     "socievole": {
       "word": "socievole",
       "article": null,
       "first_lesson": 12,
-      "review_count": 1,
-      "next_review": 21
+      "review_count": 2,
+      "next_review": 42
     },
     "richiamare": {
       "word": "richiamare",
@@ -563,8 +563,10 @@
       "word": "allenarsi",
       "article": null,
       "first_lesson": 18,
-      "review_count": 1,
-      "next_review": 27
+      "review_count": 2,
+      "next_review": 48,
+      "last_review": 27,
+      "times_reviewed": 1
     },
     "nuotare": {
       "word": "nuotare",
@@ -593,15 +595,15 @@
       "word": "guasto",
       "article": "il",
       "first_lesson": 19,
-      "review_count": 0,
-      "next_review": 21
+      "review_count": 1,
+      "next_review": 28
     },
     "rotto": {
       "word": "rotto",
       "article": null,
       "first_lesson": 19,
-      "review_count": 0,
-      "next_review": 21
+      "review_count": 1,
+      "next_review": 28
     },
     "scivolare": {
       "word": "scivolare",
@@ -616,8 +618,8 @@
       "word": "perdere",
       "article": null,
       "first_lesson": 19,
-      "review_count": 0,
-      "next_review": 21
+      "review_count": 1,
+      "next_review": 28
     },
     "idraulico": {
       "word": "idraulico",
@@ -787,8 +789,10 @@
       "word": "avere ragione",
       "article": null,
       "first_lesson": 25,
-      "review_count": 0,
-      "next_review": 27
+      "review_count": 1,
+      "next_review": 34,
+      "last_review": 27,
+      "times_reviewed": 1
     },
     "secondo me": {
       "word": "secondo me",
@@ -824,6 +828,34 @@
       "first_lesson": 26,
       "review_count": 0,
       "next_review": 28
+    },
+    "portone": {
+      "word": "portone",
+      "article": "il",
+      "first_lesson": 27,
+      "review_count": 0,
+      "next_review": 29
+    },
+    "vicino": {
+      "word": "vicino",
+      "article": "il",
+      "first_lesson": 27,
+      "review_count": 0,
+      "next_review": 29
+    },
+    "disturbare": {
+      "word": "disturbare",
+      "article": null,
+      "first_lesson": 27,
+      "review_count": 0,
+      "next_review": 29
+    },
+    "ascensore": {
+      "word": "ascensore",
+      "article": "l'",
+      "first_lesson": 27,
+      "review_count": 0,
+      "next_review": 29
     }
   }
 }

@@ -1,0 +1,174 @@
+{
+  "lesson": 27,
+  "theme": {
+    "it": "Vicini e condominio",
+    "en": "neighbours and the apartment building"
+  },
+  "generated_at": "2027-01-02T20:30:19+01:00",
+  "generated_by": "Claude Code on Mac (sonnet, medium effort)",
+  "new_words": [
+    {
+      "word": "portone",
+      "article": "il",
+      "plural": "i portoni",
+      "level": "A2",
+      "english": "main entrance door",
+      "farsi": "در ورودی ساختمان",
+      "usage": "The big street door of a building. The door of your flat is \"la porta\".",
+      "synonyms": [
+        "l'ingresso"
+      ],
+      "family": [
+        {
+          "word": "la porta",
+          "english": "door"
+        },
+        {
+          "word": "il portinaio",
+          "english": "doorman, caretaker"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Chiudi bene il portone, per favore.",
+          "en": "Close the main door properly, please.",
+          "fa": "لطفاً در ورودی ساختمان را خوب ببند."
+        },
+        {
+          "it": "Ti aspetto davanti al portone.",
+          "en": "I'll wait for you in front of the main door.",
+          "fa": "جلوی در ساختمان منتظرت هستم."
+        }
+      ]
+    },
+    {
+      "word": "vicino",
+      "article": "il",
+      "plural": "i vicini",
+      "level": "A1",
+      "english": "neighbour",
+      "farsi": "همسایه",
+      "usage": "A female neighbour is \"la vicina\". \"Vicino a\" also means near.",
+      "synonyms": [],
+      "family": [
+        {
+          "word": "vicino a",
+          "english": "near"
+        },
+        {
+          "word": "il vicinato",
+          "english": "neighbourhood, the neighbours"
+        },
+        {
+          "word": "avvicinarsi",
+          "english": "to get closer"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Il mio vicino è molto gentile.",
+          "en": "My neighbour is very kind.",
+          "fa": "همسایه‌ام خیلی مهربان است."
+        },
+        {
+          "it": "I vicini hanno un cane.",
+          "en": "The neighbours have a dog.",
+          "fa": "همسایه‌ها یک سگ دارند."
+        }
+      ]
+    },
+    {
+      "word": "disturbare",
+      "article": null,
+      "plural": null,
+      "level": "A2",
+      "english": "to disturb, to bother",
+      "farsi": "مزاحم شدن",
+      "usage": "\"Scusi il disturbo\" and \"Disturbo?\" are polite phrases when you ring a neighbour's bell.",
+      "synonyms": [
+        "dare fastidio"
+      ],
+      "family": [
+        {
+          "word": "il disturbo",
+          "english": "bother, trouble"
+        }
+      ],
+      "examples": [
+        {
+          "it": "Scusi, posso disturbare un momento?",
+          "en": "Excuse me, can I bother you for a moment?",
+          "fa": "ببخشید، می‌توانم یک لحظه مزاحمتان بشوم؟"
+        },
+        {
+          "it": "La musica disturba i vicini.",
+          "en": "The music disturbs the neighbours.",
+          "fa": "صدای موسیقی مزاحم همسایه‌ها می‌شود."
+        }
+      ]
+    },
+    {
+      "word": "ascensore",
+      "article": "l'",
+      "plural": "gli ascensori",
+      "level": "A1",
+      "english": "lift, elevator",
+      "farsi": "آسانسور",
+      "usage": "It is masculine. Common phrases are \"prendere l'ascensore\" and \"chiamare l'ascensore\".",
+      "synonyms": [],
+      "family": [],
+      "examples": [
+        {
+          "it": "L'ascensore non funziona oggi.",
+          "en": "The lift isn't working today.",
+          "fa": "آسانسور امروز کار نمی‌کند."
+        },
+        {
+          "it": "Prendiamo l'ascensore o le scale?",
+          "en": "Shall we take the lift or the stairs?",
+          "fa": "با آسانسور برویم یا از پله‌ها؟"
+        }
+      ]
+    }
+  ],
+  "review_words": [
+    {
+      "word": "avere ragione",
+      "article": null,
+      "english": "to be right",
+      "farsi": "حق داشتن",
+      "example": {
+        "it": "Hai ragione, fa troppo freddo.",
+        "en": "You're right, it's too cold.",
+        "fa": "حق با توست، هوا خیلی سرد است."
+      }
+    },
+    {
+      "word": "allenarsi",
+      "article": null,
+      "english": "to train, to work out",
+      "farsi": "تمرین کردن",
+      "example": {
+        "it": "Mi alleno in palestra il sabato.",
+        "en": "I work out at the gym on Saturdays.",
+        "fa": "شنبه‌ها در باشگاه تمرین می‌کنم."
+      }
+    }
+  ],
+  "grammar_tip": {
+    "topic": "Questo and quello: this and that",
+    "explanation": "Use questo for something near you and quello for something farther away. Questo agrees with the noun: questo, questa, questi, queste. Before a noun, quello changes like the article: quel portone, quell'ascensore, quello studente, quella porta, quei vicini, quegli ascensori, quelle scale. When it stands alone, use quello, quella, quelli or quelle.",
+    "examples": [
+      {
+        "it": "Questa è la mia porta.",
+        "en": "This is my door.",
+        "fa": "این در خانه من است."
+      },
+      {
+        "it": "Quel signore è il mio vicino.",
+        "en": "That man is my neighbour.",
+        "fa": "آن آقا همسایه من است."
+      }
+    ]
+  }
+}
